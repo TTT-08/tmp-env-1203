@@ -1,0 +1,13 @@
+// Cached GPU Huffman context for NCCLZ component reproduction.
+// A valid prefix tree: common byte values 0..15 use 0+4 bits; others 1+8 bits.
+#include <cuda_runtime.h>
+#include <stdint.h>
+#include <stddef.h>
+struct Header {uint32_t magic,mode,raw_bytes,payload_bytes,blocks,offset_bytes,invalid,reserved[25];};
+static_assert(sizeof(Header)==128,"header");
+__global__ void sizes(const uint8_t*in,size_t n,uint32_t*s){size_t b=blockIdx.x;if(threadIdx.x==0){size_t a=b*256,z=min(a+256,n);uint32_t bits=0;for(size_t i=a;i<z;i++)bits+=in[i]<16?5:9;s[b]=(bits+7)/8;}}
+__global__ void scan(Header*h,uint32_t*s,size_t n,size_t cap,unsigned gain){if(threadIdx.x)return;uint32_t blocks=(n+255)/256,off=128+(blocks+1)*4,pos=off;uint32_t*o=(uint32_t*)(h+1);for(uint32_t i=0;i<blocks;i++){o[i]=pos;pos+=s[i];}o[blocks]=pos;h->magic=0x4e435a48;h->mode=2;h->raw_bytes=n;h->payload_bytes=pos-128;h->blocks=blocks;h->offset_bytes=(blocks+1)*4;h->invalid=(pos>cap||uint64_t(pos-128)*1000>=uint64_t(n)*(1000-gain));}
+__global__ void pack(const uint8_t*in,size_t n,Header*h){size_t b=blockIdx.x;if(threadIdx.x||h->invalid)return;uint32_t*o=(uint32_t*)(h+1);uint8_t*out=(uint8_t*)h;size_t bit=o[b]*8,a=b*256,z=min(a+256,n);for(size_t i=a;i<z;i++){uint32_t code,len;if(in[i]<16){code=uint32_t(in[i])<<1;len=5;}else{code=(uint32_t(in[i])<<1)|1;len=9;}for(uint32_t j=0;j<len;j++,bit++)if((code>>j)&1)out[bit>>3]|=uint8_t(1u<<(bit&7));}}
+__global__ void unpack(const Header*h,uint8_t*out,size_t n,uint32_t*error){size_t b=blockIdx.x;if(threadIdx.x)return;if(h->magic!=0x4e435a48||h->mode!=2||h->invalid||h->raw_bytes!=n){*error=1;return;}const uint32_t*o=(const uint32_t*)(h+1);const uint8_t*in=(const uint8_t*)h;size_t bit=o[b]*8,a=b*256,z=min(a+256,n);for(size_t i=a;i<z;i++){uint32_t first=(in[bit>>3]>>(bit&7))&1;bit++;uint32_t code=0,len=first?8:4;for(uint32_t j=0;j<len;j++,bit++)code|=((in[bit>>3]>>(bit&7))&1)<<j;out[i]=uint8_t(code);}}
+extern "C" int nh_encode(const void*in,void*frame,void*sizesBuf,size_t n,size_t cap,unsigned gain,void*stream){if(!n||cap<132)return cudaErrorInvalidValue;auto s=(cudaStream_t)stream;size_t blocks=(n+255)/256;cudaMemsetAsync(frame,0,cap,s);sizes<<<blocks,1,0,s>>>((const uint8_t*)in,n,(uint32_t*)sizesBuf);scan<<<1,1,0,s>>>((Header*)frame,(uint32_t*)sizesBuf,n,cap,gain);pack<<<blocks,1,0,s>>>((const uint8_t*)in,n,(Header*)frame);return cudaGetLastError();}
+extern "C" int nh_decode(const void*frame,void*out,size_t n,void*error,void*stream){if(!n)return cudaErrorInvalidValue;auto s=(cudaStream_t)stream;cudaMemsetAsync(error,0,4,s);unpack<<<(n+255)/256,1,0,s>>>((const Header*)frame,(uint8_t*)out,n,(uint32_t*)error);return cudaGetLastError();}
