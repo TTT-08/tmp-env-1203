@@ -5,6 +5,7 @@ from experiment_matrix import Case, MIB, GIB, COMPRESSED
 from ablation_control import VARIANTS
 
 MODULES = ("exp1a", "exp1b", "exp2", "exp3", "exp4", "exp5")
+QUICK_MATRIX = "exp4-28-v1"
 
 
 def training(group, name, method="runtime", sequence=8192, **kwargs):
@@ -69,12 +70,18 @@ def _full_matrix(module, smoke=False):
 
 
 def matrix(module, smoke=False, profile="quick"):
-    """Keep every configuration; quick runs merge timing/memory and remove repeats."""
+    """Single short runs, with 28 representative Exp4 configurations by default."""
     if profile not in ("quick", "full"):
         raise ValueError("Unknown experiment profile")
     cases = _full_matrix(module, smoke)
     if profile == "full":
         return cases
+    if module in ("exp4", "exp4a", "exp4b"):
+        cases = [case for case in cases if (
+            case.group == "exp4a_single" and case.op == "ar" and case.size == 2*GIB
+            and (case.method == "raw" or case.depth in ((1,2) if case.nodes == 1 else (4,8)))
+            or case.group == "exp4a_chain" and case.op == "c3"
+            or case.group == "exp4b" and case.size == 2*GIB)]
     return [replace(case, warmup=1, iterations=1,
                     modes=(case.modes if module == "smoke" else
                            ("dual_nvml",) if "dual_nvml" in case.modes else ("memory1",)))

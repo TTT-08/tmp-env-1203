@@ -9,13 +9,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
 from benchmark_runner import Runner, atomic_json
-from cases import MODULES, matrix
+from cases import MODULES, QUICK_MATRIX, matrix
 
 
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("module",choices=("all","smoke",*MODULES,"exp4a","exp4b"),default="all",nargs="?")
-    parser.add_argument("--run-id",default="quick01")
+    parser.add_argument("--run-id",default="quick02")
     parser.add_argument("--profile",choices=("quick","full"),default="quick")
     parser.add_argument("--initialization",choices=("random","pretrained"),default="random")
     parser.add_argument("--dry-run",action="store_true")
@@ -34,6 +34,8 @@ def main():
     campaign=runner.root/"campaign.json"
     settings={"profile":args.profile,"initialization":args.initialization,
               "mock_data":os.environ.get("MOCK_DATA","1")}
+    if args.profile == "quick":
+        settings["matrix"] = QUICK_MATRIX
     if runner.leader:
         runner.root.mkdir(parents=True,exist_ok=True)
         if campaign.exists() and json.loads(campaign.read_text())!=settings:

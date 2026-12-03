@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "rebuttal_h20")]
-from cases import MODULES, matrix
+from cases import MODULES, QUICK_MATRIX, matrix
 from benchmark_runner import rank_aggregate
 from summarize_for_rebuttal import summarize
 from device_memory import DeviceMemory
@@ -24,8 +24,11 @@ class QuickCampaignTests(unittest.TestCase):
         for module in MODULES:
             full = [c for c in matrix(module, profile="full") if c.repeat in (None, 1)]
             quick = matrix(module)
-            self.assertEqual(len(quick), len(full))
-            for original, short in zip(full, quick):
+            if module != "exp4":
+                self.assertEqual(len(quick), len(full))
+            lookup = {(c.group,c.name): c for c in full}
+            for short in quick:
+                original = lookup[short.group,short.name]
                 a, b = asdict(original), asdict(short)
                 for field in ("warmup", "iterations", "modes"):
                     a.pop(field); b.pop(field)
@@ -34,7 +37,7 @@ class QuickCampaignTests(unittest.TestCase):
                 self.assertEqual(len(short.modes), 1)
                 launches += 1
                 training_steps += 2 if short.model else 0
-        self.assertEqual((launches, training_steps), (299, 30))
+        self.assertEqual((launches, training_steps), (65, 30))
         full = [c for m in MODULES for c in matrix(m, profile="full")]
         self.assertEqual(sum(len(c.modes) for c in full), 357)
 
@@ -43,8 +46,32 @@ class QuickCampaignTests(unittest.TestCase):
             [sys.executable, str(ROOT / "rebuttal_h20/run.py"), "all", "--dry-run"],
             env={**os.environ, "NNODES": "2"}, text=True)
         cases = json.loads(output)
-        self.assertEqual(len(cases), 299)
+        self.assertEqual(len(cases), 65)
         self.assertTrue(all(c["warmup"] == c["iterations"] == 1 for c in cases))
+
+    def test_exp4_representative_coverage(self):
+        cases = matrix("exp4")
+        self.assertEqual(len(cases), 28)
+        self.assertEqual(len(matrix("exp4a")), 24)
+        self.assertEqual(len(matrix("exp4b")), 4)
+        self.assertEqual({(c.group,c.name) for c in cases},
+                         {(c.group,c.name) for c in matrix("exp4a")+matrix("exp4b")})
+        for nodes in (1,2):
+            singles = [c for c in cases if c.group == "exp4a_single" and c.nodes == nodes]
+            self.assertEqual(len(singles), 7)
+            self.assertTrue(all(c.op == "ar" and c.size == 2**31 for c in singles))
+            self.assertEqual(sum(c.method == "raw" for c in singles), 1)
+            runtime = {(c.codec,c.depth) for c in singles if c.method == "runtime"}
+            self.assertEqual(runtime, {(codec,k) for codec in ("sdp4bit","zfp","dietgpu")
+                                      for k in ((1,2) if nodes == 1 else (4,8))})
+            chains = [c for c in cases if c.group == "exp4a_chain" and c.nodes == nodes]
+            self.assertEqual({c.method for c in chains}, {"runtime","old","ncclz","uccl","zip"})
+            self.assertEqual(len(chains), 5)
+            self.assertTrue(all(c.op == "c3" and c.size == 2**31 for c in chains))
+        protocols = [c for c in cases if c.group == "exp4b"]
+        self.assertEqual({(c.method,c.algorithm) for c in protocols},
+                         {(method,algo) for method in ("raw","runtime") for algo in ("Ring","Tree")})
+        self.assertTrue(all(c.nodes == 2 and c.size == 2**31 for c in protocols))
 
     def test_single_sample_rank_metrics(self):
         case = next(c for c in matrix("exp2") if c.method == "runtime")
@@ -123,6 +150,26 @@ class QuickCampaignTests(unittest.TestCase):
         self.assertEqual(sample["periodic_samples"], 0)
         self.assertEqual(sample["endpoint_samples"], 2)
         self.assertEqual(sample["peak_bytes"], 20)
+
+    def test_exp4_report_scopes_results_and_lists_all_codecs(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "campaign.json").write_text(json.dumps(dict(profile="quick",matrix=QUICK_MATRIX)))
+            for case in matrix("exp4"):
+                path = root / case.group / case.name / "memory1"
+                path.mkdir(parents=True)
+                speed = 2 if case.method == "raw" else 1
+                data = dict(conditions={**asdict(case),"profile":"quick","mode":"memory1"},
+                            status="ok",mean_step_s=speed,communication_peak_gib=4,
+                            protocol_evidence=True)
+                (path / "summary.json").write_text(json.dumps(data))
+            report = summarize(root)
+            self.assertIn("吞吐结论限于 2 GiB AllReduce", report)
+            for codec in ("sdp4bit","zfp","dietgpu"):
+                self.assertIn(f"| 1 | {codec} | 1 | ok | 2 | 1 | 2× |", report)
+                self.assertIn(f"| 2 | {codec} | 8 | ok | 2 | 1 | 2× |", report)
+            self.assertIn("| 2048 | raw | ok |", report)
+            self.assertNotIn("| 1024 |", report)
 
 
 if __name__ == "__main__":

@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
 from metrics_common import number, fmt, reduction, ratio, range_text, load_rows
+from cases import QUICK_MATRIX
 
 
 def summarize(root):
@@ -18,6 +19,7 @@ def summarize(root):
     if any(row.get("profile","full")!=profile for row in rows):
         raise ValueError("Mixed quick and full measurements. Use separate run IDs.")
     quick=profile=="quick"
+    representative=campaign.exists() and json.loads(campaign.read_text()).get("matrix")==QUICK_MATRIX
     def one(group,**conditions):
         found=[row for row in rows if row["group"]==group and all(row.get(k)==v for k,v in conditions.items())]
         if not found and quick and conditions.get("mode")=="timing":
@@ -127,6 +129,9 @@ def summarize(root):
     lines.append("11264 已有成功测量："+", ".join(f"{r['method']} #{r['repeat']} {fmt(number(r,'mean_step_s'),' s/step')}" for r in boundary) if boundary else "11264 暂无可复用成功测量。")
 
     lines+=["","## R2_3（Exp 4A）",""]
+    if representative:
+        lines += ["本批次为 28 项代表性配置：吞吐结论限于 2 GiB AllReduce，显存结论限于 2 GiB C3 链。",
+                  "三种 codec 均保留；单机只测 K1/2，双机只测 K4/8，不推广到未测大小或算子。",""]
     inter=[];intra=[]
     for row in rows:
         if row["group"]!="exp4a_single" or row["method"]!="runtime":continue
@@ -137,9 +142,21 @@ def summarize(root):
         if row["nodes"]==1 and row["codec"]=="sdp4bit" and row["depth"] in (1,2):intra.append(speed)
     lines += [f"双机 K4–8 相对 NCCL 加速 {range_text(inter,'×')}。",
               f"单机 SDP4Bit K1–2 相对 NCCL 加速 {range_text(intra,'×')}。"]
+    if representative:
+        lines += ["", "| 节点 | Codec | K | 状态 | NCCL s/step | 运行时 s/step | 加速比 |",
+                  "|---:|---|---:|---|---:|---:|---:|"]
+        for nodes in (1,2):
+            base=one("exp4a_single",method="raw",nodes=nodes,op="ar",size=2**31,mode="timing")
+            for codec in ("sdp4bit","zfp","dietgpu"):
+                for depth in ((1,2) if nodes==1 else (4,8)):
+                    row=one("exp4a_single",method="runtime",nodes=nodes,op="ar",size=2**31,
+                            codec=codec,depth=depth,mode="timing")
+                    a,b=number(base,"mean_step_s"),number(row,"mean_step_s")
+                    lines.append(f"| {nodes} | {codec} | {depth} | {row['status'] if row else 'unmeasured'} | "
+                                 f"{fmt(a)} | {fmt(b)} | {fmt(ratio(a,b),'×')} |")
     for nodes in (1,2):
         reductions=[]
-        for op in ("c1","c3"):
+        for op in (("c3",) if representative else ("c1","c3")):
             test=one("exp4a_chain",method="runtime",nodes=nodes,op=op)
             for method in ("old","ncclz","uccl","zip"):
                 base=one("exp4a_chain",method=method,nodes=nodes,op=op)
@@ -169,7 +186,7 @@ def summarize(root):
     lines+=["","## R4_2（Exp 4B）","",
             "| 大小 MiB | 后端 | Tree 状态 | Ring s/step | Tree s/step | Tree 减速 % | 协议日志门禁 |",
             "|---:|---|---|---:|---:|---:|---|"]
-    for size in (2**30,2**31):
+    for size in ((2**31,) if representative else (2**30,2**31)):
         for method in ("raw","runtime"):
             ring=one("exp4b",method=method,size=size,algorithm="Ring")
             tree=one("exp4b",method=method,size=size,algorithm="Tree")
