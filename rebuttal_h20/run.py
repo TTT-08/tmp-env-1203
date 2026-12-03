@@ -9,13 +9,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
 from benchmark_runner import Runner, atomic_json
-from cases import MODULES, QUICK_MATRIX, matrix
+from cases import MODULES, QUICK_MATRIX, matrix, unique_cases
 
 
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("module",choices=("all","smoke",*MODULES,"exp4a","exp4b"),default="all",nargs="?")
-    parser.add_argument("--run-id",default="quick02")
+    parser.add_argument("--run-id",default="review03")
     parser.add_argument("--profile",choices=("quick","full"),default="quick")
     parser.add_argument("--initialization",choices=("random","pretrained"),default="random")
     parser.add_argument("--dry-run",action="store_true")
@@ -23,7 +23,7 @@ def main():
     if not args.run_id or any(c not in "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789._-" for c in args.run_id) or args.run_id in (".",".."):
         parser.error("Use a simple run ID")
     selected=MODULES if args.module=="all" else (args.module,)
-    cases=[case for module in selected for case in matrix(module,profile=args.profile)]
+    cases=unique_cases(case for module in selected for case in matrix(module,profile=args.profile))
     if args.module!="smoke" and int(os.environ.get("NNODES","2"))!=2:
         parser.error("The formal campaign requires NNODES=2")
     if args.dry_run:

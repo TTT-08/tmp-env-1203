@@ -2,12 +2,12 @@
 
 当前入口集中在 [rebuttal_h20/README.md](rebuttal_h20/README.md)。
 所需模型、硬件、并行和训练参数见 [Qwen3 配置清单](rebuttal_h20/QWEN3_CONFIG.md)。
-默认使用 quick 单次短测：Exp4 精简为 28 项代表性配置，其余实验配置保留；每配置预热 1 步、测量 1 步，时间与显存在同次启动采集。
+默认 quick 共 75 项独立配置：训练预热 3 步、测量 3 步；通信预热 5 轮、测量 20 轮，时间与显存在同次启动采集。主运行时与消融使用 SDP4Bit，R2_3 拓扑吞吐保留三种编码器。具体对照和证据范围见 [测试计划](rebuttal_h20/TEST_PLAN.md)。
 先运行双流/顺序完整消融 exp1a 和短训练消融 exp1b，再运行冷启动、分片策略、拓扑协议和采样/显存边界实验。
 
 ```bash
 bash rebuttal_h20/build_and_check.sh
-bash rebuttal_h20/run_all.sh all --run-id quick02
+bash rebuttal_h20/run_all.sh all --run-id review03
 ```
 
 | 路径 | 用途 |

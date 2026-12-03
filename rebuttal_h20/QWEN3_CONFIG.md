@@ -9,7 +9,7 @@
 |---|---|
 | GPU | 两节点，每节点 8 张 NVIDIA H20 96 GB，共 16 张 |
 | 进程数 | 每卡一个进程，共 16 个 rank |
-| 并行 | TP=4、DP=4、PP=1、CP=1 |
+| 并行 | 主设置 TP=4、DP=4、PP=1、CP=1；四基线回退为 TP=8、DP=2 |
 | 通信 | 节点内 GPU 互联、节点间通信均可用，网卡参数按现场配置 |
 | 文件 | 两节点使用相同源码、训练环境、tokenizer 和共享结果目录 |
 
@@ -35,23 +35,23 @@
 
 | 项目 | 配置 |
 |---|---|
-| 常规序列长度 | 8192 tokens（exp1b、exp2、exp3_training、exp5_feasible） |
-| 显存边界序列长度 | 11264 tokens（exp5_boundary） |
+| 常规序列长度 | 8192 tokens（exp1b、exp2、exp2_controlled、exp3_training）；默认策略与采样复用 exp2/runtime |
+| 显存边界序列长度 | 11264 tokens（exp5_boundary TP4；exp5_fallback TP8） |
 | Micro batch size | 每个 DP 副本每次 1 条序列 |
 | Global batch size | 每个优化器步共 128 条序列 |
-| 梯度累积 | 128 / (DP 4 × micro batch 1) = 32 个 microbatch/步 |
+| 梯度累积 | TP4/DP4：32 个 microbatch/步；TP8/DP2：64 个 microbatch/步 |
 | 精度 | BF16 计算；FP32 梯度累积、主参数和 Adam 状态 |
 | 优化器 | Distributed Adam，开启梯度归约与参数聚集重叠 |
 | 激活重计算 | selective |
 | 学习率 | 1e-5，cosine 衰减到 1e-6，学习率 warmup=0 |
 | 其他优化参数 | weight decay=0.1，Adam beta=(0.9, 0.95)，clip grad=1.0 |
 | 随机种子 | 20261001 |
-| 默认 quick 步数 | 所有训练均为测量预热 1 步 + 测量 1 步，共 2 步；时间/显存同次采集 |
-| 默认 quick 启动次数 | 每配置一次，Exp5 的每个后端也只启动一次；全部训练共 15 次启动、30 步 |
+| 默认 quick 步数 | 所有训练预热 3 步 + 测量 3 步，共 6 步；时间/显存同次采集 |
+| 默认 quick 启动次数 | 每配置一次；全部训练 24 次启动、144 步，包含纯计算参照 |
 | 可选 full 步数 | 常规 3+5 步；冷启动 exp2 为 3+6 步；exp5 为 1+5 步，每配置独立启动 5 次 |
 
 exp1a、exp3_micro 和 exp4 为通信微基准，不加载模型。
-quick 的通信同样为预热 1 轮 + 测量 1 轮。单次短测不计算标准差和跨启动 RSD，性能数字作为初步结果。
+quick 通信预热 5 轮 + 测量 20 轮；动态缓存另对两形状×两预算分别预热。报告进程内样本标准差，不计算跨启动 RSD，数字作为初步结果。full 是旧矩阵兼容模式，不包含本版新增的完整补充对照。
 
 ## 模型文件、数据与软件
 

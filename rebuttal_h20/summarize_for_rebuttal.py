@@ -22,9 +22,14 @@ def summarize(root):
     representative=campaign.exists() and json.loads(campaign.read_text()).get("matrix")==QUICK_MATRIX
     def one(group,**conditions):
         found=[row for row in rows if row["group"]==group and all(row.get(k)==v for k,v in conditions.items())]
-        if not found and quick and conditions.get("mode")=="timing":
-            sampled={**conditions,"mode":"memory1"}
-            found=[row for row in rows if row["group"]==group and all(row.get(k)==v for k,v in sampled.items())]
+        if not found and quick and group=="exp5_feasible":
+            return one("exp2",method="runtime",mode="dual_nvml")
+        if not found and quick and group=="exp3_training" and conditions.get("policy")=="fewer_slices":
+            return one("exp2",method="runtime",mode=conditions.get("mode","timing"))
+        if not found and quick and conditions.get("mode") in ("timing","memory1"):
+            sampled={k:v for k,v in conditions.items() if k!="mode"}
+            found=[row for row in rows if row["group"]==group and row.get("mode") in ("memory1","dual_nvml")
+                   and all(row.get(k)==v for k,v in sampled.items())]
         return found[0] if len(found)==1 else None
     lines=["# H20 补充实验汇总","",f"运行批次 {root.name}。原始 rank 数据与各用例状态保存在本目录。",
            "缺失、失败和 OOM 保留状态。比例只使用成功且条件匹配的测量。","",
@@ -32,9 +37,9 @@ def summarize(root):
            "| 执行 | 档位 | 状态 | 池峰值 GiB | NVML 峰值 GiB | 通信 GB/s | 步间标准差 s | Stall % |",
            "|---|---|---|---:|---:|---:|---:|---:|"]
     if quick:
-        lines[4:4]=["单次短测：每配置预热 1 步、测量 1 步；时间与 NVML 显存在同一次启动采集。",
-                    "时间为采样开启时的初步值；单个样本不计算标准差、跨启动 RSD 或 OOM 概率。",
-                    "冷启动参考为该次测量步，尚未取得 Step3..8 稳态数据。",""]
+        lines[4:4]=["单次短测：训练预热 3 步、测量 3 步；通信预热 5 轮、测量 20 轮。",
+                    "时间与 NVML 同次采集；报告进程内样本标准差，不计算跨启动 RSD 或 OOM 概率。",
+                    "训练冷启动参考为 Step3..5。默认策略和采样检查复用 exp2/runtime。",""]
     variants=("L0P0","L1P0","L0P1","L1P1","L1P1_cap")
     for execution in ("concurrent","sequential"):
         for variant in variants:
@@ -128,6 +133,41 @@ def summarize(root):
         boundary += [r for r in rows if r["group"]=="exp5_boundary" and r["method"]==method and r["status"]=="ok"]
     lines.append("11264 已有成功测量："+", ".join(f"{r['method']} #{r['repeat']} {fmt(number(r,'mean_step_s'),' s/step')}" for r in boundary) if boundary else "11264 暂无可复用成功测量。")
 
+    if quick:
+        lines += ["","## 8192 主训练与同压缩器对照","",
+                  "纯计算参照仅用于显存归因，不代表有效分布式训练。E_s 使用相同配置的整卡峰值减纯计算峰值。",
+                  "主训练保持各基线原生支持范围；controlled 三方只对 FP32 DP RS 使用 SDP4Bit，AG/TP 原生。",
+                  "| 组 | 后端 | 状态 | 整卡 GiB | E_s GiB | tokens/s |","|---|---|---|---:|---:|---:|"]
+        compute=number(one("exp2",method="compute",mode="memory1"),"nvml_peak_1ms_gib")
+        for group,methods in (("exp2",("raw","old","runtime","ncclz","uccl","zip")),
+                              ("exp2_controlled",("old","ncclz","runtime"))):
+            for method in methods:
+                row=one(group,method=method,mode="memory1")
+                peak=number(row,"nvml_peak_1ms_gib")
+                excess=peak-compute if peak is not None and compute is not None else None
+                lines.append(f"| {group} | {method} | {row['status'] if row else 'unmeasured'} | {fmt(peak)} | {fmt(excess)} | {fmt(number(row,'tokens_per_s'))} |")
+            target=number(one(group,method="runtime",mode="memory1"),"nvml_peak_1ms_gib")
+            for method in (m for m in methods if m not in ("runtime","raw")):
+                peak=number(one(group,method=method,mode="memory1"),"nvml_peak_1ms_gib")
+                value=reduction(peak-compute,target-compute) if None not in (peak,target,compute) and target>=compute else None
+                lines.append(f"- {group} 相对 {method} 的 E_s 降幅 {fmt(value,'%')}。")
+        controlled=[one("exp2_controlled",method=m,mode="memory1") for m in ("old","ncclz","runtime")]
+        signatures=[r.get('scope_signatures') if r else None for r in controlled]
+        lines.append("同 codec 调用范围签名："+("匹配" if all(signatures) and all(s==signatures[0] for s in signatures) else "未验证；不能声称目标范围完全匹配"))
+        lines += ["","| 11264 TP8/DP2 后端 | 状态 | s/step |","|---|---|---:|"]
+        fallback=[]
+        for method in ("old","ncclz","uccl","zip"):
+            row=one("exp5_fallback",method=method,mode="timing")
+            speed=number(row,"mean_step_s")
+            if speed is not None:fallback.append(speed)
+            lines.append(f"| {method} | {row['status'] if row else 'unmeasured'} | {fmt(speed)} |")
+        runtime=number(one("exp5_boundary",method="runtime",repeat=1),"mean_step_s")
+        native=number(one("exp5_boundary",method="raw",repeat=1),"mean_step_s")
+        lines.append(f"运行时 TP4 相对 NCCL TP4 加速 {fmt(ratio(native,runtime),'×')}；相对最快四基线 TP8 加速 {fmt(ratio(min(fallback),runtime) if len(fallback)==4 else None,'×')}。")
+        dynamic=one("exp2_dynamic",mode="timing")
+        lines += ["","## 动态缓存检查",f"状态：{dynamic['status'] if dynamic else 'unmeasured'}；缓存门禁：{dynamic.get('dynamic_cache_pass',False) if dynamic else False}。",
+                  "该检查只覆盖预热后的两种形状×两种预算；host_submit_us 是主机提交耗时，不能当作纯 planner lookup 耗时。"]
+
     lines+=["","## R2_3（Exp 4A）",""]
     if representative:
         lines += ["本批次为 28 项代表性配置：吞吐结论限于 2 GiB AllReduce，显存结论限于 2 GiB C3 链。",
@@ -176,11 +216,11 @@ def summarize(root):
         value=reduction(number(base,metric),number(row,metric))
         if (row["mode"]=="timing" or quick and row["mode"]=="memory1") and value is not None:loss.append(value)
         value=reduction(number(base,"nvml_peak_1ms_gib"),number(row,"nvml_peak_1ms_gib"))
-        if row["mode"]=="memory1" and value is not None:memory.append(value)
+        if row["mode"] in ("memory1","dual_nvml") and value is not None:memory.append(value)
     lines += [f"lower_memory 最大 K {max(ks) if ks else 'unmeasured'}，"
               f"整卡峰值下降 {range_text(memory)}，吞吐下降 {range_text(loss)}。"]
     default_k=[number(r,"max_selected_k") for r in rows
-               if r["group"].startswith("exp3_") and r.get("policy")=="fewer_slices"]
+               if (r["group"].startswith("exp3_") or quick and r["group"]=="exp2") and r.get("policy")=="fewer_slices"]
     default_k=[k for k in default_k if k is not None]
     lines.append(f"fewer_slices 实际最大 K {max(default_k) if default_k else 'unmeasured'}。")
     lines+=["","## R4_2（Exp 4B）","",

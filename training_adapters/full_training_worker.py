@@ -8,7 +8,7 @@ p=argparse.ArgumentParser();p.add_argument('--method',choices=['raw','old','nccl
 p.add_argument('--warmup',type=int,default=2);p.add_argument('--iterations',type=int,default=5)
 p.add_argument('--seq',type=int,default=512);p.add_argument('--micro-batch',type=int,default=1)
 p.add_argument('--global-batch',type=int,default=128);p.add_argument('--bucket-elements',type=int,default=33554432)
-p.add_argument('--codec',choices=['sdp4bit','dietgpu'],default='dietgpu')
+p.add_argument('--codec',choices=['sdp4bit','dietgpu'],default='sdp4bit')
 p.add_argument('--tp',type=int,choices=[1,2,4,8],default=1)
 p.add_argument('--model',choices=['8b','14b','32b'],default='8b')
 p.add_argument('--initialization',choices=['pretrained','random'],default='pretrained')
@@ -18,6 +18,8 @@ p.add_argument('--verify-hf',action='store_true',help='Optional full HF model co
 p.add_argument('--recompute',choices=['none','selective','full'],default='selective')
 p.add_argument('--controlled',action='store_true')
 p.add_argument('--variant',choices=['L0P0','L1P0','L0P1','L1P1','L1P1_cap'])
+p.add_argument('--depth',type=int,choices=range(1,17),default=1)
+p.add_argument('--auto',action=argparse.BooleanOptionalAction,default=True)
 p.add_argument('--dynamic-check',action='store_true')
 a=p.parse_args();out=Path(a.output);world=int(os.environ['WORLD_SIZE']);rank=int(os.environ['RANK'])
 out.mkdir(parents=True,exist_ok=True)
@@ -35,17 +37,18 @@ if a.controlled and (a.method not in ('old','ncclz','coccl') or a.codec!='sdp4bi
     p.error('Controlled training requires the three SDP4Bit paths')
 os.environ.pop('NCCL_ALGO',None)
 os.environ.pop('NCCL_PROTO',None)
-os.environ['NCCL_NVLS_ENABLE']='1'
+os.environ.pop('NCCL_NVLS_ENABLE',None)
 os.environ.update(COCCL_STAGE_LIFETIME='1',COCCL_REUSE_PARENT_COMM='1',SHARED_CODEC_NO_REUSE='0' if a.method in ('coccl','old') else '1',BENCH_HIER_RS='1' if a.method=='old' else '0')
 os.environ.pop('NCCL_COMPRESS_MEMPOOL_HOLDSIZE',None)
 if a.method=='coccl':
- settings='probBits = 10\nbatchFrames = 16' if a.codec=='dietgpu' else 'groupCount = 32\nquantBits = 4\nquantType = "Symmetric"\nhadamard = true\npipelineSize = 1\nsubAdd = false'
+ from runtime_config import codec_settings
+ settings=codec_settings(a.codec,ablation=bool(a.variant))
  t=f'[runtime]\nmode = "normal"\ncompression_threshold_bytes = 0\n[compressor_plugins]\ncompressors = ["{a.codec}"]\nlibrary_path = "{R.parent}/build/plugins"\n'
  for op in ['all_gather','reduce_scatter','all_reduce']:
   for scope in ['default','intra','inter']:t+=f'\n[normal.{op}.{scope}]\ncompressor = "{a.codec}"\n[normal.{op}.{scope}.config]\n{settings}\n'
  reserve=int(os.environ.get('BENCH_POOL_RESERVE_BYTES','0'))
  if reserve:t+=f'\n[buffer]\nlegacy_block_bytes = {reserve}\n'
- t+='\n[pipeline]\ndepth = 1\n[autotune]\nenabled = true\n';cfg=out/f'codec-{rank}.toml';cfg.write_text(t);os.environ.update(COCCL_ENABLE='1',COCCL_CONFIG_FILE=str(cfg))
+ t+=f'\n[pipeline]\ndepth = {a.depth}\n[autotune]\nenabled = {str(a.auto).lower()}\n';cfg=out/f'codec-{rank}.toml';cfg.write_text(t);os.environ.update(COCCL_ENABLE='1',COCCL_CONFIG_FILE=str(cfg))
 elif a.method=='old' and a.codec=='sdp4bit':
  conf=out/f'legacy-{rank}';shutil.copytree(R.parent/'third_party_baselines/coccl_baseline/src/device/compress/configs',conf)
  for f in (conf/'sdp4bit').glob('*.config'):
@@ -65,8 +68,6 @@ if a.variant:
     from ablation_control import configure_variant
     configure_variant(a.variant)
     if a.method!='coccl':p.error('Ablation requires the runtime backend')
-    if a.codec=='sdp4bit':
-        cfg.write_text(cfg.read_text().replace('hadamard = true','hadamard = false'))
 import torch,torch.distributed as dist
 torch.set_num_threads(1);torch.cuda.set_device(int(os.environ['LOCAL_RANK']))
 from bench_stats import RuntimeStats
@@ -76,6 +77,7 @@ nvml_intervals={'memory1':[1],'dual_nvml':[1]}.get(measurement_mode)
 memory=DeviceMemory(nvml_intervals,torch,downsample=measurement_mode=='dual_nvml',endpoints=os.environ.get('SUITE_QUICK_TEST')=='1') if nvml_intervals else None
 runtime=RuntimeStats() if a.method=='coccl' else None
 pool_control=None
+ablation_checks={}
 if a.variant:
     from ablation_control import PoolControl
     pool_control=PoolControl(runtime.lib,a.variant)
@@ -87,6 +89,9 @@ if pool_control:
     original_execute=gb.CocclBackend.execute
     def ablation_execute(self,x,y,dtype):
         pool_control.select(self.comm,{'dp':1,'ag':2,'tp':3}[self.role])
+        if a.codec=='sdp4bit' and self.role not in ablation_checks:
+            from sdp_training_check import check_backend
+            ablation_checks[self.role]=check_backend(self,x.dtype,original_execute,torch,dist,original_all_reduce)
         return original_execute(self,x,y,dtype)
     gb.CocclBackend.execute=ablation_execute
 if os.environ.get('SUITE_COMPUTE_ONLY')=='1':
@@ -124,7 +129,7 @@ def start(self,force_sync=False):
     if backend is None:
         from megatron.core import parallel_state
         control=parallel_state.get_data_parallel_group_gloo()
-        if a.method in ('old','coccl') and a.codec=='dietgpu':backend=gb.Backend(a.method,a.codec,group,control,'ag')
+        if a.method in ('old','coccl') and (a.codec=='dietgpu' or a.variant):backend=gb.Backend(a.method,a.codec,group,control,'ag')
         else:backend=Backend('raw' if a.method in ('old','coccl') or a.controlled else a.method,group,control)
     async_op=self.ddp_config.overlap_param_gather and not force_sync
     works=[]
@@ -183,11 +188,11 @@ def tp_hook(tensor,op=dist.ReduceOp.SUM,group=None,async_op=False,**kwargs):
     if group is not target or op!=dist.ReduceOp.SUM or target.size()==1 or tensor.numel()<4096:
         return original_all_reduce(tensor,op=op,group=group,async_op=async_op,**kwargs)
     intra_uzip=a.method=='uccl' and len({r//int(os.environ['LOCAL_WORLD_SIZE']) for r in dist.get_process_group_ranks(target)})==1
-    if intra_uzip or tensor.dtype!=torch.bfloat16 or a.method in ('raw','ncclz') or (a.method in ('old','coccl') and a.codec=='sdp4bit'):
+    if intra_uzip or tensor.dtype!=torch.bfloat16 or a.method in ('raw','ncclz') or (a.method in ('old','coccl') and a.codec=='sdp4bit' and not a.variant):
         tp_fallback_calls+=1
         return original_all_reduce(tensor,op=op,group=group,async_op=async_op,**kwargs)
     if tp_backend is None:
-        tp_backend=TPBackend(a.method,target,tp_control) if a.method in ('zip','uccl') else gb.Backend(a.method,'dietgpu',target,tp_control,'tp')
+        tp_backend=TPBackend(a.method,target,tp_control) if a.method in ('zip','uccl') else gb.Backend(a.method,a.codec,target,tp_control,'tp')
     work=tp_backend.submit(tensor,tensor)
     if async_op:return work
     work.wait();return None
@@ -334,10 +339,12 @@ print('PROGRESS training_entry',flush=True)
 runpy.run_path(str(M/'pretrain_gpt.py'),run_name='__main__')
 if backend is None or backend.calls==0:raise RuntimeError('no custom parameter AllGather observed')
 if len(rows)!=a.warmup+a.iterations:raise RuntimeError('incomplete training steps')
-if a.variant and a.codec=='dietgpu':
+if a.variant:
     roles={ctx.role for ctx in gb.contexts if isinstance(ctx,gb.CocclBackend) and not isinstance(ctx,gb.ExternalBackend) and ctx.calls>0}
     if not {'dp','ag','tp'}<=roles:
         raise RuntimeError('Incomplete multi-domain ablation roles: '+str(sorted(roles)))
+    if a.codec=='sdp4bit' and set(ablation_checks)!={'dp','ag','tp'}:
+        raise RuntimeError('Incomplete SDP4Bit numerical checks')
 if a.controlled and not any(kind=='SDP4Bit DP RS' for kind,_,_ in scope):
     raise RuntimeError('Controlled training did not execute its compressed DP ReduceScatter')
 result=dict(compute_only=os.environ.get('SUITE_COMPUTE_ONLY')=='1',mock_data=a.mock_data,shape_sequence=shape_sequence,initialization=a.initialization,initialization_seed=20261001,model_variant=a.model,model_config=model_config,weights_source=str(model_dir) if a.initialization=='pretrained' else None,tokenizer_source=str(tokenizer_dir),native_flags={k:v for k,v in os.environ.items() if k.startswith(('NCCLZ_','UZIP_','COCCL_')) or k in ('NCCL_BUFFSIZE','NCCL_MIN_NCHANNELS','NCCL_MAX_NCHANNELS')},method=a.method,model=str(model_dir) if a.initialization=='pretrained' else 'random-Qwen3-'+a.model,rank=rank,world=world,seq=a.seq,micro_batch=a.micro_batch,
@@ -345,6 +352,9 @@ result=dict(compute_only=os.environ.get('SUITE_COMPUTE_ONLY')=='1',mock_data=a.m
  buckets=list(buckets.values()),backend=backend.info(),gradient_path='FP32 native quantized/COCCL RS' if a.method in ('old','coccl','ncclz') else 'stock FP32 fallback',dp_backend=dp_backend.info() if dp_backend else None,tp_backend=tp_backend.info() if tp_backend else None,tp_fallback_calls=tp_fallback_calls,codec=a.codec if a.method in ('old','coccl') else 'native-specific',
  tp=a.tp,dp=world//a.tp,pp=1,scope='local-implementation capacity/performance scan; not author-artifact equivalence or convergence proof')
 result['nvml']=sampled
+result['ablation_checks']=ablation_checks
+result['slicing']={'depth':a.depth,'auto':a.auto}
+result['compression_scope']=('SDP4Bit FP32 DP RS and lossy BF16 AG/TP AR; short-run ablation only' if a.variant and a.codec=='sdp4bit' else 'matched SDP4Bit FP32 DP RS; native AG/TP' if a.controlled else 'backend-native supported operations; inspect per-role records')
 result['nccl_policy']={key:os.environ.get(key) for key in ('NCCL_ALGO','NCCL_PROTO','NCCL_NVLS_ENABLE')}
 result['scope_signature']=[list(key)+[count] for key,count in sorted(scope.items())]
 (out/f'rank-{rank:02}.json').write_text(json.dumps(result,indent=2))

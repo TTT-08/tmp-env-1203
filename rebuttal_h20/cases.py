@@ -5,7 +5,7 @@ from experiment_matrix import Case, MIB, GIB, COMPRESSED
 from ablation_control import VARIANTS
 
 MODULES = ("exp1a", "exp1b", "exp2", "exp3", "exp4", "exp5")
-QUICK_MATRIX = "exp4-28-v1"
+QUICK_MATRIX = "sdp-main-r23-three-3w3m-v1"
 
 
 def training(group, name, method="runtime", sequence=8192, **kwargs):
@@ -29,7 +29,7 @@ def _full_matrix(module, smoke=False):
                      modes=("timing","memory1"))
                 for execution,variant in product(("concurrent","sequential"),VARIANTS)]
     if module == "exp1b":
-        return [training("exp1b",variant,variant=variant,codec="dietgpu")
+        return [training("exp1b",variant,variant=variant,codec="sdp4bit",auto=False)
                 for variant in ("L0P0","L1P0","L1P1")]
     if module == "exp2":
         return [training("exp2",method,method,iterations=6)
@@ -76,13 +76,41 @@ def matrix(module, smoke=False, profile="quick"):
     cases = _full_matrix(module, smoke)
     if profile == "full":
         return cases
+    if module == "exp2":
+        cases = [training("exp2", method, method) for method in ("raw","old","runtime","ncclz","uccl","zip","compute")]
+        cases = [main_runtime() if c.method=="runtime" else c for c in cases]
+        cases += [training("exp2_controlled", method, method, controlled=True, auto=False)
+                  for method in ("old","ncclz","runtime")]
+        cases += [Case("exp2_dynamic","shape-budget-cache","runtime",op="ar",auto=True,
+                       environment={"SUITE_DYNAMIC_CACHE":"1"})]
+    if module == "exp3":
+        cases = [c for c in cases if not c.model or c.policy=="lower_memory"] + [main_runtime()]
+    if module == "exp5":
+        cases = [c for c in cases if c.group=="exp5_boundary" and c.repeat==1]
+        cases += [training("exp5_fallback", method+"-tp8",method,11264,tp=8) for method in COMPRESSED]
+        cases += [main_runtime()]
     if module in ("exp4", "exp4a", "exp4b"):
         cases = [case for case in cases if (
             case.group == "exp4a_single" and case.op == "ar" and case.size == 2*GIB
             and (case.method == "raw" or case.depth in ((1,2) if case.nodes == 1 else (4,8)))
             or case.group == "exp4a_chain" and case.op == "c3"
             or case.group == "exp4b" and case.size == 2*GIB)]
-    return [replace(case, warmup=1, iterations=1,
+    return [replace(case, warmup=3 if case.model else 5, iterations=3 if case.model else 20,
                     modes=(case.modes if module == "smoke" else
                            ("dual_nvml",) if "dual_nvml" in case.modes else ("memory1",)))
             for case in cases if case.repeat in (None, 1)]
+
+
+def main_runtime():
+    """One identical run serves cold start, default policy and sampling comparison."""
+    return training("exp2","runtime","runtime",policy="fewer_slices",modes=("dual_nvml",))
+
+
+def unique_cases(cases):
+    found={}
+    for case in cases:
+        key=(case.group,case.name)
+        if key in found and found[key]!=case:
+            raise ValueError(f"Conflicting settings for {key}")
+        found[key]=case
+    return list(found.values())

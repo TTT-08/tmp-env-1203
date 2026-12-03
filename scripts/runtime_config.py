@@ -1,15 +1,21 @@
 import os,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
+def codec_settings(codec, ablation=None):
+    """Shared codec source for both microbenchmarks and training."""
+    settings=(ROOT/'configs/codecs'/f'{codec}.toml').read_text()
+    if ablation is None:ablation=os.environ.get('BENCH_FIG9')=='1'
+    if ablation and codec=='sdp4bit':
+        settings=settings.replace('hadamard = true','hadamard = false')
+    return settings
+
 def configure(output,codec='sdp4bit',depth=1,auto=False,method='runtime'):
     output=Path(output);output.mkdir(parents=True,exist_ok=True)
     rank=os.environ.get('RANK','0')
     os.environ.setdefault('BENCH_POOL_BACKEND','vmm');os.environ.setdefault('NCCL_CUMEM_ENABLE','1')
     os.environ.setdefault('COCCL_STAGE_LIFETIME','1');os.environ.setdefault('COCCL_REUSE_PARENT_COMM','1')
     os.environ.setdefault('COCCL_STREAM_ORDERED_COALESCE','1')
-    settings=(ROOT/'configs/codecs'/f'{codec}.toml').read_text()
-    if os.environ.get('BENCH_FIG9')=='1' and codec=='sdp4bit':
-        settings=settings.replace('hadamard = true','hadamard = false')
+    settings=codec_settings(codec)
     cfg='[runtime]\nmode="normal"\ncompression_threshold_bytes=0\n[compressor_plugins]\ncompressors=["'+codec+'"]\nlibrary_path="'+str(ROOT/'build/plugins')+'"\n'
     for op in ['all_reduce','reduce_scatter','all_gather','all_to_all']:
         for scope in ['default','intra','inter']:cfg+=f'\n[normal.{op}.{scope}]\ncompressor="{codec}"\n[normal.{op}.{scope}.config]\n'+settings+'\n'

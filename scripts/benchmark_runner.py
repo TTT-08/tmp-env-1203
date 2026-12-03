@@ -58,10 +58,20 @@ def rank_aggregate(folder, case, mode, world):
         result["nvml_max_paired_gap_gib"] = max(
             abs(r["nvml"]["1"]["peak_bytes"] - r["nvml"]["20"]["peak_bytes"]) / GIB for r in ranks
         )
+    if case.group=="exp2_dynamic":
+        checks=[r.get("dynamic_cache",{}) for r in ranks]
+        if not all(c.get("passed") and len(c.get("shapes_bytes",[]))==2 and len(c.get("budgets_bytes",[]))==2 for c in checks):
+            raise ValueError("Missing dynamic cache verification")
+        result["dynamic_cache_pass"]=True
+        result["dynamic_cache_by_rank"]=checks
+    if case.variant and case.model and case.codec=="sdp4bit":
+        if not all(set(r.get("ablation_checks",{}))=={"dp","ag","tp"} for r in ranks):
+            raise ValueError("Missing SDP4Bit training role checks")
+        result["ablation_checks_by_rank"]=[r["ablation_checks"] for r in ranks]
     if case.model:
         if any(r.get("global_batch") != 128 or r.get("micro_batch") != 1 or r.get("tp") != case.tp for r in ranks):
             raise ValueError("Training rank output does not match batch or parallelism settings")
-        expected = {"NCCL_ALGO": None, "NCCL_PROTO": None, "NCCL_NVLS_ENABLE": "1"}
+        expected = {"NCCL_ALGO": None, "NCCL_PROTO": None, "NCCL_NVLS_ENABLE": None}
         if case.method == "raw" and any(r.get("nccl_policy") != expected for r in ranks):
             raise ValueError("Native training did not report the unrestricted NVLS policy")
         result["tokens_per_s"] = 128 * case.sequence / mean_seconds
@@ -150,7 +160,7 @@ def rank_aggregate(folder, case, mode, world):
         steady = [max(history[i]["seconds"] for history in histories)
                   for i in range(3, min(9, min(map(len,histories))))]
         result["step3_to8_mean_s"] = statistics.mean(steady) if steady else None
-        result["cold_reference"] = "Step3..8" if steady else "short measured step"
+        result["cold_reference"] = f"Step3..{min(8,min(map(len,histories))-1)}" if steady else "short measured step"
         result["cold_reference_mean_s"] = result["step3_to8_mean_s"] if steady else mean_seconds
         result["cold_wall_excess_s"] = result["step0_wall_s"] - result["cold_reference_mean_s"]
     if case.group == "exp4b":
@@ -158,7 +168,9 @@ def rank_aggregate(folder, case, mode, world):
         lines = diagnostics.splitlines()
         algo_lines = [line for line in lines if re.search(r"NCCL_ALGO.*"+case.algorithm,line,re.I)]
         proto_lines = [line for line in lines if re.search(r"NCCL_PROTO.*Simple",line,re.I)]
-        result["protocol_evidence"] = bool(algo_lines and proto_lines)
+        result["protocol_request_evidence"] = bool(algo_lines and proto_lines)
+        result["protocol_evidence"] = False  # Environment echoes do not establish the executed algorithm.
+        result["protocol_verification"] = "Inspect actual collective/kernel selection; request logs alone are insufficient"
         result["protocol_log_evidence"] = {"algorithm":algo_lines[:4],"protocol":proto_lines[:4]}
     if case.group == "exp4a_single" and case.method == "runtime" and result["max_selected_k"] != case.depth:
         raise ValueError(f"Runtime selected K={result['max_selected_k']} but requested K={case.depth}")
@@ -201,6 +213,7 @@ class Runner:
                 "--model", case.model, "--seq", str(case.sequence), "--tp", str(case.tp),
                 "--micro-batch", "1", "--global-batch", "128", "--recompute", "selective",
                 "--initialization", self.args.initialization,
+                "--depth",str(case.depth),"--auto" if case.auto else "--no-auto",
             ]
             if case.controlled:
                 command += ["--controlled"]
@@ -224,7 +237,7 @@ class Runner:
                     "SUITE_MAX_POOL_SLOTS", "SUITE_POOL_CAP_BYTES", "LOOMRT_TIE_BREAK_POLICY", "LOOMRT_TIE_BREAK",
                     "COCCL_PAPER_WORKSPACE", "COCCL_PAPER_WORKSPACE_BUDGET_BYTES",
                     "SUITE_DISABLE_REGISTRATION", "COCCL_A_INDEPENDENT_WINDOWS",
-                    "COCCL_PAPER_TARGET_SLICE_BYTES", "BENCH_FIG9"):
+                    "COCCL_PAPER_TARGET_SLICE_BYTES", "BENCH_FIG9", "SUITE_DYNAMIC_CACHE"):
             env.pop(key, None)
         env.update(case.environment)
         env.update(
@@ -234,8 +247,6 @@ class Runner:
             BENCH_ALIGNED_ASYNC="1", BENCH_SYNC_POLICY="async", BENCH_OUTPUT_MODE="sizes",
             BENCH_POOL_BACKEND="vmm", NCCL_CUMEM_ENABLE="1",
         )
-        if case.model:
-            env["NCCL_NVLS_ENABLE"] = "1"
         if case.method == "compute":
             env["SUITE_COMPUTE_ONLY"] = "1"
             env["INTRO_METHOD"] = "raw"

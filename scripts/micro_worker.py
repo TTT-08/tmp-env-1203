@@ -28,6 +28,7 @@ class UniqueId(C.Structure):
 class Transport:
     def __init__(self, args, rank, members, control, torch, dist):
         self.args = args
+        self.control = control
         self.rank = members.index(rank)
         self.world = len(members)
         self.nodes = len({r // int(os.environ["LOCAL_WORLD_SIZE"]) for r in members})
@@ -141,8 +142,8 @@ def work_buffers(args, transports, torch):
     elements = args.bytes // 4
 
     def data(transport, count=elements):
-        return torch.full((count,), (transport.rank + 1) / 32,
-                          device="cuda", dtype=torch.float32)
+        generator = torch.Generator(device="cuda").manual_seed(20261001 + transport.rank)
+        return torch.randn((count,),generator=generator,device="cuda",dtype=torch.float32)
 
     def empty(count=elements):
         return torch.empty(count, device="cuda", dtype=torch.float32)
@@ -189,23 +190,32 @@ def work_buffers(args, transports, torch):
 
 
 def validate_outputs(calls, transports, args, torch):
+    import torch.distributed as dist
     for op, lane, source, dest in calls:
-        world = transports[lane].world
+        transport = transports[lane]
+        world = transport.world
         indices = torch.linspace(0, dest.numel() - 1, steps=min(8192, dest.numel()),
                                  device="cuda", dtype=torch.float64).long()
-        actual = dest[indices]
-        summed = world * (world + 1) / 64
-        if args.op in {"c1", "c3", "chain"} or args.variant:
-            expected = torch.full_like(actual, summed * (world if op in {"ar", "a2a"} else 1))
-        elif args.op == "concurrent" and op == "ag":
-            peer = indices // source.numel()
-            offset = indices % source.numel()
-            expected = torch.where(offset < source.numel() // world,
-                                   torch.full_like(actual, summed), (peer + 1).float() / 32)
-        elif op in {"rs", "ar"} or args.op == "concurrent":
-            expected = torch.full_like(actual, summed)
+        actual = dest[indices].cpu()
+        if op == "ar":
+            expected = source[indices].cpu()
+            dist.all_reduce(expected,group=transport.control)
+        elif op == "rs":
+            offsets = torch.arange(world,device="cuda")[:,None]*dest.numel()+indices[None,:]
+            samples = source[offsets].cpu()
+            dist.all_reduce(samples,group=transport.control)
+            expected = samples[transport.rank]
         else:
-            expected = (indices // (dest.numel() // world) + 1).float() / 32
+            chunk = source.numel() if op == "ag" else source.numel()//world
+            offsets = indices.remainder(chunk)
+            if op == "a2a":
+                offsets = torch.arange(world,device="cuda")[:,None]*chunk+offsets[None,:]
+            samples = source[offsets].cpu()
+            peers = [torch.empty_like(samples) for _ in range(world)]
+            dist.all_gather(peers,samples,group=transport.control)
+            values = torch.stack(peers)
+            if op == "a2a":values = values[:,transport.rank,:]
+            expected = values[indices.cpu()//chunk,torch.arange(indices.numel())]
         tolerance = 1e-5 if args.method == "raw" or args.codec == "dietgpu" else 0.35
         error = (torch.linalg.vector_norm(actual - expected) /
                  torch.linalg.vector_norm(expected).clamp_min(1e-20)).item()
@@ -286,6 +296,16 @@ def main():
         lib.benchFollowupSetPrimitiveNamespace.restype = None
     calls = work_buffers(args, transports, torch)
     torch.cuda.synchronize()
+    if os.environ.get("SUITE_DYNAMIC_CACHE")=="1":
+        if args.method!="runtime" or args.op!="ar" or not args.auto:
+            raise ValueError("Dynamic cache verification requires runtime Auto AllReduce")
+        del calls
+        from dynamic_cache_check import run_dynamic
+        result=run_dynamic(args,transports,streams,runtime,torch,dist,validate_outputs)
+        (args.output/f"rank-{rank:02}.json").write_text(json.dumps(result,indent=2))
+        for transport in reversed(transports):transport.close()
+        dist.destroy_process_group()
+        return
 
     memory = None
     if mode == "memory1":
@@ -357,6 +377,7 @@ def main():
         "compression_scope": ("common codec adapter" if args.method in {"ncclz", "uccl", "zip"}
                               else "native collective entry"),
         "variant": args.variant, "execution": args.execution,
+        "input_distribution":"FP32 normal(0,1), generator seed 20261001 + communicator rank",
     }
     (args.output / f"rank-{rank:02}.json").write_text(json.dumps(result, indent=2))
     if control:

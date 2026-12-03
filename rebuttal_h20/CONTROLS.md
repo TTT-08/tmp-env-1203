@@ -24,14 +24,13 @@ Exp1A 的两组 communicator 都覆盖全部 16 rank。两条链均为 C3（RS�
 AG 消费 RS 输出的本地分片，所以吞吐按各调用真实输入字节累加，并同时输出全 rank 聚合吞吐。
 顺序对照使用相同的两组 communicator、应用缓冲与提交顺序，全部操作放到同一 CUDA stream。
 
-Exp1B 使用现有 DietGPU 训练路径，三个档位固定相同 codec 和调用范围。
-该路径覆盖 FP32 DP RS、BF16 参数 AG 与主要 TP AR，保留非目标框架通信，
-能够让多个运行时通信器参与真实通信–计算重叠。参数为 probBits=10、batchFrames=16。
-每个 rank 必须观察到 DP、AG、TP 三种接入角色，缺少任一角色时该用例失败。
+Exp1B 三档统一 SDP4Bit groupCount=32、4-bit Symmetric、hadamard=false，K1、Auto 关闭。
+Python 适配器开放已有 BF16 编解码入口，覆盖 FP32 DP RS、BF16 参数 AG 与主要 TP AR，保留非目标框架通信。
+AG/TP 是有损压缩接入，每个 rank 必须观察到 DP、AG、TP 三角色并通过有限值和相对 L2 数值门禁；缺失或失败时该用例失败。
+该短测不能证明收敛；真正通信–计算重叠仍需设备时间线验证。具体证据边界见 TEST_PLAN.md。
 
-默认 quick 保持以上开关、负载和正确性门禁，每配置仅预热 1 步、测量 1 步。
-双流的 5+20 轮下限仅适用于 full；quick 显式传入 --quick-test。
-时间与 NVML 在同次启动采集，不混用 full 的独立时间测量；单样本不报告标准差或 RSD。
+默认 quick 保持开关与负载：训练 3 步预热、3 步测量；通信 5 轮预热、20 轮测量，每配置仅启动一次。
+时间与 NVML 同次采集，不混用 full 的独立测量；报告进程内样本标准差，不报告跨启动 RSD。
 
 ## 原始日志核对
 
