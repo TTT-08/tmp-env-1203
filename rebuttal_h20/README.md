@@ -1,5 +1,7 @@
 # H20 五组短实验操作说明
 
+所需 Qwen3-14B 模型、硬件和训练参数集中在 [QWEN3_CONFIG.md](QWEN3_CONFIG.md)。
+
 优先执行 exp1a 和 exp1b。训练默认 warmup 3 步、计时 5 步，总计 8 步。
 冷启动实验跑 9 步，采样稳定性实验每次跑 6 步。
 单次独立进程启动和 Auto profiling 的耗时也计入用例墙钟记录。

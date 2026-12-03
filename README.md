@@ -1,6 +1,7 @@
 # H20 通信与显存补充实验
 
 当前入口集中在 [rebuttal_h20/README.md](rebuttal_h20/README.md)。
+所需模型、硬件、并行和训练参数见 [Qwen3 配置清单](rebuttal_h20/QWEN3_CONFIG.md)。
 先运行双流/顺序完整消融 exp1a 和短训练消融 exp1b，再运行冷启动、分片策略、拓扑协议和重复性实验。
 
 ```bash
