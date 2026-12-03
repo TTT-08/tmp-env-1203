@@ -2,12 +2,12 @@
 
 当前入口集中在 [rebuttal_h20/README.md](rebuttal_h20/README.md)。
 所需模型、硬件、并行和训练参数见 [Qwen3 配置清单](rebuttal_h20/QWEN3_CONFIG.md)。
-先运行双流/顺序完整消融 exp1a 和短训练消融 exp1b，再运行冷启动、分片策略、拓扑协议和重复性实验。
+默认使用 quick 单次短测：所有配置保留，每配置预热 1 步、测量 1 步，时间与显存在同次启动采集。
+先运行双流/顺序完整消融 exp1a 和短训练消融 exp1b，再运行冷启动、分片策略、拓扑协议和采样/显存边界实验。
 
 ```bash
 bash rebuttal_h20/build_and_check.sh
-bash rebuttal_h20/run_all.sh exp1a --run-id h20-01
-bash rebuttal_h20/run_all.sh exp1b --run-id h20-01
+bash rebuttal_h20/run_all.sh all --run-id quick01
 ```
 
 | 路径 | 用途 |

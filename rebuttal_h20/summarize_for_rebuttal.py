@@ -13,14 +13,26 @@ from metrics_common import number, fmt, reduction, ratio, range_text, load_rows
 
 def summarize(root):
     rows=load_rows(root)
+    campaign=root/"campaign.json"
+    profile=json.loads(campaign.read_text()).get("profile","full") if campaign.exists() else ("quick" if any(row.get("profile")=="quick" for row in rows) else "full")
+    if any(row.get("profile","full")!=profile for row in rows):
+        raise ValueError("Mixed quick and full measurements. Use separate run IDs.")
+    quick=profile=="quick"
     def one(group,**conditions):
         found=[row for row in rows if row["group"]==group and all(row.get(k)==v for k,v in conditions.items())]
+        if not found and quick and conditions.get("mode")=="timing":
+            sampled={**conditions,"mode":"memory1"}
+            found=[row for row in rows if row["group"]==group and all(row.get(k)==v for k,v in sampled.items())]
         return found[0] if len(found)==1 else None
     lines=["# H20 补充实验汇总","",f"运行批次 {root.name}。原始 rank 数据与各用例状态保存在本目录。",
            "缺失、失败和 OOM 保留状态。比例只使用成功且条件匹配的测量。","",
            "## G2（Exp 1A 与 1B）","",
            "| 执行 | 档位 | 状态 | 池峰值 GiB | NVML 峰值 GiB | 通信 GB/s | 步间标准差 s | Stall % |",
            "|---|---|---|---:|---:|---:|---:|---:|"]
+    if quick:
+        lines[4:4]=["单次短测：每配置预热 1 步、测量 1 步；时间与 NVML 显存在同一次启动采集。",
+                    "时间为采样开启时的初步值；单个样本不计算标准差、跨启动 RSD 或 OOM 概率。",
+                    "冷启动参考为该次测量步，尚未取得 Step3..8 稳态数据。",""]
     variants=("L0P0","L1P0","L0P1","L1P1","L1P1_cap")
     for execution in ("concurrent","sequential"):
         for variant in variants:
@@ -70,26 +82,28 @@ def summarize(root):
         lines.append(f"训练 {key} 相对变化 {fmt(-change if change is not None else None,'%')}。")
 
     lines+=["","## R1_2（Exp 5）",""]
-    launches=[one("exp5_feasible",repeat=i,mode="dual_nvml") for i in range(1,6)]
+    repeats=1 if quick else 5
+    launches=[one("exp5_feasible",repeat=i,mode="dual_nvml") for i in range(1,repeats+1)]
     good=[row for row in launches if number(row,"tokens_per_s") is not None]
-    complete=len(good)==5
-    rsd=statistics.stdev([r["tokens_per_s"] for r in good])/statistics.mean([r["tokens_per_s"] for r in good])*100 if complete else None
+    complete=len(good)==repeats
+    rsd=statistics.stdev([r["tokens_per_s"] for r in good])/statistics.mean([r["tokens_per_s"] for r in good])*100 if complete and repeats>1 else None
     gaps=[number(r,"nvml_max_paired_gap_gib") for r in launches]
     gap=max(gaps) if complete and all(v is not None for v in gaps) else None
-    lines += [f"完整独立启动 {len(good)}/5，吞吐 RSD {fmt(rsd,'%')}，"
+    rsd_text="不计算（仅一次启动）" if quick else fmt(rsd,'%')
+    lines += [f"完整独立启动 {len(good)}/{repeats}，吞吐 RSD {rsd_text}，"
               f"同一 1 ms 轨迹下采样 20 ms 的最大峰值差 {fmt(gap,' GiB')}。","",
               "| 11264 边界后端 | 成功 | CUDA OOM | 其他失败 | 缺失 |","|---|---:|---:|---:|---:|"]
-    if complete:
+    if complete and not quick:
         speeds=[r["tokens_per_s"] for r in good]
         lines.insert(-2,f"五次稳态吞吐均值 {fmt(statistics.mean(speeds),' tokens/s')}，样本标准差 {fmt(statistics.stdev(speeds),' tokens/s')}。")
     for method in ("runtime","raw","old","ncclz","uccl","zip"):
-        tests=[one("exp5_boundary",method=method,repeat=i) for i in range(1,6)]
+        tests=[one("exp5_boundary",method=method,repeat=i) for i in range(1,repeats+1)]
         states=[r["status"] if r else "missing" for r in tests]
         lines.append(f"| {method} | {states.count('ok')} | {states.count('oom')} | "
                      f"{sum(x not in ('ok','oom','missing') for x in states)} | {states.count('missing')} |")
 
     lines+=["","## R1_5 与 R3_4（Exp 2）","",
-            "| 后端 | 状态 | 稳态 s/step | 步间标准差 s | Step 0 s | 内部 setup s | Step0−mean(Step3..8) s | 唯一键数 |",
+            "| 后端 | 状态 | 测量 s/step | 步间标准差 s | Step 0 s | 内部 setup s | Step0−参考步 s | 唯一键数 |",
             "|---|---|---:|---:|---:|---:|---:|---:|"]
     for method in ("raw","old","runtime"):
         row=one("exp2",method=method,mode="timing")
@@ -143,7 +157,7 @@ def summarize(root):
         if k is not None:ks.append(k)
         metric="tokens_per_s" if row["model"] else "throughput_gbs"
         value=reduction(number(base,metric),number(row,metric))
-        if row["mode"]=="timing" and value is not None:loss.append(value)
+        if (row["mode"]=="timing" or quick and row["mode"]=="memory1") and value is not None:loss.append(value)
         value=reduction(number(base,"nvml_peak_1ms_gib"),number(row,"nvml_peak_1ms_gib"))
         if row["mode"]=="memory1" and value is not None:memory.append(value)
     lines += [f"lower_memory 最大 K {max(ks) if ks else 'unmeasured'}，"

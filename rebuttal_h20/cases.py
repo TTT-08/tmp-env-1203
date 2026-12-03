@@ -1,5 +1,6 @@
 """The five short experiment modules."""
 from itertools import product
+from dataclasses import replace
 from experiment_matrix import Case, MIB, GIB, COMPRESSED
 from ablation_control import VARIANTS
 
@@ -13,7 +14,7 @@ def training(group, name, method="runtime", sequence=8192, **kwargs):
     return Case(group, name, method, **settings)
 
 
-def matrix(module, smoke=False):
+def _full_matrix(module, smoke=False):
     if module == "smoke":
         cases=[Case("smoke",variant,"runtime",nodes=1,op="c1",size=16*MIB,
                      warmup=1,iterations=2,variant=variant)
@@ -50,7 +51,7 @@ def matrix(module, smoke=False):
         for nodes,op,method in product((1,2),("c1","c3"),("runtime",*COMPRESSED)):
             cases.append(Case("exp4a_chain",f"{nodes}n-{op}-{method}",method,
                               nodes,op,modes=("memory1",)))
-        return cases+(matrix("exp4b") if module=="exp4" else [])
+        return cases+(_full_matrix("exp4b") if module=="exp4" else [])
     if module == "exp4b":
         return [Case("exp4b",f"{size//MIB}m-{method}-{algo}",method,op="ar",
                      size=size,algorithm=algo,
@@ -65,3 +66,16 @@ def matrix(module, smoke=False):
                   for i,method in product(range(1,6),("runtime","raw",*COMPRESSED))]
         return feasible+boundary
     raise ValueError(module)
+
+
+def matrix(module, smoke=False, profile="quick"):
+    """Keep every configuration; quick runs merge timing/memory and remove repeats."""
+    if profile not in ("quick", "full"):
+        raise ValueError("Unknown experiment profile")
+    cases = _full_matrix(module, smoke)
+    if profile == "full":
+        return cases
+    return [replace(case, warmup=1, iterations=1,
+                    modes=(case.modes if module == "smoke" else
+                           ("dual_nvml",) if "dual_nvml" in case.modes else ("memory1",)))
+            for case in cases if case.repeat in (None, 1)]

@@ -9,7 +9,7 @@ class MemoryInfo(C.Structure):
 
 
 class DeviceMemory:
-    def __init__(self, intervals, torch, downsample=False):
+    def __init__(self, intervals, torch, downsample=False, endpoints=False):
         device = torch.cuda.get_device_properties(torch.cuda.current_device())
         identifier = str(getattr(device, "uuid", "") or "")
         if not identifier:
@@ -30,6 +30,8 @@ class DeviceMemory:
         self.start_ns = None
         self.downsample = downsample
         self.trace = []
+        self.endpoints = endpoints
+        self.endpoint_samples = []
 
     @staticmethod
     def check(code):
@@ -73,15 +75,29 @@ class DeviceMemory:
 
     def start(self):
         self.start_ns = time.monotonic_ns()
+        if self.endpoints:
+            self.endpoint_samples = [(0, self.read())]
         for interval in self.intervals:
             thread = threading.Thread(target=self._sample, args=(interval,), daemon=True)
             self.threads.append(thread)
             thread.start()
 
     def finish(self):
+        if self.endpoints:
+            value = self.read()
+            self.endpoint_samples.append((time.monotonic_ns() - self.start_ns, value))
         self.stop_signal.set()
         for thread in self.threads:
             thread.join()
+        if self.endpoints:
+            sample = self.results["1"]
+            sample["periodic_samples"] = sample["samples"]
+            sample["endpoint_samples"] = len(self.endpoint_samples)
+            sample["samples"] += len(self.endpoint_samples)
+            sample["peak_bytes"] = max(sample["peak_bytes"] or 0,
+                                       *(used for _, used in self.endpoint_samples))
+            if self.downsample:
+                self.trace = sorted(self.trace + self.endpoint_samples)
         if self.downsample:
             self.results["20"] = downsample_trace(self.trace,20)
             self.results["1"]["trajectory_ns_bytes"] = self.trace

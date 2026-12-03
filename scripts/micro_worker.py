@@ -227,11 +227,14 @@ def main():
     parser.add_argument("--pool-mode", choices=["primitive_private", "shared_pool", "single_slot_cap"])
     parser.add_argument("--variant", choices=["L0P0", "L1P0", "L0P1", "L1P1", "L1P1_cap"])
     parser.add_argument("--execution", choices=["concurrent", "sequential"], default="concurrent")
+    parser.add_argument("--quick-test", action="store_true")
     args = parser.parse_args()
+    if args.warmup < 1 or args.iterations < 1:
+        parser.error("At least one warmup and one measured iteration are required")
     rank, world, local = (int(os.environ[k]) for k in ("RANK", "WORLD_SIZE", "LOCAL_WORLD_SIZE"))
     mode = os.environ.get("SUITE_MEASURE_MODE", "timing")
     if args.op == "concurrent":
-        if not (args.pool_mode or args.variant) or args.method != "runtime" or args.warmup < 5 or args.iterations < 20:
+        if not (args.pool_mode or args.variant) or args.method != "runtime" or (not args.quick_test and (args.warmup < 5 or args.iterations < 20)):
             parser.error("Exp 1 requires runtime pool mode, at least five warmups and twenty timed iterations")
         os.environ.update(COCCL_PAPER_WORKSPACE="unified", COCCL_STAGE_LIFETIME="1")
         if args.pool_mode == "single_slot_cap":
@@ -287,7 +290,7 @@ def main():
     memory = None
     if mode == "memory1":
         from device_memory import DeviceMemory
-        memory = DeviceMemory([1], torch)
+        memory = DeviceMemory([1], torch, endpoints=args.quick_test)
         base_used = memory.read()
         memory.start()
 

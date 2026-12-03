@@ -73,7 +73,7 @@ from bench_stats import RuntimeStats
 from device_memory import DeviceMemory
 measurement_mode=os.environ.get('SUITE_MEASURE_MODE','timing')
 nvml_intervals={'memory1':[1],'dual_nvml':[1]}.get(measurement_mode)
-memory=DeviceMemory(nvml_intervals,torch,downsample=measurement_mode=='dual_nvml') if nvml_intervals else None
+memory=DeviceMemory(nvml_intervals,torch,downsample=measurement_mode=='dual_nvml',endpoints=os.environ.get('SUITE_QUICK_TEST')=='1') if nvml_intervals else None
 runtime=RuntimeStats() if a.method=='coccl' else None
 pool_control=None
 if a.variant:

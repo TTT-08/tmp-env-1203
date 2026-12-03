@@ -44,7 +44,7 @@ def rank_aggregate(folder, case, mode, world):
     if mean_seconds <= 0:
         raise ValueError("Time measurement must be positive")
     result = {
-        "mean_step_s": mean_seconds, "std_step_s": statistics.stdev(step_seconds) if len(step_seconds)>1 else 0,
+        "mean_step_s": mean_seconds, "std_step_s": statistics.stdev(step_seconds) if len(step_seconds)>1 else None,
         "timed_wall_ms": wall_seconds * 1000, "world": world,
     }
     for period in ("1", "20"):
@@ -150,8 +150,9 @@ def rank_aggregate(folder, case, mode, world):
         steady = [max(history[i]["seconds"] for history in histories)
                   for i in range(3, min(9, min(map(len,histories))))]
         result["step3_to8_mean_s"] = statistics.mean(steady) if steady else None
-        result["cold_wall_excess_s"] = (result["step0_wall_s"] - result["step3_to8_mean_s"]
-                                       if steady else None)
+        result["cold_reference"] = "Step3..8" if steady else "short measured step"
+        result["cold_reference_mean_s"] = result["step3_to8_mean_s"] if steady else mean_seconds
+        result["cold_wall_excess_s"] = result["step0_wall_s"] - result["cold_reference_mean_s"]
     if case.group == "exp4b":
         diagnostics = "\n".join(path.read_text(errors="replace") for path in folder.glob("launcher-*.log"))
         lines = diagnostics.splitlines()
@@ -193,6 +194,8 @@ class Runner:
             "--method", method, "--codec", case.codec,
             "--warmup", str(case.warmup), "--iterations", str(case.iterations),
         ]
+        if not case.model and getattr(self.args,"profile","full")=="quick":
+            command += ["--quick-test"]
         if case.model:
             command += [
                 "--model", case.model, "--seq", str(case.sequence), "--tp", str(case.tp),
@@ -226,6 +229,7 @@ class Runner:
         env.update(case.environment)
         env.update(
             CASE_NNODES=str(case.nodes), SUITE_MEASURE_MODE=mode,
+            SUITE_QUICK_TEST="1" if getattr(self.args,"profile","full")=="quick" else "0",
             INTRO_METHOD="coccl" if case.method=="runtime" else case.method,
             BENCH_ALIGNED_ASYNC="1", BENCH_SYNC_POLICY="async", BENCH_OUTPUT_MODE="sizes",
             BENCH_POOL_BACKEND="vmm", NCCL_CUMEM_ENABLE="1",
@@ -244,7 +248,8 @@ class Runner:
         folder = self.root / case.group / case.name / mode
         summary = folder / "summary.json"
         marker = folder / "case.json"
-        context = {"initialization": self.args.initialization, "mock_data": os.environ.get("MOCK_DATA","1")}
+        context = {"initialization": self.args.initialization, "mock_data": os.environ.get("MOCK_DATA","1"),
+                   "profile":getattr(self.args,"profile","full")}
         conditions = json.loads(json.dumps({**asdict(case), **context, "mode": mode}))
         if summary.is_file():
             report = json.loads(summary.read_text())
