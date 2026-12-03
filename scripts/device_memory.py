@@ -9,7 +9,7 @@ class MemoryInfo(C.Structure):
 
 
 class DeviceMemory:
-    def __init__(self, intervals, torch):
+    def __init__(self, intervals, torch, downsample=False):
         device = torch.cuda.get_device_properties(torch.cuda.current_device())
         identifier = str(getattr(device, "uuid", "") or "")
         if not identifier:
@@ -28,6 +28,8 @@ class DeviceMemory:
         self.results = {}
         self.errors = {}
         self.start_ns = None
+        self.downsample = downsample
+        self.trace = []
 
     @staticmethod
     def check(code):
@@ -51,6 +53,8 @@ class DeviceMemory:
                     break
                 value = self.read()
                 now = time.monotonic_ns()
+                if self.downsample:
+                    self.trace.append((now - self.start_ns, int(value)))
                 peak = max(peak, value)
                 samples += 1
                 if previous is not None:
@@ -78,7 +82,22 @@ class DeviceMemory:
         self.stop_signal.set()
         for thread in self.threads:
             thread.join()
+        if self.downsample:
+            self.results["20"] = downsample_trace(self.trace,20)
+            self.results["1"]["trajectory_ns_bytes"] = self.trace
         self.nvml.nvmlShutdown()
         if self.errors or any(not x["samples"] for x in self.results.values()):
             raise RuntimeError(f"Incomplete NVML observation: {self.errors}")
         return self.results
+
+
+def downsample_trace(trace, interval_ms):
+    selected = []
+    next_ns = interval_ms * 1_000_000
+    for timestamp, used in trace:
+        if timestamp >= next_ns:
+            selected.append((timestamp, used))
+            next_ns = (timestamp // (interval_ms * 1_000_000) + 1) * interval_ms * 1_000_000
+    return {"peak_bytes": max((used for _,used in selected), default=None),
+            "samples":len(selected),"target_interval_ms":interval_ms,
+            "source":"same 1 ms trajectory; first observation at each elapsed 20 ms boundary"}

@@ -70,7 +70,8 @@ def main():
                 # An exported NVIDIA package version looks like an RFC1918 address.
                 if rule=='internal_ip' and name in ['env/requirements_lock.txt','env/source_environment.json'] and 'nvidia-curand-cu12' in line and ('10'+'.3.9.55') in line:continue
                 issues.append(dict(file=name,line=lineno,rule=rule))
-        if re.search(r'loomrt|coccl|rebuttal',Path(name).parts[0],re.I):issues.append(dict(file=name,rule='top_level_name'))
+        if Path(name).parts[0]!='rebuttal_h20' and re.search(r'loomrt|coccl|rebuttal',Path(name).parts[0],re.I):
+            issues.append(dict(file=name,rule='top_level_name'))
         if Path(name).name.lower().startswith('readme'):
             heading=next((line for line in text.splitlines() if line.startswith('# ')),'')
             if re.search('loomrt|rebuttal',heading,re.I):

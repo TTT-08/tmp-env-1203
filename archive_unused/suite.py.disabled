@@ -116,7 +116,7 @@ def rank_aggregate(folder, case, mode, world):
         result["completed_input_bytes"] = completed
         result["throughput_gbs"] = completed / wall_seconds / 1e9
         result["cluster_throughput_gbs"] = result["throughput_gbs"] * world
-        if case.pool_mode:
+        if case.pool_mode or case.variant:
             rank_wait = [r["after"]["slot_wait_ms"] - r["before"]["slot_wait_ms"] for r in ranks]
             result["slot_wait_ms_by_rank"] = rank_wait
             result["slot_wait_calls_by_rank"] = [
@@ -148,6 +148,17 @@ def rank_aggregate(folder, case, mode, world):
     if counters:
         result["pool_peak_gib"] = max(row["pool_peak_bytes"] for row in counters) / GIB
         result["max_selected_k"] = max(row["max_selected_k"] for row in counters)
+    if case.model:
+        result["step0_wall_s"] = max(history[0]["seconds"] for history in histories)
+        steady = [max(history[i]["seconds"] for history in histories)
+                  for i in range(3, min(9, min(map(len,histories))))]
+        result["step3_to8_mean_s"] = statistics.mean(steady) if steady else None
+        result["cold_wall_excess_s"] = (result["step0_wall_s"] - result["step3_to8_mean_s"]
+                                       if steady else None)
+    if case.group == "exp4b":
+        diagnostics = "\n".join(path.read_text(errors="replace") for path in folder.glob("launcher-*.log"))
+        result["protocol_evidence"] = bool(re.search(r"Simple", diagnostics, re.I)
+                                            and re.search(case.algorithm, diagnostics, re.I))
     if case.group == "exp2_single" and case.method == "runtime" and result["max_selected_k"] != case.depth:
         raise ValueError(f"Runtime selected K={result['max_selected_k']} but requested K={case.depth}")
     return result
@@ -198,12 +209,16 @@ class Runner:
                 command += ["--auto"]
             if case.pool_mode:
                 command += ["--pool-mode", case.pool_mode]
+        if case.variant:
+            command += ["--variant", case.variant]
+        if not case.model:
+            command += ["--execution", case.execution]
         return command
 
     def environment(self, case, mode):
         env = os.environ.copy()
         for key in (*POLICY_ENV, "SUITE_COMPUTE_ONLY", "SUITE_SHARED_CODEC",
-                    "SUITE_MAX_POOL_SLOTS", "SUITE_POOL_CAP_BYTES", "LOOMRT_TIE_BREAK_POLICY",
+                    "SUITE_MAX_POOL_SLOTS", "SUITE_POOL_CAP_BYTES", "LOOMRT_TIE_BREAK_POLICY", "LOOMRT_TIE_BREAK",
                     "COCCL_PAPER_WORKSPACE", "COCCL_PAPER_WORKSPACE_BUDGET_BYTES",
                     "SUITE_DISABLE_REGISTRATION", "COCCL_A_INDEPENDENT_WINDOWS",
                     "COCCL_PAPER_TARGET_SLICE_BYTES"):
@@ -221,7 +236,7 @@ class Runner:
             env["SUITE_COMPUTE_ONLY"] = "1"
             env["INTRO_METHOD"] = "raw"
         if case.policy:
-            env["LOOMRT_TIE_BREAK_POLICY"] = case.policy
+            env["LOOMRT_TIE_BREAK"] = case.policy
         return env
 
     def trial(self, case, mode):

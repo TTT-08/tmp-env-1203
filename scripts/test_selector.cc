@@ -20,4 +20,9 @@ int main(){
   c[1].scoreUs=std::numeric_limits<double>::quiet_NaN();assert(cocclSelectPipelineCandidate(c,4,0)==0);
   assert(cocclSelectPipelineCandidate(nullptr,0,0)==-1);
   setenv("LOOMRT_TIE_BREAK_POLICY","invalid",1);assert(cocclSelectPipelineCandidate(c,4,0)==-1);
+  unsetenv("LOOMRT_TIE_BREAK_POLICY");
+  setenv("LOOMRT_TIE_BREAK","lower_memory",1);
+  assert(cocclSelectPipelineCandidate(c,4,0)==2);
+  setenv("LOOMRT_TIE_BREAK_POLICY","fewer_slices",1);
+  assert(cocclSelectPipelineCandidate(c,4,0)==-1);
 }

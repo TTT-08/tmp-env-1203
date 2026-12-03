@@ -17,6 +17,7 @@ p.add_argument('--shape-sequence',default='')
 p.add_argument('--verify-hf',action='store_true',help='Optional full HF model comparison; uses additional GPU memory')
 p.add_argument('--recompute',choices=['none','selective','full'],default='selective')
 p.add_argument('--controlled',action='store_true')
+p.add_argument('--variant',choices=['L0P0','L1P0','L0P1','L1P1','L1P1_cap'])
 p.add_argument('--dynamic-check',action='store_true')
 a=p.parse_args();out=Path(a.output);world=int(os.environ['WORLD_SIZE']);rank=int(os.environ['RANK'])
 out.mkdir(parents=True,exist_ok=True)
@@ -60,18 +61,34 @@ if a.method=='uccl':os.environ.update(UZIP_NCCL_ENABLE='1',UZIP_NCCL_CODEC_ENABL
 if a.method in ('ncclz','zip','uccl') and not shared_codec:
  for key,value in [('NCCL_MIN_NCHANNELS','16'),('NCCL_MAX_NCHANNELS','16'),('NCCL_BUFFSIZE','8388608')]:os.environ.setdefault(key,value)
 sys.path.insert(0,str(M));os.environ['CUDA_DEVICE_MAX_CONNECTIONS']='1'
+if a.variant:
+    from ablation_control import configure_variant
+    configure_variant(a.variant)
+    if a.method!='coccl':p.error('Ablation requires the runtime backend')
+    if a.codec=='sdp4bit':
+        cfg.write_text(cfg.read_text().replace('hadamard = true','hadamard = false'))
 import torch,torch.distributed as dist
 torch.set_num_threads(1);torch.cuda.set_device(int(os.environ['LOCAL_RANK']))
 from bench_stats import RuntimeStats
 from device_memory import DeviceMemory
 measurement_mode=os.environ.get('SUITE_MEASURE_MODE','timing')
-nvml_intervals={'memory1':[1],'dual_nvml':[1,20]}.get(measurement_mode)
-memory=DeviceMemory(nvml_intervals,torch) if nvml_intervals else None
+nvml_intervals={'memory1':[1],'dual_nvml':[1]}.get(measurement_mode)
+memory=DeviceMemory(nvml_intervals,torch,downsample=measurement_mode=='dual_nvml') if nvml_intervals else None
 runtime=RuntimeStats() if a.method=='coccl' else None
+pool_control=None
+if a.variant:
+    from ablation_control import PoolControl
+    pool_control=PoolControl(runtime.lib,a.variant)
 from common_backend import Backend
 import coccl_group_backend as gb
 import intro_policy
 intro_policy.install(gb)
+if pool_control:
+    original_execute=gb.CocclBackend.execute
+    def ablation_execute(self,x,y,dtype):
+        pool_control.select(self.comm,{'dp':1,'ag':2,'tp':3}[self.role])
+        return original_execute(self,x,y,dtype)
+    gb.CocclBackend.execute=ablation_execute
 if os.environ.get('SUITE_COMPUTE_ONLY')=='1':
     from compute_reference import install
     install(dist)
@@ -317,6 +334,10 @@ print('PROGRESS training_entry',flush=True)
 runpy.run_path(str(M/'pretrain_gpt.py'),run_name='__main__')
 if backend is None or backend.calls==0:raise RuntimeError('no custom parameter AllGather observed')
 if len(rows)!=a.warmup+a.iterations:raise RuntimeError('incomplete training steps')
+if a.variant and a.codec=='dietgpu':
+    roles={ctx.role for ctx in gb.contexts if isinstance(ctx,gb.CocclBackend) and not isinstance(ctx,gb.ExternalBackend) and ctx.calls>0}
+    if not {'dp','ag','tp'}<=roles:
+        raise RuntimeError('Incomplete multi-domain ablation roles: '+str(sorted(roles)))
 if a.controlled and not any(kind=='SDP4Bit DP RS' for kind,_,_ in scope):
     raise RuntimeError('Controlled training did not execute its compressed DP ReduceScatter')
 result=dict(compute_only=os.environ.get('SUITE_COMPUTE_ONLY')=='1',mock_data=a.mock_data,shape_sequence=shape_sequence,initialization=a.initialization,initialization_seed=20261001,model_variant=a.model,model_config=model_config,weights_source=str(model_dir) if a.initialization=='pretrained' else None,tokenizer_source=str(tokenizer_dir),native_flags={k:v for k,v in os.environ.items() if k.startswith(('NCCLZ_','UZIP_','COCCL_')) or k in ('NCCL_BUFFSIZE','NCCL_MIN_NCHANNELS','NCCL_MAX_NCHANNELS')},method=a.method,model=str(model_dir) if a.initialization=='pretrained' else 'random-Qwen3-'+a.model,rank=rank,world=world,seq=a.seq,micro_batch=a.micro_batch,
@@ -328,6 +349,7 @@ result['nccl_policy']={key:os.environ.get(key) for key in ('NCCL_ALGO','NCCL_PRO
 result['scope_signature']=[list(key)+[count] for key,count in sorted(scope.items())]
 (out/f'rank-{rank:02}.json').write_text(json.dumps(result,indent=2))
 backend.close()
+if pool_control:pool_control.clear()
 if dp_backend:dp_backend.close()
 if tp_backend:tp_backend.close()
 if dist.is_initialized():dist.destroy_process_group()

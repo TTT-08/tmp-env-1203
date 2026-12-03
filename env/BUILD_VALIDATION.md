@@ -1,15 +1,17 @@
-# Build and launch checks
+# 源码验证记录
 
-The A800 build machine used GCC 11.4.0 and CUDA Toolkit 12.8 for the checks in this revision.
+当前短实验重组在 A800 登录节点的临时目录完成了以下检查，使用 GCC 11.4.0、CUDA Toolkit 12.8 和 CMake 3.31.12。
 
-| Check | Result |
-| --- | --- |
-| Python bytecode compilation | Passed for 73 source files |
-| Bash syntax | Passed for 17 scripts |
-| Selector behavior | Host tests passed for both tie-break policies, the default, the 3% band and a workspace budget |
-| Runtime counters | Host tests passed for VMM accounting, exact key deduplication and selected slice maxima |
-| Runtime compilation | Passed for 12 relevant C++ objects |
-| CUDA and profiling | The common codec adapter compiled for sm_90. The CUPTI probe compiled and linked with the Toolkit's headers and libraries |
-| Experiment logic | The default dry run emits 237 fixed conditions plus the boundary-selection plan. Fixture checks covered the interval, boundary and report calculations |
+| 检查 | 结果 |
+|---|---|
+| Python 字节码编译 | 75 个源文件通过 |
+| Bash 语法 | 25 个脚本通过 |
+| C++ 选择器 | 新 LOOMRT_TIE_BREAK、旧变量兼容、冲突检测、默认策略、预算和 3% 容差测试通过 |
+| 内部统计 | 分配水位、精确键去重、最大分片计数的主机测试通过 |
+| C++ 编译 | 12 个相关编译单元通过 |
+| CUDA / CUPTI | 公共适配器 sm_90 编译通过，设备时间线探针编译和链接通过 |
+| 新实验矩阵 | 327 个固定条件启动预演通过，训练步数上限检查通过 |
+| 汇总计算 | 消融降幅、贡献占比、冷启动回本、成功/OOM 计数及同轨迹下采样的构造数据测试通过 |
 
-These checks exercise the changed sources and do not include a complete relink of every transport library or GPU benchmark runs. Use the H20 environment check and the small smoke suite before collecting results.
+本次验证包含改动源文件的定向编译，未在 A800 完整重编全部依赖库，也未申请 GPU 作业。
+H20 操作者应运行 rebuttal_h20/build_and_check.sh，完成现场完整编译与单机五档冒烟，再执行正式实验。

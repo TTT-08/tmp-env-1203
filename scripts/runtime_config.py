@@ -8,6 +8,8 @@ def configure(output,codec='sdp4bit',depth=1,auto=False,method='runtime'):
     os.environ.setdefault('COCCL_STAGE_LIFETIME','1');os.environ.setdefault('COCCL_REUSE_PARENT_COMM','1')
     os.environ.setdefault('COCCL_STREAM_ORDERED_COALESCE','1')
     settings=(ROOT/'configs/codecs'/f'{codec}.toml').read_text()
+    if os.environ.get('BENCH_FIG9')=='1' and codec=='sdp4bit':
+        settings=settings.replace('hadamard = true','hadamard = false')
     cfg='[runtime]\nmode="normal"\ncompression_threshold_bytes=0\n[compressor_plugins]\ncompressors=["'+codec+'"]\nlibrary_path="'+str(ROOT/'build/plugins')+'"\n'
     for op in ['all_reduce','reduce_scatter','all_gather','all_to_all']:
         for scope in ['default','intra','inter']:cfg+=f'\n[normal.{op}.{scope}]\ncompressor="{codec}"\n[normal.{op}.{scope}.config]\n'+settings+'\n'

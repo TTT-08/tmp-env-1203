@@ -31,7 +31,10 @@ inline int cocclSelectPipelineCandidate(const cocclPipelineCandidate* c,int n,si
     if (c[i].valid && c[i].sliceBytes && std::isfinite(c[i].scoreUs) && c[i].scoreUs>=0 && (!budget || c[i].workspaceBytes<=budget))
       best=std::fmin(best,c[i].scoreUs);
   if (!std::isfinite(best)) return -1;
-  const char* order = std::getenv("LOOMRT_TIE_BREAK_POLICY");
+  const char* order = std::getenv("LOOMRT_TIE_BREAK");
+  const char* legacyOrder = std::getenv("LOOMRT_TIE_BREAK_POLICY");
+  if (order && legacyOrder && std::strcmp(order, legacyOrder)) return -1;
+  if (!order) order = legacyOrder;
   if (order && std::strcmp(order, "fewer_slices") &&
       std::strcmp(order, "lower_memory")) return -1;
   const bool memoryFirst = order && !std::strcmp(order, "lower_memory");

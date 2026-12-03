@@ -1,0 +1,67 @@
+"""The five short experiment modules."""
+from itertools import product
+from experiment_matrix import Case, MIB, GIB, COMPRESSED
+from ablation_control import VARIANTS
+
+MODULES = ("exp1a", "exp1b", "exp2", "exp3", "exp4", "exp5")
+
+
+def training(group, name, method="runtime", sequence=8192, **kwargs):
+    settings = dict(model="14b", sequence=sequence, warmup=3, iterations=5,
+                    auto=method=="runtime", modes=("timing","memory1"))
+    settings.update(kwargs)
+    return Case(group, name, method, **settings)
+
+
+def matrix(module, smoke=False):
+    if module == "smoke":
+        cases=[Case("smoke",variant,"runtime",nodes=1,op="c1",size=16*MIB,
+                     warmup=1,iterations=2,variant=variant)
+                for variant in ("L0P0","L1P0","L0P1","L1P1","L1P1_cap")]
+        cases.append(Case("smoke","cap-dual","runtime",nodes=1,op="concurrent",
+                          size=16*MIB,warmup=5,iterations=20,variant="L1P1_cap"))
+        return cases
+    if module == "exp1a":
+        return [Case("exp1a",f"{execution}-{variant}","runtime",op="concurrent",
+                     variant=variant,execution=execution,depth=4,
+                     modes=("timing","memory1"))
+                for execution,variant in product(("concurrent","sequential"),VARIANTS)]
+    if module == "exp1b":
+        return [training("exp1b",variant,variant=variant,codec="dietgpu")
+                for variant in ("L0P0","L1P0","L1P1")]
+    if module == "exp2":
+        return [training("exp2",method,method,iterations=6)
+                for method in ("raw","old","runtime")]
+    if module == "exp3":
+        micro = [Case("exp3_micro",f"{op}-{size//MIB}m-{policy}","runtime",
+                      op=op,size=size,policy=policy,auto=True,modes=("timing","memory1"))
+                 for op,size,policy in product(("ar","rs"),(512*MIB,GIB,2*GIB),
+                                               ("fewer_slices","lower_memory"))]
+        return micro+[training("exp3_training",policy,policy=policy)
+                      for policy in ("fewer_slices","lower_memory")]
+    if module in ("exp4","exp4a"):
+        cases=[]
+        for nodes,op,size in product((1,2),("ar","rs","ag"),(512*MIB,GIB,2*GIB)):
+            label=f"{nodes}n-{op}-{size//MIB}m"
+            cases.append(Case("exp4a_single",label+"-raw","raw",nodes,op,size))
+            for codec,k in product(("sdp4bit","zfp","dietgpu"),(1,2,4,8)):
+                cases.append(Case("exp4a_single",f"{label}-{codec}-k{k}","runtime",
+                                  nodes,op,size,codec=codec,depth=k))
+        for nodes,op,method in product((1,2),("c1","c3"),("runtime",*COMPRESSED)):
+            cases.append(Case("exp4a_chain",f"{nodes}n-{op}-{method}",method,
+                              nodes,op,modes=("memory1",)))
+        return cases+(matrix("exp4b") if module=="exp4" else [])
+    if module == "exp4b":
+        return [Case("exp4b",f"{size//MIB}m-{method}-{algo}",method,op="ar",
+                     size=size,algorithm=algo,
+                     environment=dict(NCCL_ALGO=algo,NCCL_PROTO="Simple",
+                                      NCCL_NVLS_ENABLE="0",NCCL_DEBUG="INFO"))
+                for size,method,algo in product((GIB,2*GIB),("raw","runtime"),("Ring","Tree"))]
+    if module == "exp5":
+        feasible=[training("exp5_feasible",f"launch-{i}","runtime",repeat=i,
+                           warmup=1,iterations=5,modes=("dual_nvml",)) for i in range(1,6)]
+        boundary=[training("exp5_boundary",f"{method}-launch-{i}",method,11264,
+                           repeat=i,warmup=1,iterations=5,modes=("timing",))
+                  for i,method in product(range(1,6),("runtime","raw",*COMPRESSED))]
+        return feasible+boundary
+    raise ValueError(module)

@@ -61,4 +61,4 @@ cupti="${CUPTI_ROOT:-$CUDA_HOME/extras/CUPTI}"
   -Wl,-rpath,"$cupti/lib64" -o "$REPO_ROOT/build/lib/libdevice_trace.so"
 "$PYTHON" "$REPO_ROOT/scripts/check_sources.py"
 "$PYTHON" "$REPO_ROOT/scripts/check_libraries.py"
-echo 'All compilation and symbol checks passed; GPU correctness is checked by smoke_test_h20.sh.'
+echo 'Compilation and symbol checks passed. Run rebuttal_h20/run_all.sh smoke for the GPU gate.'

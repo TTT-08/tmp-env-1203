@@ -150,6 +150,18 @@ def work_buffers(args, transports, torch):
     if args.bytes <= 0 or any(args.bytes % (4 * t.world) for t in transports):
         raise ValueError("FP32 payload must divide each communicator's shard alignment")
     if args.op == "concurrent":
+        if args.variant:
+            calls = []
+            for lane, transport in enumerate(transports):
+                reduced, gathered, summed, exchanged = empty(elements // transport.world), empty(), empty(), empty()
+                calls.extend([
+                    ("rs", lane, data(transport), reduced),
+                    ("ag", lane, reduced, gathered),
+                    ("ar", lane, gathered, summed),
+                    ("a2a", lane, summed, exchanged),
+                ])
+            # Interleave the two chains to expose independent work.
+            return [calls[index + lane * 4] for index in range(4) for lane in range(2)]
         first, second = transports
         summed, exchange = empty(), empty()
         # The AG input is 2 GiB. RS writes an ordered dependency into its first shard.
@@ -183,7 +195,7 @@ def validate_outputs(calls, transports, args, torch):
                                  device="cuda", dtype=torch.float64).long()
         actual = dest[indices]
         summed = world * (world + 1) / 64
-        if args.op in {"c1", "c3", "chain"}:
+        if args.op in {"c1", "c3", "chain"} or args.variant:
             expected = torch.full_like(actual, summed * (world if op in {"ar", "a2a"} else 1))
         elif args.op == "concurrent" and op == "ag":
             peer = indices // source.numel()
@@ -213,15 +225,20 @@ def main():
     parser.add_argument("--iterations", type=int, default=20)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--pool-mode", choices=["primitive_private", "shared_pool", "single_slot_cap"])
+    parser.add_argument("--variant", choices=["L0P0", "L1P0", "L0P1", "L1P1", "L1P1_cap"])
+    parser.add_argument("--execution", choices=["concurrent", "sequential"], default="concurrent")
     args = parser.parse_args()
     rank, world, local = (int(os.environ[k]) for k in ("RANK", "WORLD_SIZE", "LOCAL_WORLD_SIZE"))
     mode = os.environ.get("SUITE_MEASURE_MODE", "timing")
     if args.op == "concurrent":
-        if not args.pool_mode or args.method != "runtime" or args.warmup < 5 or args.iterations < 20:
+        if not (args.pool_mode or args.variant) or args.method != "runtime" or args.warmup < 5 or args.iterations < 20:
             parser.error("Exp 1 requires runtime pool mode, at least five warmups and twenty timed iterations")
         os.environ.update(COCCL_PAPER_WORKSPACE="unified", COCCL_STAGE_LIFETIME="1")
         if args.pool_mode == "single_slot_cap":
             os.environ["SUITE_MAX_POOL_SLOTS"] = "1"
+    if args.variant:
+        from ablation_control import configure_variant
+        configure_variant(args.variant)
     if args.depth > 1 or args.auto:
         os.environ["COCCL_EXPERIMENTAL_SINGLE_NODE_DEPTH"] = "1"
     os.environ.update(NCCLZ_ENABLE="0", UZIP_NCCL_ENABLE="0", UZIP_NCCL_CODEC_ENABLE="0",
@@ -235,12 +252,15 @@ def main():
     torch.cuda.set_device(int(os.environ["LOCAL_RANK"]))
     dist.init_process_group("gloo", timeout=datetime.timedelta(seconds=600))
     transports = []
-    families = paired_memberships(world, local) if args.op == "concurrent" else [list(range(world))]
+    families = ([list(range(world)), list(range(world))] if args.variant and args.op=="concurrent"
+                else paired_memberships(world, local) if args.op=="concurrent" else [list(range(world))])
     for members in families:
         control = dist.new_group(members, backend="gloo") if len(families) > 1 else None
         if rank in members:
             transports.append(Transport(args, rank, members, control, torch, dist))
     streams = [torch.cuda.Stream() for _ in transports]
+    if args.execution == "sequential":
+        streams = [streams[0]] * len(transports)
     if args.op == "concurrent":
         driver = C.CDLL("libcuda.so.1")
         driver.cuStreamGetFlags.argtypes = [P, C.POINTER(C.c_uint)]
@@ -250,6 +270,10 @@ def main():
                 raise RuntimeError("The paired workload requires two nonblocking CUDA streams")
     lib = transports[0].lib
     runtime = RuntimeStats(lib) if args.method == "runtime" else None
+    control = None
+    if args.variant:
+        from ablation_control import PoolControl
+        control = PoolControl(lib, args.variant)
     if args.pool_mode in {"shared_pool", "single_slot_cap"}:
         lib.suiteSetPoolOwner.argtypes = [P]
         lib.suiteSetPoolOwner.restype = None
@@ -278,6 +302,8 @@ def main():
                 stream.wait_event(reference)
         events = []
         for index, (op, lane, source, dest) in enumerate(calls):
+            if control:
+                control.select(transports[lane].comm, list(OPERATIONS).index(op) + 1)
             if args.pool_mode == "primitive_private":
                 lib.benchFollowupSetPrimitiveNamespace(index + 1)
             stream = streams[lane]
@@ -313,7 +339,7 @@ def main():
     if trace:
         trace.finish(rows)
     after = runtime.snapshot() if runtime else {}
-    if args.pool_mode == "single_slot_cap" and (
+    if (args.pool_mode == "single_slot_cap" or args.variant == "L1P1_cap") and (
         after["pool_blocks"] != 1 or after["cuMemCreate_calls"] != before["cuMemCreate_calls"]
     ):
         raise RuntimeError("Single-slot gate failed: unexpected steady-state backing allocation")
@@ -327,8 +353,11 @@ def main():
         "nvml": sampled, "base_used_bytes": base_used if memory else None,
         "compression_scope": ("common codec adapter" if args.method in {"ncclz", "uccl", "zip"}
                               else "native collective entry"),
+        "variant": args.variant, "execution": args.execution,
     }
     (args.output / f"rank-{rank:02}.json").write_text(json.dumps(result, indent=2))
+    if control:
+        control.clear()
     if args.pool_mode:
         lib.suiteSetPoolOwner.argtypes = [P]
         lib.suiteSetPoolOwner.restype = None
