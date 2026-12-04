@@ -1,0 +1,23 @@
+{
+  "phase": "complete",
+  "run_id": "review03-r10",
+  "configurations": 75,
+  "archives": 138,
+  "status_counts": {
+    "ok": 72,
+    "oom": 0,
+    "unsupported": 1,
+    "failed": 2
+  },
+  "excluded_failed_diagnostics": [
+    "exp2/compute/memory1",
+    "exp5_fallback/old-tp8/memory1"
+  ],
+  "compute_reference_and_E_s_available": false,
+  "all_archives_and_extracted_payloads_rehashed": true,
+  "all_successful_measurements_recomputed": true,
+  "original_failures_and_reuse_proofs_retained": true,
+  "epoch": 1796346631.504692,
+  "verification_scope": "Complete outcome receipts; successful measurements admitted only after unchanged numerical/exit checks. Failed and unsupported outcomes supply no performance values.",
+  "all_requested_configurations_passed": false
+}

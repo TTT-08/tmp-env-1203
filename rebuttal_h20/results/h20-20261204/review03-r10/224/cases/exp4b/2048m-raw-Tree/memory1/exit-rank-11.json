@@ -1,0 +1,30 @@
+{
+  "rank": 11,
+  "pid": 279707,
+  "parent_pid": 279699,
+  "returncode": 0,
+  "started_unix": 1796339350.3053215,
+  "ended_unix": 1796339358.2749727,
+  "argv": [
+    "/home/local/coccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r7/exp4b/2048m-raw-Tree/memory1",
+    "--method",
+    "raw",
+    "--codec",
+    "sdp4bit",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "ar",
+    "--bytes",
+    "2147483648",
+    "--depth",
+    "1",
+    "--execution",
+    "concurrent"
+  ]
+}

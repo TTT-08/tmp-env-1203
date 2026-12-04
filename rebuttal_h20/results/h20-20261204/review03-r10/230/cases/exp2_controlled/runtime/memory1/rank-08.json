@@ -1,0 +1,2288 @@
+{
+  "compute_only": false,
+  "mock_data": true,
+  "shape_sequence": [],
+  "initialization": "random",
+  "initialization_seed": 20261001,
+  "model_variant": "8b",
+  "model_name": "Qwen3-8B",
+  "model_config": {
+    "architectures": [
+      "Qwen3ForCausalLM"
+    ],
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "eos_token_id": 151645,
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 4096,
+    "initializer_range": 0.02,
+    "intermediate_size": 12288,
+    "max_position_embeddings": 40960,
+    "max_window_layers": 36,
+    "model_type": "qwen3",
+    "num_attention_heads": 32,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 8,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": null,
+    "rope_theta": 1000000,
+    "sliding_window": null,
+    "tie_word_embeddings": false,
+    "torch_dtype": "bfloat16",
+    "transformers_version": "4.51.0",
+    "use_cache": true,
+    "use_sliding_window": false,
+    "vocab_size": 151936
+  },
+  "weights_source": null,
+  "tokenizer_source": null,
+  "tokenizer_type": "NullTokenizer",
+  "native_flags": {
+    "COCCL_STAGE_LIFETIME": "1",
+    "COCCL_REUSE_PARENT_COMM": "1",
+    "COCCL_ENABLE": "1",
+    "COCCL_CONFIG_FILE": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp2_controlled/runtime/memory1/codec-8.toml",
+    "NCCLZ_ENABLE": "0",
+    "NCCLZ_FIXEDLEN_ENABLE": "0",
+    "NCCLZ_HUFFMAN_ENABLE": "0",
+    "NCCLZ_REA_TIME_ENABLE": "0",
+    "UZIP_NCCL_ENABLE": "0",
+    "UZIP_NCCL_CODEC_ENABLE": "0"
+  },
+  "method": "coccl",
+  "model": "random-Qwen3-8B",
+  "rank": 8,
+  "world": 16,
+  "seq": 8192,
+  "micro_batch": 1,
+  "global_batch": 128,
+  "warmup": 3,
+  "iterations": 3,
+  "steps": [
+    {
+      "step": 0,
+      "seq": 8192,
+      "seconds": 55.70899061113596,
+      "phase": "warmup",
+      "loss": {
+        "lm loss": 12.740328788757324
+      },
+      "torch_peak_allocated": 34576867840,
+      "torch_peak_reserved": 35938893824,
+      "device_used_snapshot": 41582526464,
+      "torch_allocated_snapshot": 18943780352,
+      "torch_reserved_snapshot": 35938893824,
+      "non_torch_used_snapshot": 5643632640,
+      "ag_calls": 0,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 26.26447296142578,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "memory_snapshot": {
+            "pool_bytes": 1493172224,
+            "pool_peak_bytes": 1493172224,
+            "active_bytes": 0,
+            "active_leases": 0,
+            "scratch_peak_bytes": 0,
+            "persistent_bytes": 0,
+            "budget_rejections": 0,
+            "pool_trims": 0,
+            "stage_lifetime": {
+              "borrow_calls": 0,
+              "borrow_bytes": 0,
+              "fallback_calls": 0,
+              "fallback_bytes": 0
+            }
+          },
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 38,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "communicators": 3,
+          "staging_bytes": 407654912,
+          "algorithm": "RS2",
+          "pipeline_config_path": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp2_controlled/runtime/memory1/codec-8.toml",
+          "pipeline_depth_setting_source": "rank.pipeline_depth_setting",
+          "selected_k_scope": "not measured per context",
+          "selected_k_counter_source": "rank.runtime_counters.max_selected_k: process-wide maximum since runtime library load",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 3.184700459241867,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {
+        "cuMemCreate_calls": 2,
+        "pool_peak_bytes": 1493172224,
+        "pool_physical_bytes": 1493172224,
+        "symmetric_ipc_imports": 0,
+        "gpudirect_rdma_registrations": 0,
+        "max_workspace_bytes": 768104704,
+        "max_selected_k": 1,
+        "ncclCommRegister_calls": 4,
+        "ncclCommWindowRegister_calls": 0,
+        "symmetric_windows": 0,
+        "pool_blocks": 2,
+        "slot_wait_calls": 0,
+        "slot_wait_ms": 0.0
+      },
+      "cold_start": {
+        "keys": [
+          [
+            17281181527651075108,
+            1,
+            9438208,
+            7
+          ],
+          [
+            17281181527651075108,
+            1,
+            12060736,
+            7
+          ],
+          [
+            17281181527651075108,
+            1,
+            38895616,
+            7
+          ],
+          [
+            17281181527651075108,
+            1,
+            41519168,
+            7
+          ]
+        ],
+        "workspace_setup_s": 0.123989118,
+        "stage_profiling_s": 0.0,
+        "setup_total_s": 0.123989118
+      }
+    },
+    {
+      "step": 1,
+      "seq": 8192,
+      "seconds": 41.177797473967075,
+      "phase": "warmup",
+      "loss": {
+        "lm loss": 7.532329559326172
+      },
+      "torch_peak_allocated": 39080880640,
+      "torch_peak_reserved": 42005954560,
+      "device_used_snapshot": 47649587200,
+      "torch_allocated_snapshot": 18943781376,
+      "torch_reserved_snapshot": 42005954560,
+      "non_torch_used_snapshot": 5643632640,
+      "ag_calls": 38,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 24.622255325317383,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "memory_snapshot": {
+            "pool_bytes": 1493172224,
+            "pool_peak_bytes": 1493172224,
+            "active_bytes": 0,
+            "active_leases": 0,
+            "scratch_peak_bytes": 0,
+            "persistent_bytes": 0,
+            "budget_rejections": 0,
+            "pool_trims": 0,
+            "stage_lifetime": {
+              "borrow_calls": 0,
+              "borrow_bytes": 0,
+              "fallback_calls": 0,
+              "fallback_bytes": 0
+            }
+          },
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 76,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "communicators": 3,
+          "staging_bytes": 407654912,
+          "algorithm": "RS2",
+          "pipeline_config_path": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp2_controlled/runtime/memory1/codec-8.toml",
+          "pipeline_depth_setting_source": "rank.pipeline_depth_setting",
+          "selected_k_scope": "not measured per context",
+          "selected_k_counter_source": "rank.runtime_counters.max_selected_k: process-wide maximum since runtime library load",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 3.1924187541007996,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {
+        "cuMemCreate_calls": 2,
+        "pool_peak_bytes": 1493172224,
+        "pool_physical_bytes": 1493172224,
+        "symmetric_ipc_imports": 0,
+        "gpudirect_rdma_registrations": 0,
+        "max_workspace_bytes": 768104704,
+        "max_selected_k": 1,
+        "ncclCommRegister_calls": 4,
+        "ncclCommWindowRegister_calls": 0,
+        "symmetric_windows": 0,
+        "pool_blocks": 2,
+        "slot_wait_calls": 0,
+        "slot_wait_ms": 0.0
+      }
+    },
+    {
+      "step": 2,
+      "seq": 8192,
+      "seconds": 43.26275508105755,
+      "phase": "warmup",
+      "loss": {
+        "lm loss": 3.5342187881469727
+      },
+      "torch_peak_allocated": 39080880640,
+      "torch_peak_reserved": 42005954560,
+      "device_used_snapshot": 47649587200,
+      "torch_allocated_snapshot": 18943781376,
+      "torch_reserved_snapshot": 42005954560,
+      "non_torch_used_snapshot": 5643632640,
+      "ag_calls": 76,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 14.98557186126709,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "memory_snapshot": {
+            "pool_bytes": 1493172224,
+            "pool_peak_bytes": 1493172224,
+            "active_bytes": 0,
+            "active_leases": 0,
+            "scratch_peak_bytes": 0,
+            "persistent_bytes": 0,
+            "budget_rejections": 0,
+            "pool_trims": 0,
+            "stage_lifetime": {
+              "borrow_calls": 0,
+              "borrow_bytes": 0,
+              "fallback_calls": 0,
+              "fallback_bytes": 0
+            }
+          },
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 114,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "communicators": 3,
+          "staging_bytes": 407654912,
+          "algorithm": "RS2",
+          "pipeline_config_path": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp2_controlled/runtime/memory1/codec-8.toml",
+          "pipeline_depth_setting_source": "rank.pipeline_depth_setting",
+          "selected_k_scope": "not measured per context",
+          "selected_k_counter_source": "rank.runtime_counters.max_selected_k: process-wide maximum since runtime library load",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 3.199315018951893,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {
+        "cuMemCreate_calls": 2,
+        "pool_peak_bytes": 1493172224,
+        "pool_physical_bytes": 1493172224,
+        "symmetric_ipc_imports": 0,
+        "gpudirect_rdma_registrations": 0,
+        "max_workspace_bytes": 768104704,
+        "max_selected_k": 1,
+        "ncclCommRegister_calls": 4,
+        "ncclCommWindowRegister_calls": 0,
+        "symmetric_windows": 0,
+        "pool_blocks": 2,
+        "slot_wait_calls": 0,
+        "slot_wait_ms": 0.0
+      }
+    },
+    {
+      "step": 3,
+      "seq": 8192,
+      "seconds": 43.739937007427216,
+      "phase": "measure",
+      "loss": {
+        "lm loss": 1.9998728036880493
+      },
+      "torch_peak_allocated": 39080372736,
+      "torch_peak_reserved": 42005954560,
+      "device_used_snapshot": 47649587200,
+      "torch_allocated_snapshot": 18943781376,
+      "torch_reserved_snapshot": 42005954560,
+      "non_torch_used_snapshot": 5643632640,
+      "ag_calls": 114,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 7.343856334686279,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "memory_snapshot": {
+            "pool_bytes": 1493172224,
+            "pool_peak_bytes": 1493172224,
+            "active_bytes": 0,
+            "active_leases": 0,
+            "scratch_peak_bytes": 0,
+            "persistent_bytes": 0,
+            "budget_rejections": 0,
+            "pool_trims": 0,
+            "stage_lifetime": {
+              "borrow_calls": 0,
+              "borrow_bytes": 0,
+              "fallback_calls": 0,
+              "fallback_bytes": 0
+            }
+          },
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 152,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "communicators": 3,
+          "staging_bytes": 407654912,
+          "algorithm": "RS2",
+          "pipeline_config_path": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp2_controlled/runtime/memory1/codec-8.toml",
+          "pipeline_depth_setting_source": "rank.pipeline_depth_setting",
+          "selected_k_scope": "not measured per context",
+          "selected_k_counter_source": "rank.runtime_counters.max_selected_k: process-wide maximum since runtime library load",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 3.205597721040249,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {
+        "cuMemCreate_calls": 2,
+        "pool_peak_bytes": 1493172224,
+        "pool_physical_bytes": 1493172224,
+        "symmetric_ipc_imports": 0,
+        "gpudirect_rdma_registrations": 0,
+        "max_workspace_bytes": 768104704,
+        "max_selected_k": 1,
+        "ncclCommRegister_calls": 4,
+        "ncclCommWindowRegister_calls": 0,
+        "symmetric_windows": 0,
+        "pool_blocks": 2,
+        "slot_wait_calls": 0,
+        "slot_wait_ms": 0.0
+      }
+    },
+    {
+      "step": 4,
+      "seq": 8192,
+      "seconds": 43.712542697787285,
+      "phase": "measure",
+      "loss": {
+        "lm loss": 1.576722264289856
+      },
+      "torch_peak_allocated": 39080372736,
+      "torch_peak_reserved": 42005954560,
+      "device_used_snapshot": 47649587200,
+      "torch_allocated_snapshot": 18943781376,
+      "torch_reserved_snapshot": 42005954560,
+      "non_torch_used_snapshot": 5643632640,
+      "ag_calls": 152,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 5.024698734283447,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "memory_snapshot": {
+            "pool_bytes": 1493172224,
+            "pool_peak_bytes": 1493172224,
+            "active_bytes": 0,
+            "active_leases": 0,
+            "scratch_peak_bytes": 0,
+            "persistent_bytes": 0,
+            "budget_rejections": 0,
+            "pool_trims": 0,
+            "stage_lifetime": {
+              "borrow_calls": 0,
+              "borrow_bytes": 0,
+              "fallback_calls": 0,
+              "fallback_bytes": 0
+            }
+          },
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 190,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "communicators": 3,
+          "staging_bytes": 407654912,
+          "algorithm": "RS2",
+          "pipeline_config_path": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp2_controlled/runtime/memory1/codec-8.toml",
+          "pipeline_depth_setting_source": "rank.pipeline_depth_setting",
+          "selected_k_scope": "not measured per context",
+          "selected_k_counter_source": "rank.runtime_counters.max_selected_k: process-wide maximum since runtime library load",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 3.211971215903759,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {
+        "cuMemCreate_calls": 2,
+        "pool_peak_bytes": 1493172224,
+        "pool_physical_bytes": 1493172224,
+        "symmetric_ipc_imports": 0,
+        "gpudirect_rdma_registrations": 0,
+        "max_workspace_bytes": 768104704,
+        "max_selected_k": 1,
+        "ncclCommRegister_calls": 4,
+        "ncclCommWindowRegister_calls": 0,
+        "symmetric_windows": 0,
+        "pool_blocks": 2,
+        "slot_wait_calls": 0,
+        "slot_wait_ms": 0.0
+      }
+    },
+    {
+      "step": 5,
+      "seq": 8192,
+      "seconds": 43.713501289486885,
+      "phase": "measure",
+      "loss": {
+        "lm loss": 1.403447151184082
+      },
+      "torch_peak_allocated": 39080372736,
+      "torch_peak_reserved": 42005954560,
+      "device_used_snapshot": 47649587200,
+      "torch_allocated_snapshot": 18943781376,
+      "torch_reserved_snapshot": 42005954560,
+      "non_torch_used_snapshot": 5643632640,
+      "ag_calls": 190,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 4.409561634063721,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "memory_snapshot": {
+            "pool_bytes": 1493172224,
+            "pool_peak_bytes": 1493172224,
+            "active_bytes": 0,
+            "active_leases": 0,
+            "scratch_peak_bytes": 0,
+            "persistent_bytes": 0,
+            "budget_rejections": 0,
+            "pool_trims": 0,
+            "stage_lifetime": {
+              "borrow_calls": 0,
+              "borrow_bytes": 0,
+              "fallback_calls": 0,
+              "fallback_bytes": 0
+            }
+          },
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 228,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "communicators": 3,
+          "staging_bytes": 407654912,
+          "algorithm": "RS2",
+          "pipeline_config_path": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp2_controlled/runtime/memory1/codec-8.toml",
+          "pipeline_depth_setting_source": "rank.pipeline_depth_setting",
+          "selected_k_scope": "not measured per context",
+          "selected_k_counter_source": "rank.runtime_counters.max_selected_k: process-wide maximum since runtime library load",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 3.2183459252119064,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {
+        "cuMemCreate_calls": 2,
+        "pool_peak_bytes": 1493172224,
+        "pool_physical_bytes": 1493172224,
+        "symmetric_ipc_imports": 0,
+        "gpudirect_rdma_registrations": 0,
+        "max_workspace_bytes": 768104704,
+        "max_selected_k": 1,
+        "ncclCommRegister_calls": 4,
+        "ncclCommWindowRegister_calls": 0,
+        "symmetric_windows": 0,
+        "pool_blocks": 2,
+        "slot_wait_calls": 0,
+        "slot_wait_ms": 0.0
+      }
+    }
+  ],
+  "buckets": [
+    {
+      "elements": 166076672,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 41519168,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 37752832,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 9438208,
+      "inplace": true
+    },
+    {
+      "elements": 155582464,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 38895616,
+      "inplace": true
+    }
+  ],
+  "backend": {
+    "method": "raw",
+    "group_members": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "allgather_dtype": "bfloat16",
+    "semantics": "bitwise_lossless",
+    "calls": 228,
+    "shape_contexts": 0,
+    "library": "framework NCCL / Zip native extension",
+    "native_version": null,
+    "explicit_workspace_bytes": 0,
+    "workspace_scope": "Zip codec scratch only; NCCL and other native allocations not counted here",
+    "ncclz_policy": null
+  },
+  "gradient_path": "FP32 native quantized/COCCL RS",
+  "dp_backend": {
+    "memory_snapshot": {
+      "pool_bytes": 1493172224,
+      "pool_peak_bytes": 1493172224,
+      "active_bytes": 0,
+      "active_leases": 0,
+      "scratch_peak_bytes": 0,
+      "persistent_bytes": 0,
+      "budget_rejections": 0,
+      "pool_trims": 0,
+      "stage_lifetime": {
+        "borrow_calls": 0,
+        "borrow_bytes": 0,
+        "fallback_calls": 0,
+        "fallback_bytes": 0
+      }
+    },
+    "role": "dp",
+    "codec": "sdp4bit",
+    "calls": 228,
+    "group": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "samples": [
+      {
+        "elements": 155582464,
+        "dtype": "torch.float32",
+        "bytes": 622329856
+      },
+      {
+        "elements": 37752832,
+        "dtype": "torch.float32",
+        "bytes": 151011328
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      }
+    ],
+    "communicators": 3,
+    "staging_bytes": 407654912,
+    "algorithm": "RS2",
+    "pipeline_config_path": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp2_controlled/runtime/memory1/codec-8.toml",
+    "pipeline_depth_setting_source": "rank.pipeline_depth_setting",
+    "selected_k_scope": "not measured per context",
+    "selected_k_counter_source": "rank.runtime_counters.max_selected_k: process-wide maximum since runtime library load",
+    "output_mode": "sizes",
+    "sync_policy": "async",
+    "host_submit_s": 3.2183459252119064,
+    "shapes": {
+      "155582464:38895616:torch.float32": {
+        "input_bytes": 622329856,
+        "output_bytes": 155582464,
+        "calls": 6
+      },
+      "37752832:9438208:torch.float32": {
+        "input_bytes": 151011328,
+        "output_bytes": 37752832,
+        "calls": 6
+      },
+      "48242944:12060736:torch.float32": {
+        "input_bytes": 192971776,
+        "output_bytes": 48242944,
+        "calls": 210
+      },
+      "166076672:41519168:torch.float32": {
+        "input_bytes": 664306688,
+        "output_bytes": 166076672,
+        "calls": 6
+      }
+    }
+  },
+  "tp_backend": null,
+  "tp_fallback_calls": 0,
+  "codec": "sdp4bit",
+  "tp": 4,
+  "dp": 4,
+  "pp": 1,
+  "scope": "local-implementation capacity/performance scan; not author-artifact equivalence or convergence proof",
+  "nvml": {
+    "1": {
+      "peak_bytes": 48036773888,
+      "samples": 216128,
+      "target_interval_ms": 1,
+      "duration_s": 271.376062514,
+      "max_gap_ms": 270.936519,
+      "periodic_samples": 216126,
+      "endpoint_samples": 2
+    }
+  },
+  "framework": {
+    "model": "Qwen3-8B",
+    "model_geometry": {
+      "num_layers": 36,
+      "hidden_size": 4096,
+      "ffn_hidden_size": 12288,
+      "num_attention_heads": 32,
+      "num_query_groups": 8,
+      "kv_channels": 128,
+      "qk_layernorm": true,
+      "add_qkv_bias": false,
+      "add_bias_linear": false,
+      "layernorm_epsilon": 1e-06,
+      "gradient_accumulation_fusion": false,
+      "vocab_size": 151936,
+      "max_sequence_length": 40960,
+      "share_embeddings_and_output_weights": false,
+      "position_embedding_type": "rope",
+      "rotary_base": 1000000
+    },
+    "groups": {
+      "tp_members": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "dp_members": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "control_members": [
+        [
+          0,
+          4,
+          8,
+          12
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "source": "model.pg_collection; adapter-owned Gloo control groups"
+    },
+    "parameter_elements_by_dtype": {
+      "torch.bfloat16": 2047915008
+    },
+    "optimizer_dtypes": {
+      "main_grads_dtype": "torch.float32",
+      "main_params_dtype": "torch.float32",
+      "exp_avg_dtype": "torch.float32",
+      "exp_avg_sq_dtype": "torch.float32"
+    },
+    "torch_version": "2.11.0",
+    "torch_cuda_version": "12.9",
+    "megatron_core_version": "0.20.0+d113016bb",
+    "transformer_engine_version": "2.20.2",
+    "optimizer_class": "transformer_engine.pytorch.optimizers.fused_adam.FusedAdam",
+    "megatron_root": "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM",
+    "optimizer_uses_explicit_model_process_groups": true,
+    "optimizer_uses_mpu_gloo_groups": false,
+    "initialization": "random",
+    "seed": 20261001
+  },
+  "compute_reference_policy": null,
+  "variant": null,
+  "ablation_roles_observed": [],
+  "auto_requested": false,
+  "pipeline_depth_setting": 1,
+  "runtime_counters": {
+    "cuMemCreate_calls": 2,
+    "pool_peak_bytes": 1493172224,
+    "pool_physical_bytes": 1493172224,
+    "symmetric_ipc_imports": 0,
+    "gpudirect_rdma_registrations": 0,
+    "max_workspace_bytes": 768104704,
+    "max_selected_k": 1,
+    "ncclCommRegister_calls": 4,
+    "ncclCommWindowRegister_calls": 0,
+    "symmetric_windows": 0,
+    "pool_blocks": 2,
+    "slot_wait_calls": 0,
+    "slot_wait_ms": 0.0
+  },
+  "runtime_counters_scope": {
+    "scope": "process-wide runtime library counters",
+    "max_selected_k": "maximum across all contexts since runtime library load; not per-context or per-step"
+  },
+  "ablation_checks": {},
+  "slicing": {
+    "depth": 1,
+    "auto": false
+  },
+  "compression_scope": "matched SDP4Bit FP32 DP RS; native AG/TP",
+  "nccl_policy": {
+    "NCCL_ALGO": null,
+    "NCCL_PROTO": null,
+    "NCCL_NVLS_ENABLE": null
+  },
+  "scope_signature": [
+    [
+      "SDP4Bit DP RS",
+      37752832,
+      "torch.float32",
+      6
+    ],
+    [
+      "SDP4Bit DP RS",
+      48242944,
+      "torch.float32",
+      210
+    ],
+    [
+      "SDP4Bit DP RS",
+      155582464,
+      "torch.float32",
+      6
+    ],
+    [
+      "SDP4Bit DP RS",
+      166076672,
+      "torch.float32",
+      6
+    ],
+    [
+      "native DP AG",
+      9438208,
+      "torch.bfloat16",
+      6
+    ],
+    [
+      "native DP AG",
+      12060736,
+      "torch.bfloat16",
+      210
+    ],
+    [
+      "native DP AG",
+      38895616,
+      "torch.bfloat16",
+      6
+    ],
+    [
+      "native DP AG",
+      41519168,
+      "torch.bfloat16",
+      6
+    ],
+    [
+      "native framework AllReduce",
+      1,
+      "torch.float32",
+      17
+    ],
+    [
+      "native framework AllReduce",
+      1,
+      "torch.int32",
+      19
+    ],
+    [
+      "native framework AllReduce",
+      2,
+      "torch.float32",
+      6
+    ],
+    [
+      "native framework AllReduce",
+      8192,
+      "torch.float32",
+      576
+    ],
+    [
+      "native framework AllReduce",
+      9216,
+      "torch.float32",
+      6
+    ],
+    [
+      "native framework AllReduce",
+      33554432,
+      "torch.bfloat16",
+      28032
+    ]
+  ]
+}

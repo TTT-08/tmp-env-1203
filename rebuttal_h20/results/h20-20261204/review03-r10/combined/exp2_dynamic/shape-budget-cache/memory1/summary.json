@@ -1,0 +1,741 @@
+{
+  "conditions": {
+    "group": "exp2_dynamic",
+    "name": "shape-budget-cache",
+    "method": "runtime",
+    "nodes": 2,
+    "op": "ar",
+    "size": 2147483648,
+    "codec": "sdp4bit",
+    "depth": 1,
+    "auto": true,
+    "modes": [
+      "memory1"
+    ],
+    "pool_mode": null,
+    "policy": null,
+    "algorithm": null,
+    "model": null,
+    "sequence": null,
+    "tp": 4,
+    "warmup": 5,
+    "iterations": 20,
+    "repeat": null,
+    "controlled": false,
+    "shapes": [],
+    "environment": {
+      "SUITE_DYNAMIC_CACHE": "1"
+    },
+    "variant": null,
+    "execution": "concurrent",
+    "initialization": "random",
+    "mock_data": "1",
+    "mode": "memory1",
+    "profile": "quick",
+    "matrix": "sdp-main-r23-three-3w3m-v1"
+  },
+  "status": "ok",
+  "returncode": 0,
+  "node_exits": [
+    {
+      "node": "224",
+      "returncode": 0,
+      "launch_wall_s": 23.09764851303771,
+      "timeout": false,
+      "oom": false,
+      "unsupported": false,
+      "diagnostic_tail": "4:143004 [5] NCCL INFO COCCL config normal.all_to_all.default.config.hadamard = \"true\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.default.config.pipelineSize = \"1\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.default.config.quantBits = \"4\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.default.config.quantType = \"Symmetric\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.default.config.subAdd = \"false\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # normal.all_to_all.intra source=intra\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.intra.enabled = true\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.intra.compressor = \"sdp4bit\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.intra.config.groupCount = \"32\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.intra.config.hadamard = \"true\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.intra.config.pipelineSize = \"1\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.intra.config.quantBits = \"4\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.intra.config.quantType = \"Symmetric\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.intra.config.subAdd = \"false\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # normal.all_to_all.inter source=inter\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.inter.enabled = true\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.inter.compressor = \"sdp4bit\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.inter.config.groupCount = \"32\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.inter.config.hadamard = \"true\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.inter.config.pipelineSize = \"1\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.inter.config.quantBits = \"4\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.inter.config.quantType = \"Symmetric\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.all_to_all.inter.config.subAdd = \"false\"\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.sendrecv.threshold_bytes = 0\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # normal.sendrecv.default source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.sendrecv.default.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # normal.sendrecv.intra source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.sendrecv.intra.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # normal.sendrecv.inter source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config normal.sendrecv.inter.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.all_gather.threshold_bytes = 0\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.dp.all_gather.default source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.all_gather.default.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.dp.all_gather.intra source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.all_gather.intra.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.dp.all_gather.inter source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.all_gather.inter.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.reduce_scatter.threshold_bytes = 0\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.dp.reduce_scatter.default source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.reduce_scatter.default.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.dp.reduce_scatter.intra source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.reduce_scatter.intra.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.dp.reduce_scatter.inter source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.reduce_scatter.inter.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.all_reduce.threshold_bytes = 0\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.dp.all_reduce.default source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.all_reduce.default.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.dp.all_reduce.intra source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.all_reduce.intra.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.dp.all_reduce.inter source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.dp.all_reduce.inter.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.all_gather.threshold_bytes = 0\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.tp.all_gather.default source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.all_gather.default.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.tp.all_gather.intra source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.all_gather.intra.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.tp.all_gather.inter source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.all_gather.inter.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.reduce_scatter.threshold_bytes = 0\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.tp.reduce_scatter.default source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.reduce_scatter.default.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.tp.reduce_scatter.intra source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.reduce_scatter.intra.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.tp.reduce_scatter.inter source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.reduce_scatter.inter.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.all_reduce.threshold_bytes = 0\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.tp.all_reduce.default source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.all_reduce.default.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.tp.all_reduce.intra source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.all_reduce.intra.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.tp.all_reduce.inter source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.tp.all_reduce.inter.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.pp.sendrecv.forward.threshold_bytes = 0\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.pp.sendrecv.forward.default source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.pp.sendrecv.forward.default.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.pp.sendrecv.forward.intra source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.pp.sendrecv.forward.intra.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.pp.sendrecv.forward.inter source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.pp.sendrecv.forward.inter.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.pp.sendrecv.backward.threshold_bytes = 0\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.pp.sendrecv.backward.default source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.pp.sendrecv.backward.default.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.pp.sendrecv.backward.intra source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.pp.sendrecv.backward.intra.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config # training.pp.sendrecv.backward.inter source=default\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL config training.pp.sendrecv.backward.inter.enabled = false\ngpulingjun010013003224:143004:143004 [5] NCCL INFO COCCL effective configuration end\ngpulingjun010013003224:143004:143004 [5] NCCL INFO ncclCommInitRank comm 0x56175b24d6b0 rank 5 nranks 16 cudaDev 5 nvmlDev 5 busId 17f000 commId 0xcbf0a4fa9064dd05 - Init COMPLETE\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Init timings - ncclCommInitRank: rank 5 nranks 16 total 2.57 (kernels 0.23, alloc 1.10, bootstrap 0.17, allgathers 0.16, topo 0.59, graphs 0.05, connections 0.26, rest 0.00)\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003224:143004:143004 [5] NCCL INFO NCCL_IB_TIMEOUT set by environment to 22.\ngpulingjun010013003224:143004:143004 [5] NCCL INFO devCommCreate: creating 4 contexts: 1 GIN connections with 4 contexts each (4 contexts total requested)\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Rank 5 ncclRmaProxyConnectOnce: rmaCommCount 1 rmaProxyCtxCount:1\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Rank 5: finished init RMA CE contexts, numRmaCeCtxs 1\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 00/1 : 5[5] -> 6[6] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 01/1 : 5[5] -> 6[6] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 00/1 : 5[5] -> 7[7] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 01/1 : 5[5] -> 7[7] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 5[5] -> 8[0] [send] via NET/IB/0(1)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 5[5] -> 8[0] [send] via NET/IB/1(3)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 5[5] -> 9[1] [send] via NET/IB/0(1)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 5[5] -> 9[1] [send] via NET/IB/0(1)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 5[5] -> 10[2] [send] via NET/IB/1(3)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 5[5] -> 10[2] [send] via NET/IB/2(4)/GDRDMA/Shared\ngpulingjun010013003224:143004:143154 [0] NCCL INFO [Proxy Progress] Device 5 CPU core 187\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 15[7] -> 5[5] [receive] via NET/IB/2/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 15[7] -> 5[5] [receive] via NET/IB/3/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 5[5] -> 11[3] [send] via NET/IB/1(3)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 5[5] -> 11[3] [send] via NET/IB/1(3)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 14[6] -> 5[5] [receive] via NET/IB/2/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 14[6] -> 5[5] [receive] via NET/IB/3/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 5[5] -> 12[4] [send] via NET/IB/2(4)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 5[5] -> 12[4] [send] via NET/IB/2(4)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 13[5] -> 5[5] [receive] via NET/IB/2/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 13[5] -> 5[5] [receive] via NET/IB/3/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 5[5] -> 13[5] [send] via NET/IB/2(4)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 5[5] -> 13[5] [send] via NET/IB/3(6)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 12[4] -> 5[5] [receive] via NET/IB/2/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 12[4] -> 5[5] [receive] via NET/IB/3/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 5[5] -> 14[6] [send] via NET/IB/3(6)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 5[5] -> 14[6] [send] via NET/IB/3(6)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 11[3] -> 5[5] [receive] via NET/IB/2/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 11[3] -> 5[5] [receive] via NET/IB/3/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 5[5] -> 15[7] [send] via NET/IB/3(6)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 5[5] -> 15[7] [send] via NET/IB/0(1)/GDRDMA/Shared\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 10[2] -> 5[5] [receive] via NET/IB/2/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 10[2] -> 5[5] [receive] via NET/IB/3/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 00/1 : 5[5] -> 0[0] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 01/1 : 5[5] -> 0[0] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 9[1] -> 5[5] [receive] via NET/IB/2/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 9[1] -> 5[5] [receive] via NET/IB/3/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 00/1 : 5[5] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 01/1 : 5[5] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 04/1 : 8[0] -> 5[5] [receive] via NET/IB/2/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 05/1 : 8[0] -> 5[5] [receive] via NET/IB/3/GDRDMA/Shared/flush=None\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 00/1 : 5[5] -> 2[2] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 01/1 : 5[5] -> 2[2] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 00/1 : 5[5] -> 3[3] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 01/1 : 5[5] -> 3[3] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 00/1 : 5[5] -> 4[4] via P2P/CUMEM\ngpulingjun010013003224:143004:143004 [5] NCCL INFO Channel 01/1 : 5[5] -> 4[4] via P2P/CUMEM\ngpulingjun010013003224:143004:143097 [5] NCCL INFO NCCL_IB_QPS_PER_CONNECTION set by environment to 4.\n",
+      "real_rank_exit_count": 8,
+      "real_rank_exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ended": 1796336101.150433
+    },
+    {
+      "node": "230",
+      "returncode": 0,
+      "launch_wall_s": 23.050037376582623,
+      "timeout": false,
+      "oom": false,
+      "unsupported": false,
+      "diagnostic_tail": "9649:269649 [0] NCCL INFO COCCL config normal.all_to_all.default.config.hadamard = \"true\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.default.config.pipelineSize = \"1\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.default.config.quantBits = \"4\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.default.config.quantType = \"Symmetric\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.default.config.subAdd = \"false\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # normal.all_to_all.intra source=intra\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.intra.enabled = true\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.intra.compressor = \"sdp4bit\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.intra.config.groupCount = \"32\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.intra.config.hadamard = \"true\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.intra.config.pipelineSize = \"1\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.intra.config.quantBits = \"4\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.intra.config.quantType = \"Symmetric\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.intra.config.subAdd = \"false\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # normal.all_to_all.inter source=inter\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.inter.enabled = true\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.inter.compressor = \"sdp4bit\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.inter.config.groupCount = \"32\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.inter.config.hadamard = \"true\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.inter.config.pipelineSize = \"1\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.inter.config.quantBits = \"4\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.inter.config.quantType = \"Symmetric\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.all_to_all.inter.config.subAdd = \"false\"\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.sendrecv.threshold_bytes = 0\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # normal.sendrecv.default source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.sendrecv.default.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # normal.sendrecv.intra source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.sendrecv.intra.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # normal.sendrecv.inter source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config normal.sendrecv.inter.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.all_gather.threshold_bytes = 0\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.dp.all_gather.default source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.all_gather.default.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.dp.all_gather.intra source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.all_gather.intra.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.dp.all_gather.inter source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.all_gather.inter.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.reduce_scatter.threshold_bytes = 0\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.dp.reduce_scatter.default source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.reduce_scatter.default.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.dp.reduce_scatter.intra source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.reduce_scatter.intra.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.dp.reduce_scatter.inter source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.reduce_scatter.inter.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.all_reduce.threshold_bytes = 0\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.dp.all_reduce.default source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.all_reduce.default.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.dp.all_reduce.intra source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.all_reduce.intra.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.dp.all_reduce.inter source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.dp.all_reduce.inter.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.all_gather.threshold_bytes = 0\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.tp.all_gather.default source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.all_gather.default.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.tp.all_gather.intra source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.all_gather.intra.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.tp.all_gather.inter source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.all_gather.inter.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.reduce_scatter.threshold_bytes = 0\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.tp.reduce_scatter.default source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.reduce_scatter.default.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.tp.reduce_scatter.intra source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.reduce_scatter.intra.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.tp.reduce_scatter.inter source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.reduce_scatter.inter.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.all_reduce.threshold_bytes = 0\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.tp.all_reduce.default source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.all_reduce.default.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.tp.all_reduce.intra source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.all_reduce.intra.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.tp.all_reduce.inter source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.tp.all_reduce.inter.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.pp.sendrecv.forward.threshold_bytes = 0\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.pp.sendrecv.forward.default source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.pp.sendrecv.forward.default.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.pp.sendrecv.forward.intra source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.pp.sendrecv.forward.intra.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.pp.sendrecv.forward.inter source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.pp.sendrecv.forward.inter.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.pp.sendrecv.backward.threshold_bytes = 0\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.pp.sendrecv.backward.default source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.pp.sendrecv.backward.default.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.pp.sendrecv.backward.intra source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.pp.sendrecv.backward.intra.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config # training.pp.sendrecv.backward.inter source=default\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL config training.pp.sendrecv.backward.inter.enabled = false\ngpulingjun010013003230:269649:269649 [0] NCCL INFO COCCL effective configuration end\ngpulingjun010013003230:269649:269649 [0] NCCL INFO ncclCommInitRank comm 0x55e0e17aa800 rank 8 nranks 16 cudaDev 0 nvmlDev 0 busId 8000 commId 0xcbf0a4fa9064dd05 - Init COMPLETE\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Init timings - ncclCommInitRank: rank 8 nranks 16 total 2.55 (kernels 0.25, alloc 1.20, bootstrap 0.06, allgathers 0.03, topo 0.69, graphs 0.09, connections 0.22, rest 0.02)\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003230:269649:269649 [0] NCCL INFO NCCL_IB_TIMEOUT set by environment to 22.\ngpulingjun010013003230:269649:269649 [0] NCCL INFO devCommCreate: creating 4 contexts: 1 GIN connections with 4 contexts each (4 contexts total requested)\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Rank 8 ncclRmaProxyConnectOnce: rmaCommCount 1 rmaProxyCtxCount:1\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Rank 8: finished init RMA CE contexts, numRmaCeCtxs 1\ngpulingjun010013003230:269649:269803 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 98\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 7[7] -> 8[0] [receive] via NET/IB/0/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 7[7] -> 8[0] [receive] via NET/IB/1/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 00/1 : 8[0] -> 9[1] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 01/1 : 8[0] -> 9[1] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 6[6] -> 8[0] [receive] via NET/IB/0/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 6[6] -> 8[0] [receive] via NET/IB/1/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 00/1 : 8[0] -> 10[2] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 01/1 : 8[0] -> 10[2] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 5[5] -> 8[0] [receive] via NET/IB/0/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 5[5] -> 8[0] [receive] via NET/IB/1/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 00/1 : 8[0] -> 11[3] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 01/1 : 8[0] -> 11[3] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 4[4] -> 8[0] [receive] via NET/IB/0/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 4[4] -> 8[0] [receive] via NET/IB/1/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 00/1 : 8[0] -> 12[4] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 01/1 : 8[0] -> 12[4] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 3[3] -> 8[0] [receive] via NET/IB/0/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 3[3] -> 8[0] [receive] via NET/IB/1/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 00/1 : 8[0] -> 13[5] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 01/1 : 8[0] -> 13[5] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 2[2] -> 8[0] [receive] via NET/IB/0/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 2[2] -> 8[0] [receive] via NET/IB/1/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 00/1 : 8[0] -> 14[6] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 01/1 : 8[0] -> 14[6] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 1[1] -> 8[0] [receive] via NET/IB/0/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 1[1] -> 8[0] [receive] via NET/IB/1/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 00/1 : 8[0] -> 15[7] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 01/1 : 8[0] -> 15[7] via P2P/CUMEM\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 0[0] -> 8[0] [receive] via NET/IB/0/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 0[0] -> 8[0] [receive] via NET/IB/1/GDRDMA/Shared/flush=None\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 8[0] -> 0[0] [send] via NET/IB/0(9)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 8[0] -> 0[0] [send] via NET/IB/1(11)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 8[0] -> 1[1] [send] via NET/IB/0(9)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 8[0] -> 1[1] [send] via NET/IB/0(9)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 8[0] -> 2[2] [send] via NET/IB/1(11)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 8[0] -> 2[2] [send] via NET/IB/2(12)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 8[0] -> 3[3] [send] via NET/IB/1(11)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 8[0] -> 3[3] [send] via NET/IB/1(11)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 8[0] -> 4[4] [send] via NET/IB/2(12)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 8[0] -> 4[4] [send] via NET/IB/2(12)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 8[0] -> 5[5] [send] via NET/IB/2(12)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 8[0] -> 5[5] [send] via NET/IB/3(14)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 8[0] -> 6[6] [send] via NET/IB/3(14)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 8[0] -> 6[6] [send] via NET/IB/3(14)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 04/1 : 8[0] -> 7[7] [send] via NET/IB/3(14)/GDRDMA/Shared\ngpulingjun010013003230:269649:269649 [0] NCCL INFO Channel 05/1 : 8[0] -> 7[7] [send] via NET/IB/0(9)/GDRDMA/Shared\ngpulingjun010013003230:269649:269742 [0] NCCL INFO NCCL_IB_QPS_PER_CONNECTION set by environment to 4.\n",
+      "real_rank_exit_count": 8,
+      "real_rank_exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ended": 1796336101.0924833
+    }
+  ],
+  "measurement_nodes": [
+    "224",
+    "230"
+  ],
+  "launch_wall_s": 23.09764851303771,
+  "mean_step_s": 0.013436126359738409,
+  "std_step_s": 0.0075751010299160565,
+  "timed_wall_ms": 268.7225271947682,
+  "world": 16,
+  "nvml_peak_1ms_gib": 23.04534912109375,
+  "dynamic_cache_pass": true,
+  "dynamic_cache_by_rank": [
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        368.53598430752754,
+        372.4009729921818,
+        731.3997484743595,
+        724.7989997267723,
+        396.6451622545719,
+        395.8367742598057,
+        719.201285392046,
+        732.93037712574,
+        370.8088770508766,
+        368.6342388391495,
+        737.5609129667282,
+        731.4570248126984,
+        374.9709576368332,
+        356.6252999007702,
+        750.3819651901722,
+        733.9422591030598,
+        369.93203684687614,
+        367.3490136861801,
+        746.5649396181107,
+        712.1474482119083
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        381.1749629676342,
+        406.0906358063221,
+        733.490101993084,
+        767.0777849853039,
+        413.63900527358055,
+        369.33133378624916,
+        746.7838004231453,
+        760.7061415910721,
+        386.94683462381363,
+        363.10916766524315,
+        731.2679663300514,
+        709.9681533873081,
+        366.41303449869156,
+        395.44515311717987,
+        733.8980212807655,
+        706.8533450365067,
+        384.24134254455566,
+        375.27596578001976,
+        733.2148961722851,
+        746.2999783456326
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        376.9737668335438,
+        388.33310827612877,
+        729.2721420526505,
+        729.2889058589935,
+        396.3359631597996,
+        387.8041170537472,
+        739.55487459898,
+        739.3006235361099,
+        385.0669600069523,
+        366.22490733861923,
+        740.0740869343281,
+        744.2818023264408,
+        366.5229305624962,
+        400.0612534582615,
+        759.4437338411808,
+        736.5499623119831,
+        368.3590330183506,
+        406.8352282047272,
+        740.1029579341412,
+        733.4030233323574
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        389.12007585167885,
+        421.96083813905716,
+        756.8350993096828,
+        761.9033567607403,
+        403.8391634821892,
+        404.3937660753727,
+        706.3201628625393,
+        790.9848354756832,
+        383.8869743049145,
+        395.67798376083374,
+        745.3858852386475,
+        778.6820642650127,
+        373.1739707291126,
+        380.79870864748955,
+        790.1960052549839,
+        767.5751112401485,
+        405.83498775959015,
+        422.06142097711563,
+        721.3735952973366,
+        724.520068615675
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        311.531126499176,
+        339.6947868168354,
+        618.823803961277,
+        629.5382045209408,
+        324.75218176841736,
+        338.677316904068,
+        611.0360845923424,
+        653.1369872391224,
+        334.6893936395645,
+        309.6708096563816,
+        600.7659249007702,
+        615.2833811938763,
+        310.6226213276386,
+        313.51903453469276,
+        594.6308374404907,
+        609.1762334108353,
+        311.1218102276325,
+        329.13684844970703,
+        617.9730407893658,
+        602.6937626302242
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        347.2575917840004,
+        327.10470259189606,
+        664.3598899245262,
+        625.9670481085777,
+        313.1129778921604,
+        324.5440311729908,
+        600.1428700983524,
+        644.4249302148819,
+        315.1153214275837,
+        314.387958496809,
+        657.3740392923355,
+        683.849211782217,
+        347.28506579995155,
+        398.6726514995098,
+        639.340840280056,
+        675.886869430542,
+        329.17503267526627,
+        309.566967189312,
+        681.8482652306557,
+        615.7946772873402
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        516.5240727365017,
+        508.0299451947212,
+        988.5290637612343,
+        745.7942701876163,
+        352.1982580423355,
+        343.3888778090477,
+        646.1408920586109,
+        639.5322270691395,
+        319.6820616722107,
+        304.18112874031067,
+        637.3859941959381,
+        640.3615698218346,
+        313.1553530693054,
+        323.65787774324417,
+        612.2570484876633,
+        622.1979856491089,
+        325.8273936808109,
+        319.40825283527374,
+        626.6431882977486,
+        599.4988605380058
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        338.46963196992874,
+        394.181814044714,
+        623.8529458642006,
+        639.548059552908,
+        344.92602571845055,
+        358.15639421343803,
+        643.8381969928741,
+        642.5529718399048,
+        327.130313962698,
+        322.60920852422714,
+        615.192111581564,
+        663.2208824157715,
+        318.2189539074898,
+        332.08634704351425,
+        612.0377220213413,
+        648.686196655035,
+        348.49392250180244,
+        313.8948231935501,
+        622.0201030373573,
+        622.1099756658077
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        366.799533367157,
+        374.1607069969177,
+        1060.1803660392761,
+        1130.2977800369263,
+        631.8911910057068,
+        584.9301815032959,
+        1098.4987020492554,
+        1128.4351348876953,
+        606.5964698791504,
+        590.883195400238,
+        1072.712242603302,
+        1145.5491185188293,
+        560.0377917289734,
+        556.0964345932007,
+        1092.866063117981,
+        1115.158200263977,
+        477.9398441314697,
+        409.90859270095825,
+        759.6909999847412,
+        755.3175091743469
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        368.5876727104187,
+        381.17915391921997,
+        745.922327041626,
+        720.3817367553711,
+        357.75452852249146,
+        384.17428731918335,
+        699.0358233451843,
+        744.5439696311951,
+        375.4943609237671,
+        367.87986755371094,
+        747.6508617401123,
+        732.2058081626892,
+        341.0056233406067,
+        374.51088428497314,
+        683.9185953140259,
+        726.3198494911194,
+        373.251736164093,
+        368.37905645370483,
+        693.8651204109192,
+        712.9460573196411
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        368.88569593429565,
+        376.2543201446533,
+        867.4412965774536,
+        702.0458579063416,
+        361.53942346572876,
+        403.7097096443176,
+        705.9499621391296,
+        924.4158864021301,
+        405.7884216308594,
+        362.202525138855,
+        686.6157054901123,
+        765.7110691070557,
+        357.799232006073,
+        396.55715227127075,
+        735.2083921432495,
+        839.2110466957092,
+        392.64559745788574,
+        384.0401768684387,
+        735.1934909820557,
+        712.4319672584534
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        431.73879384994507,
+        391.0064697265625,
+        798.1359958648682,
+        746.0340857505798,
+        660.7174873352051,
+        487.60324716567993,
+        1045.6666350364685,
+        1115.9032583236694,
+        371.6275095939636,
+        341.4452075958252,
+        631.473958492279,
+        638.1049752235413,
+        321.9097852706909,
+        338.8524055480957,
+        628.1659007072449,
+        622.4140524864197,
+        364.0875220298767,
+        412.91117668151855,
+        651.7395377159119,
+        636.5850567817688
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        399.77580308914185,
+        375.4347562789917,
+        731.2372326850891,
+        708.3117961883545,
+        401.90666913986206,
+        364.3631935119629,
+        680.5881857872009,
+        718.4222340583801,
+        354.40176725387573,
+        363.2083535194397,
+        799.7080683708191,
+        779.9938321113586,
+        383.526086807251,
+        373.42309951782227,
+        716.8352603912354,
+        703.2826542854309,
+        376.187264919281,
+        381.07484579086304,
+        689.6927952766418,
+        712.0370864868164
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        333.8456153869629,
+        329.0623426437378,
+        616.900622844696,
+        610.3888154029846,
+        321.6937184333801,
+        324.7857093811035,
+        604.6667695045471,
+        619.9628114700317,
+        306.87451362609863,
+        309.4598650932312,
+        617.6754832267761,
+        642.5678730010986,
+        319.69696283340454,
+        312.3283386230469,
+        632.3307752609253,
+        640.9958004951477,
+        321.1870789527893,
+        302.56807804107666,
+        605.7843565940857,
+        643.1341171264648
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        311.3672137260437,
+        333.3538770675659,
+        617.392361164093,
+        609.077513217926,
+        316.00892543792725,
+        313.44592571258545,
+        588.5884165763855,
+        621.497631072998,
+        322.1780061721802,
+        304.5424818992615,
+        593.923032283783,
+        614.3376231193542,
+        306.546688079834,
+        327.3189067840576,
+        590.3840065002441,
+        631.0418248176575,
+        308.0442547798157,
+        300.6458282470703,
+        598.5349416732788,
+        616.9900298118591
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    },
+    {
+      "passed": true,
+      "shapes_bytes": [
+        536870912,
+        2147483648
+      ],
+      "budgets_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "changes": {
+        "cuMemCreate_calls": 0,
+        "ncclCommRegister_calls": 0,
+        "ncclCommWindowRegister_calls": 0
+      },
+      "stage_profiling_s": 0.0,
+      "host_submit_us": [
+        548.3105778694153,
+        395.5960273742676,
+        810.3176951408386,
+        723.8388061523438,
+        441.5586590766907,
+        357.50120878219604,
+        642.0686841011047,
+        776.0673761367798,
+        411.7116332054138,
+        512.8532648086548,
+        689.1712546348572,
+        755.6602358818054,
+        394.71685886383057,
+        566.340982913971,
+        780.8730006217957,
+        760.1305842399597,
+        448.42809438705444,
+        338.2563591003418,
+        678.4126162528992,
+        787.5114679336548
+      ],
+      "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+    }
+  ],
+  "completed_input_bytes": 26843545600,
+  "throughput_gbs": 99.89317189081058,
+  "cluster_throughput_gbs": 1598.2907502529692,
+  "pool_peak_gib": 1.125,
+  "max_selected_k": 16
+}

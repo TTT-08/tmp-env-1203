@@ -1,0 +1,30 @@
+{
+  "rank": 4,
+  "pid": 280289,
+  "parent_pid": 280281,
+  "returncode": 0,
+  "started_unix": 1796339410.260574,
+  "ended_unix": 1796339424.658294,
+  "argv": [
+    "/home/local/coccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r7/exp4a_single/1n-ar-2048m-zfp-k1/memory1",
+    "--method",
+    "runtime",
+    "--codec",
+    "zfp",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "ar",
+    "--bytes",
+    "2147483648",
+    "--depth",
+    "1",
+    "--execution",
+    "concurrent"
+  ]
+}

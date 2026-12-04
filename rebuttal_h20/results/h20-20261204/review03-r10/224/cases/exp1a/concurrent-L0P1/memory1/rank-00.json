@@ -1,0 +1,185 @@
+{
+  "rank": 0,
+  "world": 16,
+  "method": "runtime",
+  "op": "concurrent",
+  "codec": "sdp4bit",
+  "pool_mode": null,
+  "nccl_version": 23102,
+  "bytes_per_rank_per_iter": 13153337344,
+  "warmup": 5,
+  "rows": [
+    {
+      "seconds": 0.0658753658644855
+    },
+    {
+      "seconds": 0.06615729816257954
+    },
+    {
+      "seconds": 0.06591517431661487
+    },
+    {
+      "seconds": 0.06615727208554745
+    },
+    {
+      "seconds": 0.0659387637861073
+    },
+    {
+      "seconds": 0.06640613777562976
+    },
+    {
+      "seconds": 0.06494791014119983
+    },
+    {
+      "seconds": 0.06645353464409709
+    },
+    {
+      "seconds": 0.06582397595047951
+    },
+    {
+      "seconds": 0.06627221498638391
+    },
+    {
+      "seconds": 0.06502169091254473
+    },
+    {
+      "seconds": 0.06606440525501966
+    },
+    {
+      "seconds": 0.06646644091233611
+    },
+    {
+      "seconds": 0.06625333987176418
+    },
+    {
+      "seconds": 0.06608777772635221
+    },
+    {
+      "seconds": 0.06576849613338709
+    },
+    {
+      "seconds": 0.06642514793202281
+    },
+    {
+      "seconds": 0.06596101773902774
+    },
+    {
+      "seconds": 0.06611335091292858
+    },
+    {
+      "seconds": 0.06705104280263186
+    }
+  ],
+  "before": {
+    "cuMemCreate_calls": 4,
+    "pool_peak_bytes": 13555990528,
+    "pool_physical_bytes": 10653532160,
+    "symmetric_ipc_imports": 56,
+    "gpudirect_rdma_registrations": 8,
+    "max_workspace_bytes": 5322571776,
+    "max_selected_k": 4,
+    "ncclCommRegister_calls": 8,
+    "ncclCommWindowRegister_calls": 4,
+    "symmetric_windows": 2,
+    "pool_blocks": 2,
+    "slot_wait_calls": 0,
+    "slot_wait_ms": 0.0
+  },
+  "after": {
+    "cuMemCreate_calls": 4,
+    "pool_peak_bytes": 13555990528,
+    "pool_physical_bytes": 10653532160,
+    "symmetric_ipc_imports": 56,
+    "gpudirect_rdma_registrations": 8,
+    "max_workspace_bytes": 5322571776,
+    "max_selected_k": 4,
+    "ncclCommRegister_calls": 8,
+    "ncclCommWindowRegister_calls": 4,
+    "symmetric_windows": 2,
+    "pool_blocks": 2,
+    "slot_wait_calls": 0,
+    "slot_wait_ms": 0.0
+  },
+  "nvml": {
+    "1": {
+      "peak_bytes": 39160578048,
+      "samples": 13559,
+      "target_interval_ms": 1,
+      "duration_s": 21.609179557,
+      "max_gap_ms": 73.064617,
+      "periodic_samples": 13557,
+      "endpoint_samples": 2
+    }
+  },
+  "base_used_bytes": 18713346048,
+  "sampled_numerical_checks": [
+    {
+      "op": "rs",
+      "lane": 0,
+      "elements": 33554432,
+      "sampled_elements": 8192,
+      "relative_l2": 0.19526998698711395,
+      "tolerance": 0.35
+    },
+    {
+      "op": "rs",
+      "lane": 1,
+      "elements": 33554432,
+      "sampled_elements": 8192,
+      "relative_l2": 0.19342370331287384,
+      "tolerance": 0.35
+    },
+    {
+      "op": "ag",
+      "lane": 0,
+      "elements": 536870912,
+      "sampled_elements": 8192,
+      "relative_l2": 0.1368759423494339,
+      "tolerance": 0.35
+    },
+    {
+      "op": "ag",
+      "lane": 1,
+      "elements": 536870912,
+      "sampled_elements": 8192,
+      "relative_l2": 0.13753081858158112,
+      "tolerance": 0.35
+    },
+    {
+      "op": "ar",
+      "lane": 0,
+      "elements": 536870912,
+      "sampled_elements": 8192,
+      "relative_l2": 1.5741181869088905e-07,
+      "tolerance": 0.35
+    },
+    {
+      "op": "ar",
+      "lane": 1,
+      "elements": 536870912,
+      "sampled_elements": 8192,
+      "relative_l2": 1.538295180125715e-07,
+      "tolerance": 0.35
+    },
+    {
+      "op": "a2a",
+      "lane": 0,
+      "elements": 536870912,
+      "sampled_elements": 8192,
+      "relative_l2": 1.9966984510233488e-08,
+      "tolerance": 0.35
+    },
+    {
+      "op": "a2a",
+      "lane": 1,
+      "elements": 536870912,
+      "sampled_elements": 8192,
+      "relative_l2": 2.123931786002231e-08,
+      "tolerance": 0.35
+    }
+  ],
+  "compression_scope": "native collective entry",
+  "variant": "L0P1",
+  "execution": "concurrent",
+  "input_distribution": "FP32 normal(0,1), generator seed 20261001 + communicator rank"
+}

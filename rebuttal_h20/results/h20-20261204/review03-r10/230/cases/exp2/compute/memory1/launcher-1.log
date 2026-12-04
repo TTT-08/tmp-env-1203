@@ -1,0 +1,89 @@
+W1204 05:52:06.054000 260032 site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 260039 closing signal SIGTERM
+W1204 05:52:06.055000 260032 site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 260040 closing signal SIGTERM
+W1204 05:52:06.056000 260032 site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 260041 closing signal SIGTERM
+W1204 05:52:06.057000 260032 site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 260042 closing signal SIGTERM
+W1204 05:52:06.058000 260032 site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 260043 closing signal SIGTERM
+W1204 05:52:06.059000 260032 site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 260045 closing signal SIGTERM
+W1204 05:52:06.060000 260032 site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 260046 closing signal SIGTERM
+E1204 05:52:07.402000 260032 site-packages/torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 16) local_rank: 5 (pid: 260044) of binary: /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/distributed/run.py", line 994, in <module>
+    main()
+  File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/distributed/run.py", line 990, in main
+    run(args)
+  File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/distributed/run.py", line 981, in run
+    elastic_launch(
+  File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/local/coccl/tmp-env-h20-20261203/rank_worker.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-12-04_05:52:07
+  host      : gpulingjun010013003230.et117
+  rank      : 8 (local_rank: 0)
+  exitcode  : 143 (pid: 260039)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-12-04_05:52:07
+  host      : gpulingjun010013003230.et117
+  rank      : 9 (local_rank: 1)
+  exitcode  : 143 (pid: 260040)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-12-04_05:52:07
+  host      : gpulingjun010013003230.et117
+  rank      : 10 (local_rank: 2)
+  exitcode  : 143 (pid: 260041)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[4]:
+  time      : 2026-12-04_05:52:07
+  host      : gpulingjun010013003230.et117
+  rank      : 11 (local_rank: 3)
+  exitcode  : 143 (pid: 260042)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[5]:
+  time      : 2026-12-04_05:52:07
+  host      : gpulingjun010013003230.et117
+  rank      : 12 (local_rank: 4)
+  exitcode  : 143 (pid: 260043)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[6]:
+  time      : 2026-12-04_05:52:07
+  host      : gpulingjun010013003230.et117
+  rank      : 14 (local_rank: 6)
+  exitcode  : 16 (pid: 260045)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[7]:
+  time      : 2026-12-04_05:52:07
+  host      : gpulingjun010013003230.et117
+  rank      : 15 (local_rank: 7)
+  exitcode  : 16 (pid: 260046)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-04_05:52:06
+  host      : gpulingjun010013003230.et117
+  rank      : 13 (local_rank: 5)
+  exitcode  : 16 (pid: 260044)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

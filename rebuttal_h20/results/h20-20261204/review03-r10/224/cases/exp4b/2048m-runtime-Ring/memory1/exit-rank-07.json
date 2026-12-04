@@ -1,0 +1,30 @@
+{
+  "rank": 7,
+  "pid": 153360,
+  "parent_pid": 153353,
+  "returncode": 0,
+  "started_unix": 1796339362.0329254,
+  "ended_unix": 1796339371.730234,
+  "argv": [
+    "/home/shared/moccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/shared/moccl/tmp-env-h20-20261203/rebuttal-results/review03-r7/exp4b/2048m-runtime-Ring/memory1",
+    "--method",
+    "runtime",
+    "--codec",
+    "sdp4bit",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "ar",
+    "--bytes",
+    "2147483648",
+    "--depth",
+    "1",
+    "--execution",
+    "concurrent"
+  ]
+}

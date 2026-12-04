@@ -1,0 +1,65 @@
+gpulingjun010013003224:181802:181802 [4] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+gpulingjun010013003224:181802:181802 [4] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Bootstrap: Using eth0:10.13.3.224<0>
+gpulingjun010013003224:181802:183713 [0] NCCL INFO Socket handshake magic 0x564ab9f2fc4b9d6c (built-in default)
+gpulingjun010013003224:181802:181802 [4] NCCL INFO cudaDriverVersion 12080
+gpulingjun010013003224:181802:181802 [4] NCCL INFO NCCL version 2.31.2+cuda12.8
+gpulingjun010013003224:181802:181802 [4] NCCL INFO NCCL git version unknown unknown
+gpulingjun010013003224:181802:181802 [4] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+gpulingjun010013003224:181802:181802 [4] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+gpulingjun010013003224:181802:181802 [4] NCCL INFO NCCL_IB_HCA set to mlx5_bond_0:1,mlx5_bond_1:1,mlx5_bond_2:1,mlx5_bond_3:1
+
+[2026-12-04 08:48:58] gpulingjun010013003224:181802:181802 [4] misc/ibvwrap.cc:405 (wrap_ibv_query_port_speed) NCCL WARN Call to ibv_query_port_speed failed with error Protocol not supported errno 93
+gpulingjun010013003224:181802:181802 [4] NCCL INFO NCCL_IB_GID_INDEX set by environment to 3.
+
+[2026-12-04 08:48:58] gpulingjun010013003224:181802:181802 [4] misc/ibvwrap.cc:405 (wrap_ibv_query_port_speed) NCCL WARN Call to ibv_query_port_speed failed with error Protocol not supported errno 93
+
+[2026-12-04 08:48:58] gpulingjun010013003224:181802:181802 [4] misc/ibvwrap.cc:405 (wrap_ibv_query_port_speed) NCCL WARN Call to ibv_query_port_speed failed with error Protocol not supported errno 93
+
+[2026-12-04 08:48:58] gpulingjun010013003224:181802:181802 [4] misc/ibvwrap.cc:405 (wrap_ibv_query_port_speed) NCCL WARN Call to ibv_query_port_speed failed with error Protocol not supported errno 93
+gpulingjun010013003224:181802:181802 [4] NCCL INFO NET/IB : Using [0]mlx5_bond_0:1/RoCE [1]mlx5_bond_1:1/RoCE [2]mlx5_bond_2:1/RoCE [3]mlx5_bond_3:1/RoCE [RO]; OOB eth0:10.13.3.224<0>
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:181802:181802 [4] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+gpulingjun010013003224:181802:181802 [4] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm
+gpulingjun010013003224:181802:181802 [4] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+gpulingjun010013003224:181802:181802 [4] NCCL INFO NCCL_GIN_TYPE set by environment to 2.
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Using network IB
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+gpulingjun010013003224:181802:181802 [4] NCCL INFO [Rank 0] ncclCommInitRank comm 0x55adaa430060 rank 0 nranks 2 cudaDev 4 nvmlDev 4 busId 109000 commId 0x5c983cbfd91c86db - Init START
+gpulingjun010013003224:181802:181802 [4] NCCL INFO RAS client listening socket at ::1<28028>
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Bootstrap timings total 0.152977 (create 0.000024, send 0.000065, recv 0.151853, ring 0.000113, delay 0.000001)
+gpulingjun010013003224:181802:181802 [4] NCCL INFO NCCL_CUMEM_ENABLE set by environment to 1.
+gpulingjun010013003224:181802:181802 [4] NCCL INFO MNNVL busId 0x109000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:181802:181802 [4] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 4 is 48-95,144-191. (GPU affinity = 48-95,144-191 ; CPU affinity = 0-191).
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Rank 0: 4 Net devices
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Rank 0: 0 CollNet devices
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Local Net device counts across ranks: min 4 max 4
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Local CollNet device counts across ranks: min 0 max 0
+gpulingjun010013003224:181802:181802 [4] NCCL INFO comm 0x55adaa430060 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Channel 00/02 : 0 1
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Channel 01/02 : 0 1
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] -1/-1/-1->0->1
+gpulingjun010013003224:181802:181802 [4] NCCL INFO P2P Chunksize set to 131072
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Tuning P2P operations with maxP2pPeers = 2
+gpulingjun010013003224:181802:181802 [4] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+gpulingjun010013003224:181802:183768 [0] NCCL INFO [Proxy Service] Device 4 CPU core 151
+gpulingjun010013003224:181802:183769 [0] NCCL INFO [Proxy Service UDS] Device 4 CPU core 152
+gpulingjun010013003224:181802:183768 [4] NCCL INFO proxy listening socket at 10.13.3.224<48845>
+gpulingjun010013003224:181802:181802 [4] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+gpulingjun010013003224:181802:181802 [4] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+gpulingjun010013003224:181802:181802 [4] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+gpulingjun010013003224:181802:181802 [4] NCCL INFO CC Off, workFifoBytes 1048576
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Init Compress Memory Pool
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Load Compressors
+gpulingjun010013003224:181802:181802 [4] NCCL INFO NCCL_COMPRESS_ENABLE_THRESHOLD set by environment to 0.
+gpulingjun010013003224:181802:181802 [4] NCCL INFO ncclCommInitRank comm 0x55adaa430060 rank 0 nranks 2 cudaDev 4 nvmlDev 4 busId 109000 commId 0x5c983cbfd91c86db - Init COMPLETE
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 2 total 2.39 (kernels 0.23, alloc 1.16, bootstrap 0.15, allgathers 0.07, topo 0.69, graphs 0.00, connections 0.09, rest 0.00)
+gpulingjun010013003224:181802:183780 [0] NCCL INFO [Proxy Progress] Device 4 CPU core 152
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Channel 00/1 : 1[4] -> 0[4] [receive] via NET/IB/2/GDRDMA/Shared/flush=None
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Channel 01/1 : 1[4] -> 0[4] [receive] via NET/IB/2/GDRDMA/Shared/flush=None
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Channel 00/1 : 0[4] -> 1[4] [send] via NET/IB/2/GDRDMA/Shared
+gpulingjun010013003224:181802:181802 [4] NCCL INFO Channel 01/1 : 0[4] -> 1[4] [send] via NET/IB/2/GDRDMA/Shared
+gpulingjun010013003224:181802:183768 [4] NCCL INFO NCCL_IB_QPS_PER_CONNECTION set by environment to 4.
+gpulingjun010013003224:181802:183768 [4] NCCL INFO NCCL_IB_TIMEOUT set by environment to 22.

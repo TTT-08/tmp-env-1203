@@ -1,0 +1,31 @@
+{
+  "rank": 10,
+  "pid": 269650,
+  "parent_pid": 269642,
+  "returncode": 0,
+  "started_unix": 1796336080.471643,
+  "ended_unix": 1796336100.57452,
+  "argv": [
+    "/home/local/coccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp2_dynamic/shape-budget-cache/memory1",
+    "--method",
+    "runtime",
+    "--codec",
+    "sdp4bit",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "ar",
+    "--bytes",
+    "2147483648",
+    "--depth",
+    "1",
+    "--auto",
+    "--execution",
+    "concurrent"
+  ]
+}

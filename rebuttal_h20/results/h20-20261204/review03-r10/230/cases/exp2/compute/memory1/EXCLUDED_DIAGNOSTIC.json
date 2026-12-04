@@ -1,0 +1,23 @@
+{
+  "case": "exp2/compute/memory1",
+  "status": "failed",
+  "reason": "nonfinite_compute_proxy",
+  "source_run": "review03-r3",
+  "source_summary_sha256": "f74d6c519449dbf59a529da54cc731b4a2cb7a2f68153d051b030b4b62602f00",
+  "source_archive_sha256": {
+    "224": "0f49dc5f879fe6ae9c260efd4d7740cf1fdc43f386c6ec24d55f12caf7ba9c1e",
+    "230": "af37c04dafa8c61bfb3078077b14fcd803907e2e94ece0955382d279c46a2dd8"
+  },
+  "measurement_eligible": false,
+  "excluded_metrics": [
+    "mean_step_s",
+    "std_step_s",
+    "tokens_per_s",
+    "compute_reference_peak",
+    "E_s"
+  ],
+  "evidence": "actual step0 grad_norm NaN and reproducible next forward NaN; real framework fatal exit16; no complete3+3 measurement",
+  "no_more_GPU_attempts": true,
+  "scope": "only this diagnostic proxy; all successful training still requires finite loss/gradient,skip0,complete6steps,exit0",
+  "epoch": 1796335096.0295238
+}

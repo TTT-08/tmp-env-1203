@@ -1,0 +1,33 @@
+{
+  "group": "exp5_boundary",
+  "name": "zip-launch-1",
+  "method": "zip",
+  "nodes": 2,
+  "op": "rs",
+  "size": 2147483648,
+  "codec": "sdp4bit",
+  "depth": 1,
+  "auto": false,
+  "modes": [
+    "memory1"
+  ],
+  "pool_mode": null,
+  "policy": null,
+  "algorithm": null,
+  "model": "8b",
+  "sequence": 11264,
+  "tp": 4,
+  "warmup": 3,
+  "iterations": 3,
+  "repeat": 1,
+  "controlled": false,
+  "shapes": [],
+  "environment": {},
+  "variant": null,
+  "execution": "concurrent",
+  "initialization": "random",
+  "mock_data": "1",
+  "mode": "memory1",
+  "profile": "quick",
+  "matrix": "sdp-main-r23-three-3w3m-v1"
+}

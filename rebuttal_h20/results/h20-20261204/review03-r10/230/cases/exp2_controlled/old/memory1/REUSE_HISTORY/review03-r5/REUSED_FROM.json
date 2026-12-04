@@ -1,0 +1,1406 @@
+{
+  "source": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp2_controlled/old/memory1",
+  "reason": "unchanged successful random-input measurement or verified unchanged native execution path; no GPU repeat",
+  "files": [
+    {
+      "path": "case.json",
+      "sha256": "8494c7e9e7005a6bd60dbe2c3ee934a64d1f8486464a3a40628c7828ed9ec3dc"
+    },
+    {
+      "path": "args-rank-08.json",
+      "sha256": "ce1258dec635439cc057acfde637dcf6265c663d90226d34eb3f8aec041c6138"
+    },
+    {
+      "path": "exit-rank-10.json",
+      "sha256": "a0df481abd7c49dacf51bc70d363b73032c4cb521302cd7115f563470a1a0b94"
+    },
+    {
+      "path": "rank-11.json",
+      "sha256": "4415b396a9149d05bf161bd06c0a48a871e4e9c7d1a7e03fff6c373e7d7fb4c9"
+    },
+    {
+      "path": "initial-weights-11.json",
+      "sha256": "07cfbde704aa531f5cf0974c49db0c7e92f4f503243374587d4812071b875985"
+    },
+    {
+      "path": "steps-rank-14.jsonl",
+      "sha256": "b47b573e09d9497386b6e94bdd52b1e24c756e13a84273dcef8a35858e8654a5"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.262751.log",
+      "sha256": "091c2b4917961e0c771849481b79292b163b8f861d05ca066c3760791c9ebe35"
+    },
+    {
+      "path": "exit-rank-12.json",
+      "sha256": "284b7e77d923fa3b903e13fff24cd9f9c8c2822e78a0fc014280e05a5b3ed3af"
+    },
+    {
+      "path": "steps-rank-11.jsonl",
+      "sha256": "2b8a3fcbb8862dd5a0e8ae0de489364480209170141c0c72ce9e89429ea800d1"
+    },
+    {
+      "path": "exit-rank-08.json",
+      "sha256": "faff7a5985bf1af721c4dfa175517b2c9e51f306124e1ef40b7018fad57e3ad5"
+    },
+    {
+      "path": "exit-rank-09.json",
+      "sha256": "c268261b074897d397611dd4742eeba078b8f43006e951170243bf0ebadf7efc"
+    },
+    {
+      "path": "args-rank-15.json",
+      "sha256": "3740cc5d6e279999399f309c574bda10461aecca550a7685b52f2edc770c7857"
+    },
+    {
+      "path": "ACTUAL_LAUNCH.json",
+      "sha256": "ebb09697672717bb5b2e297bb67aa2a35e09b9437b017d50f99d08e113be3efd"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.262750.log",
+      "sha256": "75877d9a2106982d37488c8739fbd06cffa100c20669bf2df3fdbfa116a68c6b"
+    },
+    {
+      "path": "steps-rank-09.jsonl",
+      "sha256": "6e43ad243a5523a5b8c2c534c9ff896b5bd4bbdd5fc74b58309db45f8146f6e8"
+    },
+    {
+      "path": "stdout-rank-15.log",
+      "sha256": "effbd2b4959a523a778ace9a96f2bd439fb85a2b36774ddc0fb6edd752d25565"
+    },
+    {
+      "path": "args-rank-10.json",
+      "sha256": "a3aa05a0b7a8d5a2c519a404bf6bb2b3ab15bf4e610919254ff1cde69752910c"
+    },
+    {
+      "path": "rank-15.json",
+      "sha256": "d11c18bae4da7ac5b329e359ccdaa618e2dcd87bc10a18b38d48f902652b93d0"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.262754.log",
+      "sha256": "c91719d6bd4e3463f6c14b4cdd14d5da0fbba6365547ae09e80a49d435f40f46"
+    },
+    {
+      "path": "exit-rank-11.json",
+      "sha256": "04b8830de63e191b95e33c30de1f6dfd189fca8a69dd71f8ffb99bf6f973a4da"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.262748.log",
+      "sha256": "d14a6c3367b506b8053739bbee6a76f8c7be24d721db44270e3a887ee1d85504"
+    },
+    {
+      "path": "args-rank-11.json",
+      "sha256": "81c4a4cbc3509fad7d55e23d15f75da39f42508933a9cc680f3edb0780fc0961"
+    },
+    {
+      "path": "args-rank-14.json",
+      "sha256": "9fd8b68ef242a0d6d95f75514dcd0051cf21f0d9e60339200af201702fbdb57d"
+    },
+    {
+      "path": "framework-rank-15.json",
+      "sha256": "4981885cf8268840a167f13b85c09970703ac6d15aa12c42858f7b832a25302d"
+    },
+    {
+      "path": "initial-weights-15.json",
+      "sha256": "07cfbde704aa531f5cf0974c49db0c7e92f4f503243374587d4812071b875985"
+    },
+    {
+      "path": "stdout-rank-13.log",
+      "sha256": "eb625aed8ba31c9096b4aec5055d957129a09ed479548a5eae12476f874f0fbb"
+    },
+    {
+      "path": "stdout-rank-08.log",
+      "sha256": "c3bd64939cec8ded87f19482a48148a946b72054c605a9123f49cfc079d1b60d"
+    },
+    {
+      "path": "steps-rank-10.jsonl",
+      "sha256": "e6c16ea67e6773645a54cba2cf46e98dbf40eafc93c63b63ab01b6839d45cc57"
+    },
+    {
+      "path": "rank-14.json",
+      "sha256": "80ca204ee184896a8c67be093fe85e62f79c0236a14b2b9434c5a2f1a4ea031f"
+    },
+    {
+      "path": "rank-12.json",
+      "sha256": "88d38ba1301b3cf15dd447c939cc22cad2089ee736f44e6e4cf4278d66942dfd"
+    },
+    {
+      "path": "framework-rank-09.json",
+      "sha256": "f0cdd6b195246301a2c6e005084b28bc9c5b27a5fa6e93ebf8b48027d4dcef06"
+    },
+    {
+      "path": "LOCAL_EXIT.json",
+      "sha256": "d3e749cd1e8351ebcd20a8b63e624652ff6ceaade683b17d28d97ec7322f32c1"
+    },
+    {
+      "path": "stdout-rank-10.log",
+      "sha256": "a3c558f641458014daf6e871fab10154cb3469da953602be8c118bcf23574d80"
+    },
+    {
+      "path": "args-rank-12.json",
+      "sha256": "c36d0a22202b62ff4e4093caf3c4139e434c03d01ec33a5196298a0d9cb5a54d"
+    },
+    {
+      "path": "stdout-rank-14.log",
+      "sha256": "f03dcd4d51d02670dc394aea31f2000ce182b27849bf18ee5eae4be82be5ade1"
+    },
+    {
+      "path": "stdout-rank-11.log",
+      "sha256": "98f9d5a4ab4f365e5ba91ae24e1dfff57ee8ff83ec889635518591a2073d0c11"
+    },
+    {
+      "path": "rank-09.json",
+      "sha256": "04539c6ec0ed0933d33dc94fe786baab21dc23b2d583821cb9081f2d1dea063c"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.262747.log",
+      "sha256": "54f942328699b5502515730350a2be47fdbf370f63ff283fc5307873130342d0"
+    },
+    {
+      "path": "stdout-rank-12.log",
+      "sha256": "23686a480c60475c06f87cf10711d4fa995364dcaf00111bfb40f02ec4f00ed9"
+    },
+    {
+      "path": "initial-weights-12.json",
+      "sha256": "ed587f88ef8d6c66f7e15880835059239825f92fd0f2f66267a1e329cb5e5382"
+    },
+    {
+      "path": "args-rank-13.json",
+      "sha256": "6d218a4c37ad2b9f720916b010f68a07d570a8350273b4895009b3b398baa9e3"
+    },
+    {
+      "path": "framework-rank-10.json",
+      "sha256": "7d6b3ea2e1625054a5d4f6b6d2c0f870ba11593228e97cbe96c66e37d6d2ac0f"
+    },
+    {
+      "path": "exit-rank-14.json",
+      "sha256": "ca6decb211747bea7ec21d8c7b466535419deb4ff99888e48db1d429d0652b5a"
+    },
+    {
+      "path": "launcher-1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "steps-rank-15.jsonl",
+      "sha256": "b4e8fa06cb76f2eb34807d9bd38e9680997dfdf4b677a0072158f84b42c6ca4a"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "7406bf1a5e26876809f89c14335e4e723b3f3377147a1621f9b3bdfda7678733"
+    },
+    {
+      "path": "initial-weights-13.json",
+      "sha256": "e75f049ed721075ffd303c82bded2a51897378ce05ecb30058fafc879fa82451"
+    },
+    {
+      "path": "rank-08.json",
+      "sha256": "ed32c04708526e2a1fb91c2845daf7c2fec3a68b4e90d9eef01f26e8f5c6d6ab"
+    },
+    {
+      "path": "framework-rank-13.json",
+      "sha256": "76bc6c58187deddefa0fb9cecc60f5521a6a39b8e704179b1c6c02fd42789b29"
+    },
+    {
+      "path": "initial-weights-09.json",
+      "sha256": "e75f049ed721075ffd303c82bded2a51897378ce05ecb30058fafc879fa82451"
+    },
+    {
+      "path": "exit-rank-13.json",
+      "sha256": "aebf79c313add6aa430449563620d35c7a7715759c6acd30cb735938a971f10b"
+    },
+    {
+      "path": "initial-weights-08.json",
+      "sha256": "ed587f88ef8d6c66f7e15880835059239825f92fd0f2f66267a1e329cb5e5382"
+    },
+    {
+      "path": "steps-rank-12.jsonl",
+      "sha256": "d42ae2469ca13e5a562383bb500f09e1603a0472eca110c9bf816c0c515f0226"
+    },
+    {
+      "path": "framework-rank-08.json",
+      "sha256": "c881dc52f0a1c278ad9cd1c6f4e17f7f7959ee4762fe8c856725b43284c5e3b0"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.262749.log",
+      "sha256": "ee646e0ebe9aa26827710c18ced9bb60a3e20368ca95f457d3300ee87b640870"
+    },
+    {
+      "path": "rank-13.json",
+      "sha256": "c57d61101132b451cd1079e43e6eb265365fcaa77b8b861a268781e64d02d878"
+    },
+    {
+      "path": "framework-rank-12.json",
+      "sha256": "65786e9d7bfe34144bc5b546f7c70c14c8b1a10dd2d06045fb404336f7806570"
+    },
+    {
+      "path": "framework-rank-11.json",
+      "sha256": "b370cb268c4e9137a54ccf12db65885ab637c9050daf01f52b7e650875db2354"
+    },
+    {
+      "path": "exit-rank-15.json",
+      "sha256": "08057b2eee085778c4ec167b8c02619dea3c7997f53c9ab8672f1fff1523a499"
+    },
+    {
+      "path": "steps-rank-08.jsonl",
+      "sha256": "7d098a8e76db9985278b354fa893c745572b6b37f801bad7af176082451e839f"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.262753.log",
+      "sha256": "914f77e6fa6fd10407895bcfb39bcdf804534f2f026c272dc0122699139cb3a6"
+    },
+    {
+      "path": "steps-rank-13.jsonl",
+      "sha256": "a9536e9eabd4a444947407b18f5d661c7fddff57843542e1b6f6413484999017"
+    },
+    {
+      "path": "initial-weights-10.json",
+      "sha256": "dfd6a4d93ea8968036b6b7e77c2ff22ee4b391751936590d6d383eda441267bd"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.262752.log",
+      "sha256": "39731743d4be1a68710cf2615b1bdc501343f25cfb164976a3daccd5791e5b0c"
+    },
+    {
+      "path": "args-rank-09.json",
+      "sha256": "b6b441d05fd77e30431d1ededb51a6f666ed256931e791ab4dfd51110049de87"
+    },
+    {
+      "path": "rank-10.json",
+      "sha256": "99a697a5e65801ccb9e0148cd52b7efcbf7f7ce58db9834616f61125e461a279"
+    },
+    {
+      "path": "initial-weights-14.json",
+      "sha256": "dfd6a4d93ea8968036b6b7e77c2ff22ee4b391751936590d6d383eda441267bd"
+    },
+    {
+      "path": "framework-rank-14.json",
+      "sha256": "12dc3aa1e1a0b615752da92a9ab6c3f0b0bed2acee8941fe5b6b789bdaab1b71"
+    },
+    {
+      "path": "CHILD_PROCESS.json",
+      "sha256": "50d7db75c13ca9b0060b7ecf1596bd61e456915a8d45eeb2e6bc90cb6a2c55d1"
+    },
+    {
+      "path": "stdout-rank-09.log",
+      "sha256": "2d68b36870c589eaab7b5e755870a4d6b1a0eb026aedf23825e0343679f269a4"
+    },
+    {
+      "path": "legacy-15/taco/taco_AR_Inter.config",
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-15/taco/taco_AR.config",
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-15/taco/taco_A2A.config",
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-15/taco/taco_AG_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-15/taco/taco_SR_BWD.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-15/taco/taco_AG.config",
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-15/taco/taco_SR.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-15/taco/taco_RS.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-15/taco/taco_RS_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-15/sdp4bit/sdp4bit_RS.config",
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-15/sdp4bit/sdp4bit_AG_Inter.config",
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-15/sdp4bit/sdp4bit_RS_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-15/sdp4bit/sdp4bit_AG.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-15/sdp4bit/sdp4bit_A2A.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-15/sdp4bit/sdp4bit_AR_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-15/sdp4bit/sdp4bit_AR.config",
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-15/cuzfp/cuzfp_AR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-15/cuzfp/cuzfp_AG.config",
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-15/cuzfp/cuzfp_SR_BWD.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-15/cuzfp/cuzfp_A2A.config",
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-15/cuzfp/cuzfp_RS_Inter.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-15/cuzfp/cuzfp_SR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-15/cuzfp/cuzfp_RS.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-15/tahquant/tahquant_RS_Inter.config",
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-15/tahquant/tahquant_SR.config",
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-15/tahquant/tahquant_AR.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-15/tahquant/tahquant_A2A.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-15/tahquant/tahquant_AG.config",
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-15/tahquant/tahquant_AR_Inter.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-15/tahquant/tahquant_SR_BWD.config",
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-15/tahquant/tahquant_RS.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-13/taco/taco_AR_Inter.config",
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-13/taco/taco_AR.config",
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-13/taco/taco_A2A.config",
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-13/taco/taco_AG_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-13/taco/taco_SR_BWD.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-13/taco/taco_AG.config",
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-13/taco/taco_SR.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-13/taco/taco_RS.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-13/taco/taco_RS_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-13/sdp4bit/sdp4bit_RS.config",
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-13/sdp4bit/sdp4bit_AG_Inter.config",
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-13/sdp4bit/sdp4bit_RS_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-13/sdp4bit/sdp4bit_AG.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-13/sdp4bit/sdp4bit_A2A.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-13/sdp4bit/sdp4bit_AR_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-13/sdp4bit/sdp4bit_AR.config",
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-13/cuzfp/cuzfp_AR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-13/cuzfp/cuzfp_AG.config",
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-13/cuzfp/cuzfp_SR_BWD.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-13/cuzfp/cuzfp_A2A.config",
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-13/cuzfp/cuzfp_RS_Inter.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-13/cuzfp/cuzfp_SR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-13/cuzfp/cuzfp_RS.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-13/tahquant/tahquant_RS_Inter.config",
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-13/tahquant/tahquant_SR.config",
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-13/tahquant/tahquant_AR.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-13/tahquant/tahquant_A2A.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-13/tahquant/tahquant_AG.config",
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-13/tahquant/tahquant_AR_Inter.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-13/tahquant/tahquant_SR_BWD.config",
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-13/tahquant/tahquant_RS.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-9/taco/taco_AR_Inter.config",
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-9/taco/taco_AR.config",
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-9/taco/taco_A2A.config",
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-9/taco/taco_AG_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-9/taco/taco_SR_BWD.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-9/taco/taco_AG.config",
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-9/taco/taco_SR.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-9/taco/taco_RS.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-9/taco/taco_RS_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-9/sdp4bit/sdp4bit_RS.config",
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-9/sdp4bit/sdp4bit_AG_Inter.config",
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-9/sdp4bit/sdp4bit_RS_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-9/sdp4bit/sdp4bit_AG.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-9/sdp4bit/sdp4bit_A2A.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-9/sdp4bit/sdp4bit_AR_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-9/sdp4bit/sdp4bit_AR.config",
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-9/cuzfp/cuzfp_AR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-9/cuzfp/cuzfp_AG.config",
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-9/cuzfp/cuzfp_SR_BWD.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-9/cuzfp/cuzfp_A2A.config",
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-9/cuzfp/cuzfp_RS_Inter.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-9/cuzfp/cuzfp_SR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-9/cuzfp/cuzfp_RS.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-9/tahquant/tahquant_RS_Inter.config",
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-9/tahquant/tahquant_SR.config",
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-9/tahquant/tahquant_AR.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-9/tahquant/tahquant_A2A.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-9/tahquant/tahquant_AG.config",
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-9/tahquant/tahquant_AR_Inter.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-9/tahquant/tahquant_SR_BWD.config",
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-9/tahquant/tahquant_RS.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-10/taco/taco_AR_Inter.config",
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-10/taco/taco_AR.config",
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-10/taco/taco_A2A.config",
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-10/taco/taco_AG_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-10/taco/taco_SR_BWD.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-10/taco/taco_AG.config",
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-10/taco/taco_SR.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-10/taco/taco_RS.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-10/taco/taco_RS_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-10/sdp4bit/sdp4bit_RS.config",
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-10/sdp4bit/sdp4bit_AG_Inter.config",
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-10/sdp4bit/sdp4bit_RS_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-10/sdp4bit/sdp4bit_AG.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-10/sdp4bit/sdp4bit_A2A.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-10/sdp4bit/sdp4bit_AR_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-10/sdp4bit/sdp4bit_AR.config",
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-10/cuzfp/cuzfp_AR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-10/cuzfp/cuzfp_AG.config",
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-10/cuzfp/cuzfp_SR_BWD.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-10/cuzfp/cuzfp_A2A.config",
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-10/cuzfp/cuzfp_RS_Inter.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-10/cuzfp/cuzfp_SR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-10/cuzfp/cuzfp_RS.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-10/tahquant/tahquant_RS_Inter.config",
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-10/tahquant/tahquant_SR.config",
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-10/tahquant/tahquant_AR.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-10/tahquant/tahquant_A2A.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-10/tahquant/tahquant_AG.config",
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-10/tahquant/tahquant_AR_Inter.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-10/tahquant/tahquant_SR_BWD.config",
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-10/tahquant/tahquant_RS.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-8/taco/taco_AR_Inter.config",
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-8/taco/taco_AR.config",
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-8/taco/taco_A2A.config",
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-8/taco/taco_AG_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-8/taco/taco_SR_BWD.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-8/taco/taco_AG.config",
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-8/taco/taco_SR.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-8/taco/taco_RS.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-8/taco/taco_RS_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-8/sdp4bit/sdp4bit_RS.config",
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-8/sdp4bit/sdp4bit_AG_Inter.config",
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-8/sdp4bit/sdp4bit_RS_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-8/sdp4bit/sdp4bit_AG.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-8/sdp4bit/sdp4bit_A2A.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-8/sdp4bit/sdp4bit_AR_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-8/sdp4bit/sdp4bit_AR.config",
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-8/cuzfp/cuzfp_AR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-8/cuzfp/cuzfp_AG.config",
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-8/cuzfp/cuzfp_SR_BWD.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-8/cuzfp/cuzfp_A2A.config",
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-8/cuzfp/cuzfp_RS_Inter.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-8/cuzfp/cuzfp_SR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-8/cuzfp/cuzfp_RS.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-8/tahquant/tahquant_RS_Inter.config",
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-8/tahquant/tahquant_SR.config",
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-8/tahquant/tahquant_AR.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-8/tahquant/tahquant_A2A.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-8/tahquant/tahquant_AG.config",
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-8/tahquant/tahquant_AR_Inter.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-8/tahquant/tahquant_SR_BWD.config",
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-8/tahquant/tahquant_RS.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-12/taco/taco_AR_Inter.config",
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-12/taco/taco_AR.config",
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-12/taco/taco_A2A.config",
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-12/taco/taco_AG_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-12/taco/taco_SR_BWD.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-12/taco/taco_AG.config",
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-12/taco/taco_SR.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-12/taco/taco_RS.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-12/taco/taco_RS_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-12/sdp4bit/sdp4bit_RS.config",
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-12/sdp4bit/sdp4bit_AG_Inter.config",
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-12/sdp4bit/sdp4bit_RS_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-12/sdp4bit/sdp4bit_AG.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-12/sdp4bit/sdp4bit_A2A.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-12/sdp4bit/sdp4bit_AR_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-12/sdp4bit/sdp4bit_AR.config",
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-12/cuzfp/cuzfp_AR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-12/cuzfp/cuzfp_AG.config",
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-12/cuzfp/cuzfp_SR_BWD.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-12/cuzfp/cuzfp_A2A.config",
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-12/cuzfp/cuzfp_RS_Inter.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-12/cuzfp/cuzfp_SR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-12/cuzfp/cuzfp_RS.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-12/tahquant/tahquant_RS_Inter.config",
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-12/tahquant/tahquant_SR.config",
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-12/tahquant/tahquant_AR.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-12/tahquant/tahquant_A2A.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-12/tahquant/tahquant_AG.config",
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-12/tahquant/tahquant_AR_Inter.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-12/tahquant/tahquant_SR_BWD.config",
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-12/tahquant/tahquant_RS.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-14/taco/taco_AR_Inter.config",
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-14/taco/taco_AR.config",
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-14/taco/taco_A2A.config",
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-14/taco/taco_AG_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-14/taco/taco_SR_BWD.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-14/taco/taco_AG.config",
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-14/taco/taco_SR.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-14/taco/taco_RS.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-14/taco/taco_RS_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-14/sdp4bit/sdp4bit_RS.config",
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-14/sdp4bit/sdp4bit_AG_Inter.config",
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-14/sdp4bit/sdp4bit_RS_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-14/sdp4bit/sdp4bit_AG.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-14/sdp4bit/sdp4bit_A2A.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-14/sdp4bit/sdp4bit_AR_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-14/sdp4bit/sdp4bit_AR.config",
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-14/cuzfp/cuzfp_AR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-14/cuzfp/cuzfp_AG.config",
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-14/cuzfp/cuzfp_SR_BWD.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-14/cuzfp/cuzfp_A2A.config",
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-14/cuzfp/cuzfp_RS_Inter.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-14/cuzfp/cuzfp_SR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-14/cuzfp/cuzfp_RS.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-14/tahquant/tahquant_RS_Inter.config",
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-14/tahquant/tahquant_SR.config",
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-14/tahquant/tahquant_AR.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-14/tahquant/tahquant_A2A.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-14/tahquant/tahquant_AG.config",
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-14/tahquant/tahquant_AR_Inter.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-14/tahquant/tahquant_SR_BWD.config",
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-14/tahquant/tahquant_RS.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-11/taco/taco_AR_Inter.config",
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-11/taco/taco_AR.config",
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-11/taco/taco_A2A.config",
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-11/taco/taco_AG_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-11/taco/taco_SR_BWD.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-11/taco/taco_AG.config",
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-11/taco/taco_SR.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-11/taco/taco_RS.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-11/taco/taco_RS_Inter.config",
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-11/sdp4bit/sdp4bit_RS.config",
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-11/sdp4bit/sdp4bit_AG_Inter.config",
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-11/sdp4bit/sdp4bit_RS_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-11/sdp4bit/sdp4bit_AG.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-11/sdp4bit/sdp4bit_A2A.config",
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-11/sdp4bit/sdp4bit_AR_Inter.config",
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-11/sdp4bit/sdp4bit_AR.config",
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-11/cuzfp/cuzfp_AR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-11/cuzfp/cuzfp_AG.config",
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-11/cuzfp/cuzfp_SR_BWD.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-11/cuzfp/cuzfp_A2A.config",
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-11/cuzfp/cuzfp_RS_Inter.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-11/cuzfp/cuzfp_SR.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-11/cuzfp/cuzfp_RS.config",
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-11/tahquant/tahquant_RS_Inter.config",
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-11/tahquant/tahquant_SR.config",
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-11/tahquant/tahquant_AR.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-11/tahquant/tahquant_A2A.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-11/tahquant/tahquant_AG.config",
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-11/tahquant/tahquant_AR_Inter.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-11/tahquant/tahquant_SR_BWD.config",
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-11/tahquant/tahquant_RS.config",
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    }
+  ],
+  "prior_reuse_receipt": null,
+  "source_execution_path_proof": {
+    "file": "scripts/runtime_config.py",
+    "candidate_sha256": "b75c7f3f187e557a1603b2495023440baa6d3cec9cdab387cfde4765f9fa44d9",
+    "reuse": {
+      "unchanged_execution_paths": [
+        "exp1a/concurrent-L0P0/memory1",
+        "exp1a/concurrent-L0P1/memory1",
+        "exp1a/concurrent-L1P0/memory1",
+        "exp1a/concurrent-L1P1/memory1",
+        "exp1a/concurrent-L1P1_cap/memory1",
+        "exp1a/sequential-L0P0/memory1",
+        "exp1a/sequential-L0P1/memory1",
+        "exp1a/sequential-L1P0/memory1",
+        "exp1a/sequential-L1P1/memory1",
+        "exp1a/sequential-L1P1_cap/memory1",
+        "exp1b/L0P0/memory1",
+        "exp1b/L1P0/memory1",
+        "exp1b/L1P1/memory1",
+        "exp2/ncclz/memory1",
+        "exp2/old/memory1",
+        "exp2/raw/memory1",
+        "exp2/runtime/dual_nvml",
+        "exp2/uccl/memory1",
+        "exp2/zip/memory1",
+        "exp2_controlled/ncclz/memory1",
+        "exp2_controlled/old/memory1",
+        "exp2_controlled/runtime/memory1",
+        "exp2_dynamic/shape-budget-cache/memory1",
+        "exp3_micro/ar-1024m-fewer_slices/memory1",
+        "exp3_micro/ar-1024m-lower_memory/memory1",
+        "exp3_micro/ar-2048m-fewer_slices/memory1",
+        "exp3_micro/ar-2048m-lower_memory/memory1",
+        "exp3_micro/ar-512m-fewer_slices/memory1",
+        "exp3_micro/ar-512m-lower_memory/memory1",
+        "exp3_micro/rs-1024m-fewer_slices/memory1",
+        "exp3_micro/rs-1024m-lower_memory/memory1",
+        "exp3_micro/rs-2048m-fewer_slices/memory1",
+        "exp3_micro/rs-2048m-lower_memory/memory1",
+        "exp3_micro/rs-512m-fewer_slices/memory1",
+        "exp3_micro/rs-512m-lower_memory/memory1",
+        "exp3_training/lower_memory/memory1",
+        "exp4a_chain/2n-c3-runtime/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k4/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k8/memory1",
+        "exp4a_single/2n-ar-2048m-raw/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k4/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k8/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k4/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k8/memory1"
+      ]
+    },
+    "proof_type": "old micro-only operation codec-list initialization; no prior successful old micro case, both old training paths independent",
+    "original_record": {
+      "status": "ready_local_cpu_contract_pass_gpu_confirmation_pending",
+      "created_utc": "2026-12-03T22:42:40.538457+00:00",
+      "deployment_anchor": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/candidate/scripts/runtime_config.py",
+      "candidate_sha256": "b75c7f3f187e557a1603b2495023440baa6d3cec9cdab387cfde4765f9fa44d9",
+      "before_sha256": "18ba6b942a9432712eba785e5ea7e29a9506623e5e96ec6bcdd65caea3d0606f",
+      "files": [
+        {
+          "path": "scripts/runtime_config.py",
+          "candidate": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/candidate/scripts/runtime_config.py",
+          "candidate_sha256": "b75c7f3f187e557a1603b2495023440baa6d3cec9cdab387cfde4765f9fa44d9",
+          "before_sha256": "18ba6b942a9432712eba785e5ea7e29a9506623e5e96ec6bcdd65caea3d0606f"
+        }
+      ],
+      "patch": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/LEGACY_MICRO_CODEC_LISTS.patch",
+      "patch_sha256": "54975526869f3aca0322a00026b12932dcb1915e7f44b489b3857f27efdeda3c",
+      "scope": "only six task-process environment keys for old micro codec initialization; no installed environment/native/GPU/source mutation",
+      "evidence": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/FAILURE_EVIDENCE.json",
+      "source_evidence": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/SOURCE_EVIDENCE.json",
+      "cpu_contract": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/CPU_CONTRACT_VERIFIED.json",
+      "library_evidence": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/LIBRARY_IDENTITY_AND_DEPENDENCIES.json",
+      "reuse": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/REUSE_SUCCESSFUL_CONFIGS.json",
+      "reuse_case_paths": [
+        "exp1a/concurrent-L0P0/memory1",
+        "exp1a/concurrent-L0P1/memory1",
+        "exp1a/concurrent-L1P0/memory1",
+        "exp1a/concurrent-L1P1/memory1",
+        "exp1a/concurrent-L1P1_cap/memory1",
+        "exp1a/sequential-L0P0/memory1",
+        "exp1a/sequential-L0P1/memory1",
+        "exp1a/sequential-L1P0/memory1",
+        "exp1a/sequential-L1P1/memory1",
+        "exp1a/sequential-L1P1_cap/memory1",
+        "exp1b/L0P0/memory1",
+        "exp1b/L1P0/memory1",
+        "exp1b/L1P1/memory1",
+        "exp2/ncclz/memory1",
+        "exp2/old/memory1",
+        "exp2/raw/memory1",
+        "exp2/runtime/dual_nvml",
+        "exp2/uccl/memory1",
+        "exp2/zip/memory1",
+        "exp2_controlled/ncclz/memory1",
+        "exp2_controlled/old/memory1",
+        "exp2_controlled/runtime/memory1",
+        "exp2_dynamic/shape-budget-cache/memory1",
+        "exp3_micro/ar-1024m-fewer_slices/memory1",
+        "exp3_micro/ar-1024m-lower_memory/memory1",
+        "exp3_micro/ar-2048m-fewer_slices/memory1",
+        "exp3_micro/ar-2048m-lower_memory/memory1",
+        "exp3_micro/ar-512m-fewer_slices/memory1",
+        "exp3_micro/ar-512m-lower_memory/memory1",
+        "exp3_micro/rs-1024m-fewer_slices/memory1",
+        "exp3_micro/rs-1024m-lower_memory/memory1",
+        "exp3_micro/rs-2048m-fewer_slices/memory1",
+        "exp3_micro/rs-2048m-lower_memory/memory1",
+        "exp3_micro/rs-512m-fewer_slices/memory1",
+        "exp3_micro/rs-512m-lower_memory/memory1",
+        "exp3_training/lower_memory/memory1",
+        "exp4a_chain/2n-c3-runtime/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k4/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k8/memory1",
+        "exp4a_single/2n-ar-2048m-raw/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k4/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k8/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k4/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k8/memory1"
+      ],
+      "gpu_confirmation": "only original failed C3 2GiB FP32 5 warmup + 20 measured; same sampled numerical threshold; all real rank exits0",
+      "native_rebuild_required": false,
+      "gpu_recovery_confirmed": false
+    },
+    "original_record_sha256": "4bc16069bc4c006f44575d9cefe93902f61bb3050bf07f9c71ea00fd531a9c07",
+    "gpu_recovery_confirmed": false
+  }
+}

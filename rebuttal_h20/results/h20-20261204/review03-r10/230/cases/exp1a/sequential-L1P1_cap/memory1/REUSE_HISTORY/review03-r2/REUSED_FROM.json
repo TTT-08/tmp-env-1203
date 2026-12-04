@@ -1,0 +1,400 @@
+{
+  "source": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r1/exp1a/sequential-L1P1_cap/memory1",
+  "reason": "unchanged successful random-input measurement or verified unchanged native execution path; no GPU repeat",
+  "files": [
+    {
+      "path": "case.json",
+      "sha256": "2e411dc9ba3e99cac83b1a803037abd7f0daec81ce03ade7292a2d5cbc20f278"
+    },
+    {
+      "path": "exit-rank-10.json",
+      "sha256": "a51957aca25c9f72f8e2d2ec3342f518e0960984f685ec270afedf6ce9675291"
+    },
+    {
+      "path": "rank-11.json",
+      "sha256": "8ef7006acd4d73de22d60e434e170088580af4b8c75bcea8575f54b0c50f0a9d"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.231066.log",
+      "sha256": "e39e63b46e7a99eb4fe3ebf15cf21703f5781eecd7bff8f790aff5f2da6a0bba"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.231068.log",
+      "sha256": "f31a92841710ceb1f7e4ad64019265bcdee41d6007979486c7ad1178ed86b714"
+    },
+    {
+      "path": "exit-rank-12.json",
+      "sha256": "212ad6d5525ab1cd78e6447bf14109dc87efb5a467d70366309837a9db55d115"
+    },
+    {
+      "path": "exit-rank-08.json",
+      "sha256": "0124bcdc50c4eee6bdd8da6d336b8dbe98ff89f853d1d5ed60074a9bd09ddaae"
+    },
+    {
+      "path": "exit-rank-09.json",
+      "sha256": "14431fdd131676bce579fe91eea83502a7354185cd9fd37ce06d8529772afad5"
+    },
+    {
+      "path": "codec-13.toml",
+      "sha256": "5d5e707895918437b7d96f3c166b8f8f1af6cce6952bb3c4ea794b568c40d9fc"
+    },
+    {
+      "path": "ACTUAL_LAUNCH.json",
+      "sha256": "3424fc819769e8f0982beef7a535722ec9df09b457f4bfadd3826cbd4fa15910"
+    },
+    {
+      "path": "codec-8.toml",
+      "sha256": "5d5e707895918437b7d96f3c166b8f8f1af6cce6952bb3c4ea794b568c40d9fc"
+    },
+    {
+      "path": "stdout-rank-15.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.231064.log",
+      "sha256": "68d15b9206053d29ef5cf24155a0b488ef8b732993fef501b2bddcda8a422b59"
+    },
+    {
+      "path": "rank-15.json",
+      "sha256": "107234dd65f27064ee4133a2c48ec751e00e84ed3636fc61ef9f3b4f9161e45d"
+    },
+    {
+      "path": "exit-rank-11.json",
+      "sha256": "ffc9bbdf68780091c3c809e09a5d00d1e145987a0e9c9ae8002ca1066f697c54"
+    },
+    {
+      "path": "stdout-rank-13.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "codec-10.toml",
+      "sha256": "5d5e707895918437b7d96f3c166b8f8f1af6cce6952bb3c4ea794b568c40d9fc"
+    },
+    {
+      "path": "stdout-rank-08.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.231062.log",
+      "sha256": "1086342a046e994d4ba5591704c0868339e4d87fd650174927c92230c5cb6499"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.231065.log",
+      "sha256": "21956fe243863cf4b4b24f8c7e4bf5bdcc1e2c92689c96799ea36ca0a7dcd8e2"
+    },
+    {
+      "path": "rank-14.json",
+      "sha256": "db0500139f3aafb06ac1d910d99d2247e7d486949b7d2e2ae402163866f11e78"
+    },
+    {
+      "path": "rank-12.json",
+      "sha256": "3e3cf9bf1ecd831d61a90764c71b552717ce57189589535d47c064494569df82"
+    },
+    {
+      "path": "LOCAL_EXIT.json",
+      "sha256": "0b2ec54320e32ec6c98d3f70090b06e25727bd520c08a85ea623e3b047d4bd9c"
+    },
+    {
+      "path": "stdout-rank-10.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.231067.log",
+      "sha256": "760c39072648fef71651e4f5bbd3ea6b83ff37354e097019572d7ef08da9b9f0"
+    },
+    {
+      "path": "stdout-rank-14.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "stdout-rank-11.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "rank-09.json",
+      "sha256": "391fa53429e7c8331a2a6768603a16983e4bd9f6d3379a6786dad3a71a363a52"
+    },
+    {
+      "path": "stdout-rank-12.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "exit-rank-14.json",
+      "sha256": "91f4c1eab7ac016a3c3dda3e0bfb6a8979eeff76c7568421da641dfee76623e1"
+    },
+    {
+      "path": "launcher-1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "cb0d6465c536148a977616dd0acb7b0b26b1aacab1e998fcb389c318c7fc26d0"
+    },
+    {
+      "path": "rank-08.json",
+      "sha256": "d42a1aa8dfa6543a2cf6d397253bd18cef494d2ea3a7f3abef538d568783b965"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.231063.log",
+      "sha256": "912b7b221d3d4dbf8d738a1499c81e69de47c097ea475a233bab5b08cd1bac6b"
+    },
+    {
+      "path": "codec-15.toml",
+      "sha256": "5d5e707895918437b7d96f3c166b8f8f1af6cce6952bb3c4ea794b568c40d9fc"
+    },
+    {
+      "path": "exit-rank-13.json",
+      "sha256": "e292fa53047f37d67adb7275116804f6eccdc77acc36370ee5bb1c3ad4111b30"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.231069.log",
+      "sha256": "730931824b269796f58ba69396ad677c506b16018cc3b295ec5e5f8119384ec5"
+    },
+    {
+      "path": "codec-9.toml",
+      "sha256": "5d5e707895918437b7d96f3c166b8f8f1af6cce6952bb3c4ea794b568c40d9fc"
+    },
+    {
+      "path": "codec-11.toml",
+      "sha256": "5d5e707895918437b7d96f3c166b8f8f1af6cce6952bb3c4ea794b568c40d9fc"
+    },
+    {
+      "path": "rank-13.json",
+      "sha256": "c3c4f3d25ed242becd11e5dafbb1705c87947a16dd0e226fbd9b794ef93f80b5"
+    },
+    {
+      "path": "exit-rank-15.json",
+      "sha256": "04cecd86c75a92270021067176f181ec87808f0703c47931dd888f39819e19d8"
+    },
+    {
+      "path": "codec-14.toml",
+      "sha256": "5d5e707895918437b7d96f3c166b8f8f1af6cce6952bb3c4ea794b568c40d9fc"
+    },
+    {
+      "path": "rank-10.json",
+      "sha256": "cbe95ed128487e9c9719a35e96284a6d02bf2fb8867e47d46f71bfc774532f73"
+    },
+    {
+      "path": "codec-12.toml",
+      "sha256": "5d5e707895918437b7d96f3c166b8f8f1af6cce6952bb3c4ea794b568c40d9fc"
+    },
+    {
+      "path": "CHILD_PROCESS.json",
+      "sha256": "25185a8fa389595d6b754318e1d7c8c4f9ca8e249186cdf64de62a5506479f80"
+    },
+    {
+      "path": "stdout-rank-09.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "native_execution_path_proof": {
+    "status": "candidate_ready_actual_gpu_recovery_unconfirmed",
+    "revision": "all-uncapped-stream-affinity-r2",
+    "time_epoch": 1796329219.4774039,
+    "repo": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/repos/tmp-env-1203-rebuttal-9d290a3",
+    "file": "runtime/src/coccl-extend/core/memory/coccl_buffer_vmm.cc",
+    "base_sha256": "78dc1f15174a606756c58f18ecf6b0e51ee9a359cac0d8cb06c87a6b45454ba5",
+    "candidate_sha256": "6f3640ecb07d01c70dd22d44a3ceadca4e5552b5390238f43c1f791fe34101ec",
+    "repo_modified": false,
+    "behavioral_change": "uncapped private VMM pools enter existing stream-affinity deterministic selection branch; shared and capped branches unchanged",
+    "diagnosis": {
+      "confirmed_allocator_defect": "private pool event-query-based merge/free/split changes block allocation and symmetric collective registration count for identical request/stream sequence across ranks",
+      "live_consistency": "DP ranks 0,4,12 wait in new AG window registration while rank8 is later in the same step at forward-loss GPU item synchronization; four true worker PPIDs verified",
+      "proof_boundary": "CPU contract proves branch/registration count divergence with actual allocator functions and stubbed boundary APIs; no exact GPU dependency graph or historical slice event trace captured",
+      "not_nan_evidence": "found NaN is the validation message argument; result_rejected is still a GPU tensor awaiting item synchronization",
+      "not_duplicate_training": "inherited rank/argv dataloader processes excluded using wrapper PPID",
+      "separate_resolved_network_fault": "NodePort32057 bound-only reservation and earlier P1 recovery are separate; not modified here"
+    },
+    "preserved": {
+      "L": "pipeline scratch lifetime/alias planning unchanged",
+      "P": "private communicator+primitive namespace for P0, shared owner/namespace0 for P1 unchanged",
+      "Cap": "existing one-slot branch returns before changed condition; explicit capacity branch unchanged",
+      "registration": "symmetric/RMA/ordinary registration APIs, GPUDirect requirements and codecs unchanged",
+      "synchronization": "no new barrier or per-call host synchronization; only existing deterministic-path cold-registration and growth waits",
+      "P1_limit": "same previously disclosed stream-affinity policy; arbitrary cross-stream lending remains excluded",
+      "P0_limit": "uncapped private blocks now retain a stream and skip local event-driven slice coalescing; variable-shape allocation count/retained bytes can change"
+    },
+    "reuse": {
+      "unchanged_execution_paths": [
+        "exp1a/concurrent-L0P1/memory1",
+        "exp1a/concurrent-L1P1/memory1",
+        "exp1a/concurrent-L1P1_cap/memory1",
+        "exp1a/sequential-L0P1/memory1",
+        "exp1a/sequential-L1P1/memory1",
+        "exp1a/sequential-L1P1_cap/memory1"
+      ],
+      "reason": "sharedOwner=true/cap=0 still chooses true; single-slot cap returns before this condition. Remaining native implementation byte-identical.",
+      "changed_execution_paths_to_rerun": [
+        "exp1a/concurrent-L0P0/memory1",
+        "exp1a/concurrent-L1P0/memory1",
+        "exp1a/sequential-L0P0/memory1",
+        "exp1a/sequential-L1P0/memory1"
+      ],
+      "reason_changed": "private uncapped selector changes false to true; no mixing old/new P0 memory/time semantics",
+      "old_evidence_preserved": true
+    },
+    "verification": {
+      "source_function_cpu_contract": "pass",
+      "before_private_registration_calls": {
+        "event_complete": 1,
+        "event_pending": 2
+      },
+      "candidate_private_registration_calls": {
+        "event_complete": 2,
+        "event_pending": 2
+      },
+      "shared_and_cap_contract_outputs": "identical before/candidate",
+      "git_apply_check": "pass against source SHA recorded above",
+      "repo_or_remote_source_modified_by_agent": false,
+      "new_gpu_tests": 0,
+      "native_build": "parent to compile candidate",
+      "required_runtime_confirmation": "only original failed six-step training case; DP/AG/TP SDP4Bit checks <=0.15, finite loss, zero skipped updates, all16 real exits0 unchanged"
+    },
+    "failed_run_closure_parent_report": {
+      "natural_launcher_returncode": 1,
+      "real_rank_exit_codes": [
+        -6,
+        -6,
+        -6,
+        -6,
+        -6,
+        -6,
+        -6,
+        -6,
+        -6,
+        -6,
+        -6,
+        -6,
+        -6,
+        -6,
+        -6,
+        -6
+      ],
+      "launch_wall_s_approx": 1178.1,
+      "local_archives_verified": 22,
+      "no_additional_evidence_requested": true,
+      "source": "parent message; complete raw watchdog/abort logs kept by parent"
+    },
+    "source_anchors": [
+      {
+        "file": "runtime/src/coccl-extend/core/memory/coccl_buffer_vmm.cc",
+        "source_sha256": "78dc1f15174a606756c58f18ecf6b0e51ee9a359cac0d8cb06c87a6b45454ba5",
+        "needle": "bool reusable(",
+        "lines": [
+          38
+        ]
+      },
+      {
+        "file": "runtime/src/coccl-extend/core/memory/coccl_buffer_vmm.cc",
+        "source_sha256": "78dc1f15174a606756c58f18ecf6b0e51ee9a359cac0d8cb06c87a6b45454ba5",
+        "needle": "void mergeFreeSlices(",
+        "lines": [
+          59
+        ]
+      },
+      {
+        "file": "runtime/src/coccl-extend/core/memory/coccl_buffer_vmm.cc",
+        "source_sha256": "78dc1f15174a606756c58f18ecf6b0e51ee9a359cac0d8cb06c87a6b45454ba5",
+        "needle": "ncclResult_t ensureRegistration(",
+        "lines": [
+          192
+        ]
+      },
+      {
+        "file": "runtime/src/coccl-extend/core/memory/coccl_buffer_vmm.cc",
+        "source_sha256": "78dc1f15174a606756c58f18ecf6b0e51ee9a359cac0d8cb06c87a6b45454ba5",
+        "needle": "ncclResult_t acquireFromBlock(",
+        "lines": [
+          356
+        ]
+      },
+      {
+        "file": "runtime/src/coccl-extend/core/memory/coccl_buffer_vmm.cc",
+        "source_sha256": "78dc1f15174a606756c58f18ecf6b0e51ee9a359cac0d8cb06c87a6b45454ba5",
+        "needle": "if (slice->bytes > bytes",
+        "lines": [
+          390
+        ]
+      },
+      {
+        "file": "runtime/src/coccl-extend/core/memory/coccl_buffer_vmm.cc",
+        "source_sha256": "78dc1f15174a606756c58f18ecf6b0e51ee9a359cac0d8cb06c87a6b45454ba5",
+        "needle": "const bool orderedShared =",
+        "lines": [
+          552
+        ]
+      },
+      {
+        "file": "runtime/src/coccl-extend/core/memory/coccl_buffer_vmm.cc",
+        "source_sha256": "78dc1f15174a606756c58f18ecf6b0e51ee9a359cac0d8cb06c87a6b45454ba5",
+        "needle": "NCCLCHECK(createBlock(pool, bytes, &block));",
+        "lines": [
+          514,
+          614
+        ]
+      },
+      {
+        "file": "runtime/src/coccl-extend/core/memory/coccl_buffer_management.cc",
+        "source_sha256": "a45d8b77b49d04714a5a337c82cdc151fe198c8dde3cb3b55df80149cc0f9321",
+        "needle": "FollowupPoolKey =",
+        "lines": [
+          65
+        ]
+      },
+      {
+        "file": "runtime/src/coccl-extend/core/memory/coccl_buffer_management.cc",
+        "source_sha256": "a45d8b77b49d04714a5a337c82cdc151fe198c8dde3cb3b55df80149cc0f9321",
+        "needle": "if(suiteOwner) ownerComm=suiteOwner;",
+        "lines": [
+          144
+        ]
+      },
+      {
+        "file": "runtime/src/coccl-extend/core/memory/coccl_buffer_management.cc",
+        "source_sha256": "a45d8b77b49d04714a5a337c82cdc151fe198c8dde3cb3b55df80149cc0f9321",
+        "needle": "NCCLCHECK(ncclCommWindowRegister(",
+        "lines": [
+          382,
+          401
+        ]
+      },
+      {
+        "file": "scripts/ablation_control.py",
+        "source_sha256": "78f9ec5bbf274bc053267b8043f9fb2de7feff11c005ef31c5baba3df02b7107",
+        "needle": "def configure_variant",
+        "lines": [
+          8
+        ]
+      },
+      {
+        "file": "scripts/ablation_control.py",
+        "source_sha256": "78f9ec5bbf274bc053267b8043f9fb2de7feff11c005ef31c5baba3df02b7107",
+        "needle": "def select",
+        "lines": [
+          36
+        ]
+      },
+      {
+        "file": "scripts/ablation_control.py",
+        "source_sha256": "78f9ec5bbf274bc053267b8043f9fb2de7feff11c005ef31c5baba3df02b7107",
+        "needle": "suiteSetPoolOwner(self.owner if shared else None)",
+        "lines": [
+          40
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/training-stall/DP_GROUP_224.json",
+        "sha256": "63f4545c94e08f1a3433ef782107344dc4b9742310736f959025230a956956ad",
+        "epoch": 1796328805.2030785
+      },
+      {
+        "path": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/training-stall/DP_GROUP_230.json",
+        "sha256": "ae7ae3bed9075df7a04351a64fa4243bed99648822ff619aeb61773a2f70cde0",
+        "epoch": 1796328805.3310971
+      }
+    ],
+    "cpu_contract_sha256": "8775f42163c2cef5648ea9ea0278be7631f3ca3b1440210da15c170850a4d5fa"
+  }
+}

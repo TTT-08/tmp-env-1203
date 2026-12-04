@@ -1,0 +1,766 @@
+gpulingjun010013003224:166574:166574 [3] NCCL INFO cudaDriverVersion 12080
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap: Using eth0:10.13.3.224<0>
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NCCL version 2.28.3+cuda12.8
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NCCL_IB_HCA set to mlx5_bond_0:1,mlx5_bond_1:1,mlx5_bond_2:1,mlx5_bond_3:1
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NET/IB : Using [0]mlx5_bond_0:1/RoCE [1]mlx5_bond_1:1/RoCE [2]mlx5_bond_2:1/RoCE [3]mlx5_bond_3:1/RoCE [RO]; OOB eth0:10.13.3.224<0>
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bc6a453e0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x836bfc0115a64afe - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO RAS client listening socket at ::1<28028>
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.001533 (create 0.000026, send 0.000084, recv 0.000068, ring 0.000917, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NCCL_CUMEM_ENABLE set by environment to 1.
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NVLS multicast support is available on dev 3 (NVLS_NCHANNELS 16)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bc6a453e0 rank 3 nRanks 4 nNodes 1 localRanks 4 localRank 3 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NCCL_MAX_NCHANNELS set by environment to 16.
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NCCL_MIN_NCHANNELS set by environment to 16.
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 2/-1/-1->3->1 [1] 2/-1/-1->3->1 [2] 2/-1/-1->3->1 [3] 2/-1/-1->3->1 [4] 2/-1/-1->3->1 [5] 2/-1/-1->3->1 [6] 2/-1/-1->3->1 [7] 2/-1/-1->3->1 [8] 2/-1/-1->3->1 [9] 2/-1/-1->3->1 [10] 2/-1/-1->3->1 [11] 2/-1/-1->3->1 [12] 2/-1/-1->3->1 [13] 2/-1/-1->3->1 [14] 2/-1/-1->3->1 [15] 2/-1/-1->3->1
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NCCL_BUFFSIZE set by environment to 8388608.
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 524288
+gpulingjun010013003224:166574:166574 [3] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+gpulingjun010013003224:166574:167943 [0] NCCL INFO [Proxy Service] Device 3 CPU core 98
+gpulingjun010013003224:166574:167945 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 99
+gpulingjun010013003224:166574:166574 [3] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so. Using internal tuner plugin.
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 16 nvls channels, 16 p2p channels, 16 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bc6a453e0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x836bfc0115a64afe - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 3 nranks 4 total 2.40 (kernels 0.18, alloc 1.12, bootstrap 0.00, allgathers 0.03, topo 0.60, graphs 0.01, connections 0.44, rest 0.01)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bce364e10 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0xc82f81a4d1c5d65f - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.000400 (create 0.000017, send 0.000043, recv 0.000125, ring 0.000116, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NVLS multicast support is available on dev 3 (NVLS_NCHANNELS 16)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bce364e10 rank 3 nRanks 4 nNodes 1 localRanks 4 localRank 3 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 2/-1/-1->3->1 [1] 2/-1/-1->3->1 [2] 2/-1/-1->3->1 [3] 2/-1/-1->3->1 [4] 2/-1/-1->3->1 [5] 2/-1/-1->3->1 [6] 2/-1/-1->3->1 [7] 2/-1/-1->3->1 [8] 2/-1/-1->3->1 [9] 2/-1/-1->3->1 [10] 2/-1/-1->3->1 [11] 2/-1/-1->3->1 [12] 2/-1/-1->3->1 [13] 2/-1/-1->3->1 [14] 2/-1/-1->3->1 [15] 2/-1/-1->3->1
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 524288
+gpulingjun010013003224:166574:167958 [0] NCCL INFO [Proxy Service] Device 3 CPU core 101
+gpulingjun010013003224:166574:167960 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 109
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 16 nvls channels, 16 p2p channels, 16 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bce364e10 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0xc82f81a4d1c5d65f - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 3 nranks 4 total 1.03 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.02, topo 0.65, graphs 0.01, connections 0.35, rest 0.00)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bce9e7ee0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0xcebeb7648482d5a3 - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.011574 (create 0.000030, send 0.000085, recv 0.011332, ring 0.000033, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NVLS multicast support is available on dev 3 (NVLS_NCHANNELS 16)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bce9e7ee0 rank 3 nRanks 4 nNodes 1 localRanks 4 localRank 3 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 2/-1/-1->3->1 [1] 2/-1/-1->3->1 [2] 2/-1/-1->3->1 [3] 2/-1/-1->3->1 [4] 2/-1/-1->3->1 [5] 2/-1/-1->3->1 [6] 2/-1/-1->3->1 [7] 2/-1/-1->3->1 [8] 2/-1/-1->3->1 [9] 2/-1/-1->3->1 [10] 2/-1/-1->3->1 [11] 2/-1/-1->3->1 [12] 2/-1/-1->3->1 [13] 2/-1/-1->3->1 [14] 2/-1/-1->3->1 [15] 2/-1/-1->3->1
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 524288
+gpulingjun010013003224:166574:167980 [0] NCCL INFO [Proxy Service] Device 3 CPU core 47
+gpulingjun010013003224:166574:167982 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 96
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 16 nvls channels, 16 p2p channels, 16 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bce9e7ee0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0xcebeb7648482d5a3 - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 3 nranks 4 total 1.14 (kernels 0.00, alloc 0.00, bootstrap 0.01, allgathers 0.02, topo 0.63, graphs 0.01, connections 0.47, rest 0.00)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bced982f0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x1330a69a591a2194 - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.000884 (create 0.000020, send 0.000046, recv 0.000105, ring 0.000032, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NVLS multicast support is available on dev 3 (NVLS_NCHANNELS 16)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bced982f0 rank 3 nRanks 4 nNodes 1 localRanks 4 localRank 3 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 2/-1/-1->3->1 [1] 2/-1/-1->3->1 [2] 2/-1/-1->3->1 [3] 2/-1/-1->3->1 [4] 2/-1/-1->3->1 [5] 2/-1/-1->3->1 [6] 2/-1/-1->3->1 [7] 2/-1/-1->3->1 [8] 2/-1/-1->3->1 [9] 2/-1/-1->3->1 [10] 2/-1/-1->3->1 [11] 2/-1/-1->3->1 [12] 2/-1/-1->3->1 [13] 2/-1/-1->3->1 [14] 2/-1/-1->3->1 [15] 2/-1/-1->3->1
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 524288
+gpulingjun010013003224:166574:167994 [0] NCCL INFO [Proxy Service] Device 3 CPU core 99
+gpulingjun010013003224:166574:167996 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 103
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 16 nvls channels, 16 p2p channels, 16 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bced982f0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x1330a69a591a2194 - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 3 nranks 4 total 0.99 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.03, topo 0.58, graphs 0.01, connections 0.34, rest 0.02)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/1 : 3[3] -> 2[2] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/1 : 3[3] -> 0[0] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/1 : 3[3] -> 1[1] via P2P/CUMEM
+gpulingjugpulingjun010013003224:166574:166574 [3] NCCL INFO Comm config Blocking set to 1
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO GIN/Plugin: Assigned plugin RMA_IB_PROXY type 2 to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO [Rank 0] ncclCommInitRankConfig comm 0x560be54e1700 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x3d37d3dc1892178b - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.002974 (create 0.000017, send 0.000064, recv 0.001961, ring 0.000858, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NVLS multicast support is available on dev 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Rank 0: 4 Net devices
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Rank 0: 0 CollNet devices
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Local Net device counts across ranks: min 4 max 4
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Local CollNet device counts across ranks: min 0 max 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560be54e1700 rank 0 nRanks 4 nNodes 2 localRanks 2 localRank 0 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NVLS tuning: nChannels 16 chunkSize 131072 treeMaxChunkSize 131072
+gpulingjun010013003224:166574:166574 [3] NCCL INFO NVLS Head  0:  0  2
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 1/2/-1->0->-1 [1] 1/-1/-1->0->2 [2] 1/2/-1->0->-1 [3] 1/-1/-1->0->2 [4] 1/2/-1->0->-1 [5] 1/-1/-1->0->2 [6] 1/2/-1->0->-1 [7] 1/-1/-1->0->2 [8] 1/2/-1->0->-1 [9] 1/-1/-1->0->2 [10] 1/2/-1->0->-1 [11] 1/-1/-1->0->2 [12] 1/2/-1->0->-1 [13] 1/-1/-1->0->2 [14] 1/2/-1->0->-1 [15] 1/-1/-1->0->2
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 131072
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Tuning P2P operations with maxP2pPeers = 4
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+gpulingjun010013003224:166574:168609 [0] NCCL INFO [Proxy Service] Device 3 CPU core 102
+gpulingjun010013003224:166574:168609 [3] NCCL INFO proxy listening socket at 10.13.3.224<34057>
+gpulingjun010013003224:166574:168611 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 103
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 16 nvls channels, 16 p2p channels, 2 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO CC Off, workFifoBytes 1048576
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRankConfig comm 0x560be54e1700 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x3d37d3dc1892178b - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 4 total 1.12 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.02, topo 0.63, graphs 0.00, connections 0.43, rest 0.03)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Symmetric VA size=96GB
+gpulingjun010013003224:166574:168626 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 102
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 3[7] gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf2186bc0 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x8b494cfe31a6d26d - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.008022 (create 0.000021, send 0.000061, recv 0.001821, ring 0.001152, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf2186bc0 rank 0 nRanks 4 nNodes 2 localRanks 2 localRank 0 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 1/2/-1->0->-1 [1] 1/-1/-1->0->2 [2] 1/2/-1->0->-1 [3] 1/-1/-1->0->2 [4] 1/2/-1->0->-1 [5] 1/-1/-1->0->2 [6] 1/2/-1->0->-1 [7] 1/-1/-1->0->2 [8] 1/2/-1->0->-1 [9] 1/-1/-1->0->2 [10] 1/2/-1->0->-1 [11] 1/-1/-1->0->2 [12] 1/2/-1->0->-1 [13] 1/-1/-1->0->2 [14] 1/2/-1->0->-1 [15] 1/-1/-1->0->2
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 131072
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0
+gpulingjun010013003224:166574:168723 [0] NCCL INFO [Proxy Service] Device 3 CPU core 13
+gpulingjun010013003224:166574:168724 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 14
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 2 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO CC Off, workFifoBytes 1048576
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf2186bc0 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x8b494cfe31a6d26d - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 4 total 0.93 (kernels 0.00, alloc 0.00, bootstrap 0.01, allgathers 0.14, topo 0.51, graphs 0.00, connections 0.27, rest 0.00)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf273c230 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x7bcf44cf093a6f4b - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.000895 (create 0.000018, send 0.000048, recv 0.000283, ring 0.000255, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf273c230 rank 0 nRanks 4 nNodes 2 localRanks 2 localRank 0 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 1/2/-1->0->-1 [1] 1/-1/-1->0->2 [2] 1/2/-1->0->-1 [3] 1/-1/-1->0->2 [4] 1/2/-1->0->-1 [5] 1/-1/-1->0->2 [6] 1/2/-1->0->-1 [7] 1/-1/-1->0->2 [8] 1/2/-1->0->-1 [9] 1/-1/-1->0->2 [10] 1/2/-1->0->-1 [11] 1/-1/-1->0->2 [12] 1/2/-1->0->-1 [13] 1/-1/-1->0->2 [14] 1/2/-1->0->-1 [15] 1/-1/-1->0->2
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 131072
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0
+gpulingjun010013003224:166574:168730 [0] NCCL INFO [Proxy Service] Device 3 CPU core 14
+gpulingjun010013003224:166574:168733 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 15
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 2 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO CC Off, workFifoBytes 1048576
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf273c230 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x7bcf44cf093a6f4b - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 4 total 0.76 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.02, topo 0.53, graphs 0.00, connections 0.21, rest 0.00)
+gpulingjun010013003224:166574:168746 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 14
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:168723 [3] NCCL INFO NCCL_IB_QPS_PER_CONNECTION set by environment to 4.
+gpulingjun010013003224:166574:168723 [3] NCCL INFO NCCL_IB_GID_INDEX set by environment to 3.
+gpulingjun010013003224:166574:168723 [3] NCCL INFO NCCL_IB_TIMEOUT set by environment to 22.
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Connected all rings, use ring PXN 1 GDR 1
+gpulingjun010013003224:166574:168753 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 14
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Connected all rings, use ring PXN 1 GDR 1
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf2d8e4c0 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0xda58c8addc96dbde - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.029491 (create 0.000022, send 0.000060, recv 0.002098, ring 0.006506, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf2d8e4c0 rank 0 nRanks 4 nNodes 2 localRanks 2 localRank 0 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 1/2/-1->0->-1 [1] 1/-1/-1->0->2 [2] 1/2/-1->0->-1 [3] 1/-1/-1->0->2 [4] 1/2/-1->0->-1 [5] 1/-1/-1->0->2 [6] 1/2/-1->0->-1 [7] 1/-1/-1->0->2 [8] 1/2/-1->0->-1 [9] 1/-1/-1->0->2 [10] 1/2/-1->0->-1 [11] 1/-1/-1->0->2 [12] 1/2/-1->0->-1 [13] 1/-1/-1->0->2 [14] 1/2/-1->0->-1 [15] 1/-1/-1->0->2
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 131072
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0
+gpulingjun010013003224:166574:168774 [0] NCCL INFO [Proxy Service] Device 3 CPU core 11
+gpulingjun010013003224:166574:168775 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 12
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 2 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO CC Off, workFifoBytes 1048576
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf2d8e4c0 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0xda58c8addc96dbde - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 4 total 1.11 (kernels 0.00, alloc 0.00, bootstrap 0.03, allgathers 0.13, topo 0.58, graphs 0.00, connections 0.20, rest 0.16)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf3365de0 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0xc373783d9a5d7cf1 - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.000931 (create 0.000030, send 0.000094, recv 0.000289, ring 0.000144, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf3365de0 rank 0 nRanks 4 nNodes 2 localRanks 2 localRank 0 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 1/2/-1->0->-1 [1] 1/-1/-1->0->2 [2] 1/2/-1->0->-1 [3] 1/-1/-1->0->2 [4] 1/2/-1->0->-1 [5] 1/-1/-1->0->2 [6] 1/2/-1->0->-1 [7] 1/-1/-1->0->2 [8] 1/2/-1->0->-1 [9] 1/-1/-1->0->2 [10] 1/2/-1->0->-1 [11] 1/-1/-1->0->2 [12] 1/2/-1->0->-1 [13] 1/-1/-1->0->2 [14] 1/2/-1->0->-1 [15] 1/-1/-1->0->2
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 131072
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0
+gpulingjun010013003224:166574:168795 [0] NCCL INFO [Proxy Service] Device 3 CPU core 36
+gpulingjun010013003224:166574:168797 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 37
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 2 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO CC Off, workFifoBytes 1048576
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf3365de0 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0xc373783d9a5d7cf1 - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 4 total 0.77 (kernels 0.00, alloc 0.01, bootstrap 0.00, allgathers 0.08, topo 0.54, graphs 0.00, connections 0.13, rest 0.00)
+gpulingjun010013003224:166574:168798 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 13
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Connected all rings, use ring PXN 1 GDR 1
+gpulingjun010013003224:166574:168802 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 37
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Connected all rings, use ring PXN 1 GDR 1
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf3c3d7d0 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x4a3abbd726d8d2f2 - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.002330 (create 0.000022, send 0.000073, recv 0.000042, ring 0.000165, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf3c3d7d0 rank 0 nRanks 4 nNodes 2 localRanks 2 localRank 0 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 1/2/-1->0->-1 [1] 1/-1/-1->0->2 [2] 1/2/-1->0->-1 [3] 1/-1/-1->0->2 [4] 1/2/-1->0->-1 [5] 1/-1/-1->0->2 [6] 1/2/-1->0->-1 [7] 1/-1/-1->0->2 [8] 1/2/-1->0->-1 [9] 1/-1/-1->0->2 [10] 1/2/-1->0->-1 [11] 1/-1/-1->0->2 [12] 1/2/-1->0->-1 [13] 1/-1/-1->0->2 [14] 1/2/-1->0->-1 [15] 1/-1/-1->0->2
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 131072
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0
+gpulingjun010013003224:166574:168811 [0] NCCL INFO [Proxy Service] Device 3 CPU core 35
+gpulingjun010013003224:166574:168812 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 36
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 2 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO CC Off, workFifoBytes 1048576
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf3c3d7d0 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x4a3abbd726d8d2f2 - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 4 total 1.00 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.01, topo 0.69, graphs 0.00, connections 0.30, rest 0.00)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf417aa50 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x77033ffb84d31c5c - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.001066 (create 0.000018, send 0.000044, recv 0.000371, ring 0.000208, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf417aa50 rank 0 nRanks 4 nNodes 2 localRanks 2 localRank 0 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 1/2/-1->0->-1 [1] 1/-1/-1->0->2 [2] 1/2/-1->0->-1 [3] 1/-1/-1->0->2 [4] 1/2/-1->0->-1 [5] 1/-1/-1->0->2 [6] 1/2/-1->0->-1 [7] 1/-1/-1->0->2 [8] 1/2/-1->0->-1 [9] 1/-1/-1->0->2 [10] 1/2/-1->0->-1 [11] 1/-1/-1->0->2 [12] 1/2/-1->0->-1 [13] 1/-1/-1->0->2 [14] 1/2/-1->0->-1 [15] 1/-1/-1->0->2
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 131072
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0
+gpulingjun010013003224:166574:168829 [0] NCCL INFO [Proxy Service] Device 3 CPU core 141
+gpulingjun010013003224:166574:168831 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 142
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 2 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO CC Off, workFifoBytes 1048576
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf417aa50 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x77033ffb84d31c5c - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 4 total 0.91 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.09, topo 0.59, graphs 0.00, connections 0.21, rest 0.01)
+gpulingjun010013003224:166574:168844 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 36
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Connected all rings, use ring PXN 1 GDR 1
+gpulingjun010013003224:166574:168849 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 142
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Connected all rings, use ring PXN 1 GDR 1
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf47c8480 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x1a5b6405f8e5d93c - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.008531 (create 0.000021, send 0.000067, recv 0.007913, ring 0.000431, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf47c8480 rank 0 nRanks 4 nNodes 2 localRanks 2 localRank 0 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 1/2/-1->0->-1 [1] 1/-1/-1->0->2 [2] 1/2/-1->0->-1 [3] 1/-1/-1->0->2 [4] 1/2/-1->0->-1 [5] 1/-1/-1->0->2 [6] 1/2/-1->0->-1 [7] 1/-1/-1->0->2 [8] 1/2/-1->0->-1 [9] 1/-1/-1->0->2 [10] 1/2/-1->0->-1 [11] 1/-1/-1->0->2 [12] 1/2/-1->0->-1 [13] 1/-1/-1->0->2 [14] 1/2/-1->0->-1 [15] 1/-1/-1->0->2
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 131072
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0
+gpulingjun010013003224:166574:168860 [0] NCCL INFO [Proxy Service] Device 3 CPU core 119
+gpulingjun010013003224:166574:168863 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 120
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 2 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO CC Off, workFifoBytes 1048576
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf47c8480 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0x1a5b6405f8e5d93c - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 4 total 0.89 (kernels 0.00, alloc 0.00, bootstrap 0.01, allgathers 0.01, topo 0.57, graphs 0.00, connections 0.31, rest 0.00)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Using network IB
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf4da35d0 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0xd8ba2224d0ecb0b7 - Init START
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Bootstrap timings total 0.001014 (create 0.000023, send 0.000053, recv 0.000408, ring 0.000169, delay 0.000000)
+gpulingjun010013003224:166574:166574 [3] NCCL INFO MNNVL busId 0xc6000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf4da35d0 rank 0 nRanks 4 nNodes 2 localRanks 2 localRank 0 MNNVL 0
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/16 : 0 1 2 3
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Trees [0] 1/2/-1->0->-1 [1] 1/-1/-1->0->2 [2] 1/2/-1->0->-1 [3] 1/-1/-1->0->2 [4] 1/2/-1->0->-1 [5] 1/-1/-1->0->2 [6] 1/2/-1->0->-1 [7] 1/-1/-1->0->2 [8] 1/2/-1->0->-1 [9] 1/-1/-1->0->2 [10] 1/2/-1->0->-1 [11] 1/-1/-1->0->2 [12] 1/2/-1->0->-1 [13] 1/-1/-1->0->2 [14] 1/2/-1->0->-1 [15] 1/-1/-1->0->2
+gpulingjun010013003224:166574:166574 [3] NCCL INFO P2P Chunksize set to 131072
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0
+gpulingjun010013003224:166574:168877 [0] NCCL INFO [Proxy Service] Device 3 CPU core 119
+gpulingjun010013003224:166574:168878 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 119
+gpulingjun010013003224:166574:166574 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+gpulingjun010013003224:166574:166574 [3] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 2 p2p channels per peer
+gpulingjun010013003224:166574:166574 [3] NCCL INFO CC Off, workFifoBytes 1048576
+gpulingjun010013003224:166574:166574 [3] NCCL INFO ncclCommInitRank comm 0x560bf4da35d0 rank 0 nranks 4 cudaDev 3 nvmlDev 3 busId c6000 commId 0xd8ba2224d0ecb0b7 - Init COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 4 total 0.99 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.03, topo 0.63, graphs 0.00, connections 0.27, rest 0.05)
+gpulingjun010013003224:166574:168892 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 120
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Connected all rings, use ring PXN 1 GDR 1
+gpulingjun010013003224:166574:168898 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 120
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 3[7] -> 0[3] [receive] via NET/IB/1/GDRDMA
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 00/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 01/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 02/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 03/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 04/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 05/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 06/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 07/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 08/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 09/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 10/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 11/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 12/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 13/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 14/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Channel 15/0 : 0[3] -> 1[7] via P2P/CUMEM
+gpulingjun010013003224:166574:166574 [3] NCCL INFO Connected all rings, use ring PXN 1 GDR 1
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf2186bc0 rank 0 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf273c230 rank 0 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf2d8e4c0 rank 0 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf3365de0 rank 0 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf3c3d7d0 rank 0 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf417aa50 rank 0 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf47c8480 rank 0 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bf4da35d0 rank 0 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bc6a453e0 rank 3 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bce364e10 rank 3 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bce9e7ee0 rank 3 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE
+gpulingjun010013003224:166574:166574 [3] NCCL INFO comm 0x560bced982f0 rank 3 nranks 4 cudaDev 3 busId c6000 - Destroy COMPLETE

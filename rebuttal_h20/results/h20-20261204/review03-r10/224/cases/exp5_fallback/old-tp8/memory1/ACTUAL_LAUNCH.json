@@ -1,0 +1,75 @@
+{
+  "node": "224",
+  "argv": [
+    "bash",
+    "/home/shared/moccl/tmp-env-h20-20261203/repo/scripts/launch.sh",
+    "/home/shared/moccl/tmp-env-h20-20261203/rank_worker.py",
+    "/home/shared/moccl/tmp-env-h20-20261203/repo/training_adapters/full_training_worker.py",
+    "--output",
+    "/home/shared/moccl/tmp-env-h20-20261203/rebuttal-results/review03-r9/exp5_fallback/old-tp8/memory1",
+    "--method",
+    "old",
+    "--codec",
+    "sdp4bit",
+    "--warmup",
+    "3",
+    "--iterations",
+    "3",
+    "--model",
+    "8b",
+    "--seq",
+    "11264",
+    "--tp",
+    "8",
+    "--micro-batch",
+    "1",
+    "--global-batch",
+    "128",
+    "--recompute",
+    "selective",
+    "--initialization",
+    "random",
+    "--depth",
+    "1",
+    "--no-auto"
+  ],
+  "selected_environment": {
+    "PYTHON": "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python",
+    "MEGATRON_ROOT": "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM",
+    "CUDA_HOME": "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/opt/conda/envs/ctk",
+    "LD_PRELOAD": "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/libstdc++.so.6:/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/task38/ncclep030_smoke_20261103/nccl-install-r2/lib/libnccl.so.2:/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/libcudnn.so.9",
+    "LD_LIBRARY_PATH": "/home/shared/moccl/tmp-env-h20-20261203/repo/build/coccl_baseline/obj/device/compress/zfp/build/lib:/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/task38/ncclep030_smoke_20261103/nccl-install-r2/lib:/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/transformer_engine/wheel_lib:/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib",
+    "MOCK_DATA": "1",
+    "NCCL_ALGO": null,
+    "NCCL_PROTO": null,
+    "NCCL_NVLS_ENABLE": null,
+    "NCCL_SOCKET_IFNAME": "eth0",
+    "NCCL_IB_HCA": "mlx5_bond_0:1,mlx5_bond_1:1,mlx5_bond_2:1,mlx5_bond_3:1",
+    "NCCL_IB_GID_INDEX": "3",
+    "GLOO_SOCKET_IFNAME": "eth0",
+    "MASTER_ADDR": "10.13.3.224",
+    "MASTER_PORT": "32764"
+  },
+  "source_manifest": {
+    "path": "/home/shared/moccl/tmp-env-h20-20261203/source-revisions/rebuttal/38c489d544b89d887654f74826612204ef46fc14018290812855b25bd3f6efda/CODE_MANIFEST.json",
+    "sha256": "38c489d544b89d887654f74826612204ef46fc14018290812855b25bd3f6efda"
+  },
+  "legacy_plugin": {
+    "path": "/home/shared/moccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-ht-tail-r4/obj/device/compress/libcompress/libsdp4bit.so",
+    "sha256": "a749da83f6ae35493b9e87ab60af239b0e0e4e7cc2c3d4188397fffcae5b6f18",
+    "binding": {
+      "directory_relative": "candidate-builds/legacy-fp32-ht-tail-r4/obj/device/compress/libcompress",
+      "build_relative": "candidate-builds/legacy-fp32-ht-tail-r4",
+      "sha256": "a749da83f6ae35493b9e87ab60af239b0e0e4e7cc2c3d4188397fffcae5b6f18",
+      "local_source_index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-tp8-fix/AUXILIARY_NATIVE_INDEX.json",
+      "original_plugin_sha256": "63c2b6ffa25323cb10d8c699c3ec4bb031e2544757760fe66eaab4bac7f26c30",
+      "header_sha256": "33ffdedd016983d3391856fb591860bf141fe991ab0c1ec22f6318b713cef80e",
+      "quantizer_sha256": "386897c7a4346097af1b80e29f15bb2096e4d848c062697b49e1a8598d217604",
+      "only_cases": [
+        "exp5_fallback/old-tp8/memory1"
+      ]
+    },
+    "scope": "explicit failed legacy case only; previously successful old training retains its original plugin"
+  },
+  "started": 1796345251.1306615
+}

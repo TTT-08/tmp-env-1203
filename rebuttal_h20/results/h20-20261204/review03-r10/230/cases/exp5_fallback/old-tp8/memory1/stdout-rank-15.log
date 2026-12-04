@@ -1,0 +1,84 @@
+PROGRESS training_entry
+WARNING: one_logger package is required to enable e2e metrics tracking. please go to https://confluence.nvidia.com/display/MLWFO/Package+Repositories for details to install it
+WARNING:megatron.training.kernel_warmup:This PyTorch build lacks empty_host_cache; pinned cache may remain
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    startup-program-entry-spread ...................: (13.63, 337.16)
+    startup-library-setup ..........................: (9.29, 9.56)
+    startup-program-setup ..........................: (1146.06, 1235.33)
+    startup-in-process-setup .......................: (0.01, 0.05)
+    startup-in-job-setup ...........................: (66.74, 72.77)
+    startup-initialize-megatron ....................: (3125.54, 3445.68)
+    startup-set-jit-fusion-options .................: (4848.39, 5758.91)
+    all-reduce-start-timestamps-tensor .............: (2.31, 912.79)
+    startup-megatron-init-local ....................: (8953.72, 9273.75)
+    startup-megatron-init-global ...................: (10450.45, 10451.32)
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    model-and-optimizer-setup ......................: (376.69, 377.97)
+    train/valid/test-data-iterators-setup ..........: (12.15, 86.22)
+[rank15]: Traceback (most recent call last):
+[rank15]:   File "/home/local/coccl/tmp-env-h20-20261203/repo/training_adapters/full_training_worker.py", line 399, in <module>
+[rank15]:     runpy.run_path(str(M/'pretrain_gpt.py'),run_name='__main__')
+[rank15]:   File "<frozen runpy>", line 287, in run_path
+[rank15]:   File "<frozen runpy>", line 98, in _run_module_code
+[rank15]:   File "<frozen runpy>", line 88, in _run_code
+[rank15]:   File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM/pretrain_gpt.py", line 613, in <module>
+[rank15]:     pretrain(
+[rank15]:   File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM/megatron/training/training.py", line 2150, in pretrain
+[rank15]:     iteration, num_floating_point_operations_so_far = train(
+[rank15]:                                                       ^^^^^^
+[rank15]:   File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM/megatron/training/training.py", line 5201, in train
+[rank15]:     ) = train_step(
+[rank15]:         ^^^^^^^^^^^
+[rank15]:   File "/home/local/coccl/tmp-env-h20-20261203/repo/training_adapters/full_training_worker.py", line 310, in measured
+[rank15]:     t=time.perf_counter();value=original_step(*args,**kwargs);torch.cuda.synchronize()
+[rank15]:                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank15]:   File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM/megatron/training/training.py", line 3399, in train_step
+[rank15]:     losses_reduced = forward_backward_func(
+[rank15]:                      ^^^^^^^^^^^^^^^^^^^^^^
+[rank15]:   File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM/megatron/core/pipeline_parallel/schedules.py", line 867, in forward_backward_no_pipelining
+[rank15]:     config.finalize_model_grads_func(
+[rank15]:   File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM/megatron/core/distributed/finalize_model_grads.py", line 684, in finalize_model_grads
+[rank15]:     model_chunk.finish_grad_sync(force_all_reduce=force_all_reduce)
+[rank15]:   File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM/megatron/core/distributed/distributed_data_parallel.py", line 706, in finish_grad_sync
+[rank15]:     bucket_group.finish_grad_sync(force_all_reduce=force_all_reduce)
+[rank15]:   File "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM/megatron/core/distributed/param_and_grad_buffer.py", line 864, in finish_grad_sync
+[rank15]:     self.start_grad_sync(force_all_reduce=force_all_reduce)
+[rank15]:   File "/home/local/coccl/tmp-env-h20-20261203/repo/training_adapters/full_training_worker.py", line 207, in start_grad
+[rank15]:     works.append(dp_backend.submit(bucket.grad_data,y,self.ddp_config.average_in_collective))
+[rank15]:                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank15]:   File "/home/local/coccl/tmp-env-h20-20261203/repo/training_adapters/audit_memory_adapter.py", line 69, in submit
+[rank15]:     self.execute(x,temp,dtype)
+[rank15]:   File "/home/local/coccl/tmp-env-h20-20261203/repo/training_adapters/coccl_group_backend.py", line 153, in execute
+[rank15]:     if rc:raise RuntimeError((self.api.oldPackedLastError() if self.legacy_native else self.api.benchNativeCodecLastError()).decode())
+[rank15]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank15]: RuntimeError: legacy collective status 1
+[rank15]:[W1204 08:49:02.445532269 CUDAEvent.h:57] Warning: CUDA warning: an illegal memory access was encountered (function ~CUDAEvent)
+terminate called after throwing an instance of 'c10::AcceleratorError'
+  what():  CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Exception raised from get at /home/conda/feedstock_root/build_artifacts/libtorch_1781471525366/work/c10/cuda/CUDACachingAllocator.cpp:948 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xac (0x7f7dcbf85bfc in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/../../.././libc10.so)
+frame #1: <unknown function> + 0xcd54 (0x7f7dd2369d54 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/../../.././libc10_cuda.so)
+frame #2: <unknown function> + 0x28809 (0x7f7dd2385809 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/../../.././libc10_cuda.so)
+frame #3: <unknown function> + 0x3b817 (0x7f7dd2398817 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/../../.././libc10_cuda.so)
+frame #4: <unknown function> + 0x858c5 (0x7f7dcbf5d8c5 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/../../.././libc10.so)
+frame #5: c10::TensorImpl::~TensorImpl() + 0xa (0x7f7dcbf5f72a in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/../../.././libc10.so)
+frame #6: <unknown function> + 0x93bef4 (0x7f7dcad3bef4 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/../../../libtorch_python.so)
+frame #7: <unknown function> + 0x93bf92 (0x7f7dcad3bf92 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/torch/../../../libtorch_python.so)
+frame #8: <unknown function> + 0x253e93 (0x55b400253e93 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python)
+frame #9: <unknown function> + 0x1f8e6f (0x55b4001f8e6f in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python)
+frame #10: <unknown function> + 0x253f64 (0x55b400253f64 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python)
+frame #11: <unknown function> + 0x1f9041 (0x55b4001f9041 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python)
+frame #12: <unknown function> + 0x2df456 (0x55b4002df456 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python)
+frame #13: <unknown function> + 0x2112db (0x55b4002112db in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python)
+frame #14: <unknown function> + 0x2fd0dc (0x55b4002fd0dc in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python)
+frame #15: Py_FinalizeEx + 0x17c (0x55b4002e15dc in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python)
+frame #16: <unknown function> + 0x1467ff (0x55b4001467ff in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python)
+frame #17: Py_BytesMain + 0x35 (0x55b4002a7335 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python)
+frame #18: __libc_start_main + 0xf2 (0x7f7dd4c5c1b2 in /usr/lib64/libc.so.6)
+frame #19: <unknown function> + 0x2a71a4 (0x55b4002a71a4 in /home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python)
+

@@ -1,0 +1,73 @@
+{
+  "model": "Qwen3-8B",
+  "model_geometry": {
+    "num_layers": 36,
+    "hidden_size": 4096,
+    "ffn_hidden_size": 12288,
+    "num_attention_heads": 32,
+    "num_query_groups": 8,
+    "kv_channels": 128,
+    "qk_layernorm": true,
+    "add_qkv_bias": false,
+    "add_bias_linear": false,
+    "layernorm_epsilon": 1e-06,
+    "gradient_accumulation_fusion": false,
+    "vocab_size": 151936,
+    "max_sequence_length": 40960,
+    "share_embeddings_and_output_weights": false,
+    "position_embedding_type": "rope",
+    "rotary_base": 1000000
+  },
+  "groups": {
+    "tp_members": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "dp_members": [
+      6,
+      14
+    ],
+    "control_members": [
+      [
+        6,
+        14
+      ],
+      [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    "source": "model.pg_collection; adapter-owned Gloo control groups"
+  },
+  "parameter_elements_by_dtype": {
+    "torch.bfloat16": 1024111616
+  },
+  "optimizer_dtypes": {
+    "main_grads_dtype": "torch.float32",
+    "main_params_dtype": "torch.float32",
+    "exp_avg_dtype": "torch.float32",
+    "exp_avg_sq_dtype": "torch.float32"
+  },
+  "torch_version": "2.11.0",
+  "torch_cuda_version": "12.9",
+  "megatron_core_version": "0.20.0+d113016bb",
+  "transformer_engine_version": "2.20.2",
+  "optimizer_class": "transformer_engine.pytorch.optimizers.fused_adam.FusedAdam",
+  "megatron_root": "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM",
+  "optimizer_uses_explicit_model_process_groups": true,
+  "optimizer_uses_mpu_gloo_groups": false,
+  "initialization": "random",
+  "seed": 20261001
+}

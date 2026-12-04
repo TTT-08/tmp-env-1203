@@ -1,0 +1,12 @@
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/home/shared/moccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py", line 400, in <module>
+[rank6]:     main()
+[rank6]:   File "/home/shared/moccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py", line 359, in main
+[rank6]:     cycle()
+[rank6]:   File "/home/shared/moccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py", line 340, in cycle
+[rank6]:     transports[lane].call(op, source, dest, stream)
+[rank6]:   File "/home/shared/moccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py", line 118, in call
+[rank6]:     self.check(function(*ptrs, count, 7, *([0] if reduction else []), self.comm, handle))
+[rank6]:   File "/home/shared/moccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py", line 75, in check
+[rank6]:     raise RuntimeError(f"{self.args.method} collective error {code}: {detail}")
+[rank6]: RuntimeError: runtime collective error 5: invalid usage (run with NCCL_DEBUG=WARN for details)

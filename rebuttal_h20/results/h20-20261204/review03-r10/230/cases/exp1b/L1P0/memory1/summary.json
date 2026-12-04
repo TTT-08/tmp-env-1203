@@ -1,0 +1,473 @@
+{
+  "conditions": {
+    "group": "exp1b",
+    "name": "L1P0",
+    "method": "runtime",
+    "nodes": 2,
+    "op": "rs",
+    "size": 2147483648,
+    "codec": "sdp4bit",
+    "depth": 1,
+    "auto": false,
+    "modes": [
+      "memory1"
+    ],
+    "pool_mode": null,
+    "policy": null,
+    "algorithm": null,
+    "model": "8b",
+    "sequence": 8192,
+    "tp": 4,
+    "warmup": 3,
+    "iterations": 3,
+    "repeat": null,
+    "controlled": false,
+    "shapes": [],
+    "environment": {},
+    "variant": "L1P0",
+    "execution": "concurrent",
+    "initialization": "random",
+    "mock_data": "1",
+    "mode": "memory1",
+    "profile": "quick",
+    "matrix": "sdp-main-r23-three-3w3m-v1"
+  },
+  "status": "ok",
+  "returncode": 0,
+  "node_exits": [
+    {
+      "node": "224",
+      "returncode": 0,
+      "launch_wall_s": 309.06377257592976,
+      "timeout": false,
+      "oom": false,
+      "unsupported": false,
+      "diagnostic_tail": "003224:111956:114077 [0] NCCL INFO proxy listening socket at 10.13.3.224<41267>\ngpulingjun010013003224:111956:114078 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 27\ngpulingjun010013003224:111956:111956 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512\ngpulingjun010013003224:111956:111956 [0] NCCL INFO 24 coll channels, 24 collnet channels, 16 nvls channels, 32 p2p channels, 32 p2p channels per peer\ngpulingjun010013003224:111956:111956 [0] NCCL INFO CC Off, workFifoBytes 1048576\ngpulingjun010013003224:111956:111956 [0] NCCL INFO ncclCommInitRankConfig comm 0x55fc38cf1d60 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 8000 commId 0x76aaa3f8c755927 - Init COMPLETE\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 4 total 1.22 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.01, topo 0.58, graphs 0.02, connections 0.52, rest 0.09)\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 02/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 03/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 04/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 05/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 06/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 07/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 08/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 09/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 10/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 11/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 12/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 13/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 14/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 15/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 16/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 17/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 18/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 19/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 20/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 21/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 22/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 23/0 : 0[0] -> 1[1] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 1\n-1/-1->0->1\ngpulingjun010013003224:111956:111956 [0] NCCL INFO P2P Chunksize set to 524288\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003224:111956:113970 [0] NCCL INFO [Proxy Service] Device 0 CPU core 104\ngpulingjun010013003224:111956:113971 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 105\ngpulingjun010013003224:111956:113970 [0] NCCL INFO proxy listening socket at 10.13.3.224<54945>\ngpulingjun010013003224:111956:111956 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512\ngpulingjun010013003224:111956:111956 [0] NCCL INFO 24 coll channels, 24 collnet channels, 16 nvls channels, 32 p2p channels, 32 p2p channels per peer\ngpulingjun010013003224:111956:111956 [0] NCCL INFO CC Off, workFifoBytes 1048576\ngpulingjun010013003224:111956:111956 [0] NCCL INFO ncclCommSplit comm 0x55fc32054760 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 8000 commId 0x5b32f64ff80404e5 parent 0x55fc303f71e0 childCount 1 color 0 key 0 - Init COMPLETE\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Init timings - ncclCommSplit: rank 0 nranks 2 total 0.93 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.00, topo 0.34, graphs 0.01, connections 0.36, rest 0.21)\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Comm config CTA policy flags set to 2\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Initialized NET plugin IB\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Assigned NET plugin IB to comm\ngpulingjun010013003224:111956:111956 [0] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Using network IB\ngpulingjun010013003224:111956:111956 [0] NCCL INFO ncclCommSplit comm 0x55fc3227ebd0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 8000 commId 0x7cf7923807840ebc parent 0x55fc303f71e0 childCount 2 color 0 key 0 - Init START\ngpulingjun010013003224:111956:111956 [0] NCCL INFO MNNVL busId 0x8000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0\ngpulingjun010013003224:111956:111956 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Rank 0: 4 Net devices\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Rank 0: 0 CollNet devices\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Local Net device counts across ranks: min 4 max 4\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Local CollNet device counts across ranks: min 0 max 0\ngpulingjun010013003224:111956:111956 [0] NCCL INFO comm 0x55fc3227ebd0 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 00/04 : 0 1\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 01/04 : 0 1\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 02/04 : 0 1\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 03/04 : 0 1\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] -1/-1/-1->0->1 [3] -1/-1/-1->0->1\ngpulingjun010013003224:111956:111956 [0] NCCL INFO P2P Chunksize set to 131072\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Tuning P2P operations with maxP2pPeers = 2\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003224:111956:113985 [0] NCCL INFO [Proxy Service] Device 0 CPU core 21\ngpulingjun010013003224:111956:113985 [0] NCCL INFO proxy listening socket at 10.13.3.224<41791>\ngpulingjun010013003224:111956:113986 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 22\ngpulingjun010013003224:111956:111956 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512\ngpulingjun010013003224:111956:111956 [0] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 4 p2p channels per peer\ngpulingjun010013003224:111956:111956 [0] NCCL INFO CC Off, workFifoBytes 1048576\ngpulingjun010013003224:111956:111956 [0] NCCL INFO ncclCommSplit comm 0x55fc3227ebd0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 8000 commId 0x7cf7923807840ebc parent 0x55fc303f71e0 childCount 2 color 0 key 0 - Init COMPLETE\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Init timings - ncclCommSplit: rank 0 nranks 2 total 1.38 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.84, topo 0.18, graphs 0.00, connections 0.02, rest 0.34)\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 00/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 01/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 02/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 03/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 04/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 05/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 06/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 07/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 08/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 09/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 10/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 11/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 12/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 13/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 14/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 15/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 16/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 17/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 18/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 19/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 20/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 21/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 22/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 23/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 24/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 25/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 26/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 27/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 28/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 29/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 30/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 31/1 : 0[0] -> 1[4] via P2P/CUMEM\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003224:111956:113997 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 23\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 00/1 : 1[0] -> 0[0] [receive] via NET/IB/0/Shared\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 01/1 : 1[0] -> 0[0] [receive] via NET/IB/1/Shared\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 02/1 : 1[0] -> 0[0] [receive] via NET/IB/0/Shared\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 03/1 : 1[0] -> 0[0] [receive] via NET/IB/1/Shared\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 00/1 : 0[0] -> 1[0] [send] via NET/IB/0/Shared\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 01/1 : 0[0] -> 1[0] [send] via NET/IB/1/Shared\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 02/1 : 0[0] -> 1[0] [send] via NET/IB/0/Shared\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 03/1 : 0[0] -> 1[0] [send] via NET/IB/1/Shared\ngpulingjun010013003224:111956:113985 [0] NCCL INFO NCCL_IB_QPS_PER_CONNECTION set by environment to 4.\ngpulingjun010013003224:111956:113985 [0] NCCL INFO NCCL_IB_TIMEOUT set by environment to 22.\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Initialized NET plugin IB\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Assigned NET plugin IB to comm\ngpulingjun010013003224:111956:111956 [0] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Using network IB\ngpulingjun010013003224:111956:111956 [0] NCCL INFO [Rank 0] ncclCommInitRank comm 0x55fc3b4044c0 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 8000 commId 0x70f0ac5b23502df7 - Init START\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Bootstrap timings total 0.001414 (create 0.000021, send 0.000075, recv 0.000790, ring 0.000149, delay 0.000000)\ngpulingjun010013003224:111956:111956 [0] NCCL INFO MNNVL busId 0x8000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0\ngpulingjun010013003224:111956:111956 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).\ngpulingjun010013003224:111956:111956 [0] NCCL INFO NVLS multicast support is available on dev 0\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Rank 0: 4 Net devices\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Rank 0: 0 CollNet devices\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Local Net device counts across ranks: min 4 max 4\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Local CollNet device counts across ranks: min 0 max 0\ngpulingjun010013003224:111956:111956 [0] NCCL INFO comm 0x55fc3b4044c0 rank 0 nRanks 4 nNodes 2 localRanks 2 localRank 0 MNNVL 0\ngpulingjun010013003224:111956:111956 [0] NCCL INFO NVLS tuning: nChannels 16 chunkSize 131072 treeMaxChunkSize 131072\ngpulingjun010013003224:111956:111956 [0] NCCL INFO NVLS Head  0:  1  3\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 00/02 : 0 3 2 1\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 01/02 : 0 3 2 1\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Trees [0] -1/-1/-1->0->1 [1] -1/-1/-1->0->1\ngpulingjun010013003224:111956:111956 [0] NCCL INFO P2P Chunksize set to 131072\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Tuning P2P operations with maxP2pPeers = 4\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003224:111956:114101 [0] NCCL INFO [Proxy Service] Device 0 CPU core 7\ngpulingjun010013003224:111956:114101 [0] NCCL INFO proxy listening socket at 10.13.3.224<36921>\ngpulingjun010013003224:111956:114103 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 8\ngpulingjun010013003224:111956:111956 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512\ngpulingjun010013003224:111956:111956 [0] NCCL INFO 2 coll channels, 2 collnet channels, 16 nvls channels, 2 p2p channels, 2 p2p channels per peer\ngpulingjun010013003224:111956:111956 [0] NCCL INFO CC Off, workFifoBytes 1048576\ngpulingjun010013003224:111956:111956 [0] NCCL INFO ncclCommInitRank comm 0x55fc3b4044c0 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 8000 commId 0x70f0ac5b23502df7 - Init COMPLETE\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 4 total 1.47 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.06, topo 0.76, graphs 0.00, connections 0.65, rest 0.00)\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003224:111956:111956 [0] NCCL INFO devCommCreate: creating 4 contexts: 1 GIN connections with 4 contexts each (4 contexts total requested)\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Rank 0 ncclRmaProxyConnectOnce: rmaCommCount 1 rmaProxyCtxCount:1\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Rank 0: finished init RMA CE contexts, numRmaCeCtxs 1\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 00/0 : 0[0] -> 3[4] [send] via NET/IB/2(1)/GDRDMA\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Channel 01/0 : 0[0] -> 3[4] [send] via NET/IB/2(1)/GDRDMA\ngpulingjun010013003224:111956:111956 [0] NCCL INFO Connected all rings, use ring PXN 1 GDR 1\n",
+      "real_rank_exit_count": 8,
+      "real_rank_exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ended": 1796331050.7229733
+    },
+    {
+      "node": "230",
+      "returncode": 0,
+      "launch_wall_s": 309.243079893291,
+      "timeout": false,
+      "oom": false,
+      "unsupported": false,
+      "diagnostic_tail": "CCL INFO Channel 08/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 09/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 10/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 11/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 12/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 13/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 14/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 15/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 16/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 17/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 18/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 19/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 20/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 21/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 22/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 23/24 : 0 2 1 3\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Trees [0] 2/-1/-1->0->-1 [1] 2/-1/-1->0->-1 [2] 2/-1/-1->0->-1 [3] 2/-1/-1->0->-1 [4] 2/-1/-1->0->-1 [5] 2/-1/-1->0->-1 [6] 2/-1/-1->0->-1 [7] 2/-1/-1->0->-1 [8] 2/-1/-1->0->-1 [9] 2/-1/-1->0->-1 [10] 2/-1/-1->0->-1 [11] 2/-1/-1->0->-1 [12] 2/-1/-1->0->-1 [13] 2/-1/-1->0->-1 [14] 2/-1/-1->0->-1 [15] 2/-1/-1->0->-1 [16] 2/-1/-1->0->-1 [17] 2/-1/-1->0->-1 [18] 2/-1/-1->0->-1 [19] 2/-1/-1->0->-1 [20] 2/-1/-1->0->-1 [21] 2/-1/-1->0->-1 [22] 2/-1/-1->0->-1 [23] 2/-1/-1->0->-1\ngpulingjun010013003230:238985:238985 [4] NCCL INFO P2P Chunksize set to 524288\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003230:238985:241096 [0] NCCL INFO [Proxy Service] Device 4 CPU core 158\ngpulingjun010013003230:238985:241096 [4] NCCL INFO proxy listening socket at 10.13.3.230<44015>\ngpulingjun010013003230:238985:241097 [0] NCCL INFO [Proxy Service UDS] Device 4 CPU core 159\ngpulingjun010013003230:238985:238985 [4] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512\ngpulingjun010013003230:238985:238985 [4] NCCL INFO 24 coll channels, 24 collnet channels, 16 nvls channels, 32 p2p channels, 32 p2p channels per peer\ngpulingjun010013003230:238985:238985 [4] NCCL INFO CC Off, workFifoBytes 1048576\ngpulingjun010013003230:238985:238985 [4] NCCL INFO ncclCommInitRankConfig comm 0x55a4814b5840 rank 0 nranks 4 cudaDev 4 nvmlDev 4 busId 109000 commId 0xc694086a3169e21e - Init COMPLETE\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 4 total 1.38 (kernels 0.00, alloc 0.01, bootstrap 0.00, allgathers 0.00, topo 0.56, graphs 0.02, connections 0.65, rest 0.13)\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 00/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 01/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 02/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 03/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 04/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 05/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 06/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 07/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 08/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 09/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 10/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 11/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 12/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 13/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 14/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 15/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 16/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 17/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 18/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 19/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 20/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 21/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 22/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 23/0 : 0[4] -> 2[6] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Connected all rings, use ring PXN 0 GDR 1\nr\ngpulingjun010013003230:238985:238985 [4] NCCL INFO ncclCommSplit comm 0x55a47a983ab0 rank 1 nranks 2 cudaDev 4 nvmlDev 4 busId 109000 commId 0x375bf339febb39ec parent 0x55a478d26530 childCount 1 color 1 key 3 - Init COMPLETE\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Init timings - ncclCommSplit: rank 1 nranks 2 total 1.27 (kernels 0.00, alloc 0.02, bootstrap 0.00, allgathers 0.01, topo 0.58, graphs 0.01, connections 0.46, rest 0.19)\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Comm config CTA policy flags set to 2\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Initialized NET plugin IB\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Assigned NET plugin IB to comm\ngpulingjun010013003230:238985:238985 [4] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Using network IB\ngpulingjun010013003230:238985:238985 [4] NCCL INFO ncclCommSplit comm 0x55a47ab9f360 rank 1 nranks 2 cudaDev 4 nvmlDev 4 busId 109000 commId 0x6190c10079d21c15 parent 0x55a478d26530 childCount 2 color 1 key 3 - Init START\ngpulingjun010013003230:238985:238985 [4] NCCL INFO MNNVL busId 0x109000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0\ngpulingjun010013003230:238985:238985 [4] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 4 is 48-95,144-191. (GPU affinity = 48-95,144-191 ; CPU affinity = 0-191).\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Rank 1: 4 Net devices\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Rank 1: 0 CollNet devices\ngpulingjun010013003230:238985:238985 [4] NCCL INFO comm 0x55a47ab9f360 rank 1 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Trees [0] -1/-1/-1->1->0 [1] 0/-1/-1->1->-1\ngpulingjun010013003230:238985:238985 [4] NCCL INFO P2P Chunksize set to 131072\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Tuning P2P operations with maxP2pPeers = 2\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003230:238985:241009 [0] NCCL INFO [Proxy Service] Device 4 CPU core 71\ngpulingjun010013003230:238985:241009 [4] NCCL INFO proxy listening socket at 10.13.3.230<47651>\ngpulingjun010013003230:238985:241010 [0] NCCL INFO [Proxy Service UDS] Device 4 CPU core 72\ngpulingjun010013003230:238985:238985 [4] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512\ngpulingjun010013003230:238985:238985 [4] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer\ngpulingjun010013003230:238985:238985 [4] NCCL INFO ncclCommSplit comm 0x55a47ab9f360 rank 1 nranks 2 cudaDev 4 nvmlDev 4 busId 109000 commId 0x6190c10079d21c15 parent 0x55a478d26530 childCount 2 color 1 key 3 - Init COMPLETE\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Init timings - ncclCommSplit: rank 1 nranks 2 total 1.11 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.12, topo 0.89, graphs 0.00, connections 0.10, rest 0.00)\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 00/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 01/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 02/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 03/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 04/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 05/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 06/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 07/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 08/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 09/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 10/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 11/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 12/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 13/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 14/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 15/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 16/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 17/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 18/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 19/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 20/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 21/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 22/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 23/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 24/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 25/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 26/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 27/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 28/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 29/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 30/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 31/1 : 1[4] -> 0[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003230:238985:241023 [0] NCCL INFO [Proxy Progress] Device 4 CPU core 72\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 00/1 : 0[4] -> 1[4] [receive] via NET/IB/2/GDRDMA/Shared/flush=None\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 01/1 : 0[4] -> 1[4] [receive] via NET/IB/2/GDRDMA/Shared/flush=None\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 00/1 : 1[4] -> 0[4] [send] via NET/IB/2/GDRDMA/Shared\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 01/1 : 1[4] -> 0[4] [send] via NET/IB/2/GDRDMA/Shared\ngpulingjun010013003230:238985:241009 [4] NCCL INFO NCCL_IB_QPS_PER_CONNECTION set by environment to 4.\ngpulingjun010013003230:238985:241009 [4] NCCL INFO NCCL_IB_TIMEOUT set by environment to 22.\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Initialized NET plugin IB\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Assigned NET plugin IB to comm\ngpulingjun010013003230:238985:238985 [4] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Using network IB\ngpulingjun010013003230:238985:238985 [4] NCCL INFO [Rank 3] ncclCommInitRank comm 0x55a483be9bd0 rank 3 nranks 4 cudaDev 4 nvmlDev 4 busId 109000 commId 0x70f0ac5b23502df7 - Init START\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Bootstrap timings total 0.002542 (create 0.000026, send 0.000166, recv 0.001913, ring 0.000163, delay 0.000000)\ngpulingjun010013003230:238985:238985 [4] NCCL INFO MNNVL busId 0x109000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0\ngpulingjun010013003230:238985:238985 [4] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 4 is 48-95,144-191. (GPU affinity = 48-95,144-191 ; CPU affinity = 0-191).\ngpulingjun010013003230:238985:238985 [4] NCCL INFO NVLS multicast support is available on dev 4\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Rank 3: 4 Net devices\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Rank 3: 0 CollNet devices\ngpulingjun010013003230:238985:238985 [4] NCCL INFO comm 0x55a483be9bd0 rank 3 nRanks 4 nNodes 2 localRanks 2 localRank 1 MNNVL 0\ngpulingjun010013003230:238985:238985 [4] NCCL INFO NVLS tuning: nChannels 16 chunkSize 131072 treeMaxChunkSize 131072\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Trees [0] 2/-1/-1->3->1 [1] 2/1/-1->3->-1\ngpulingjun010013003230:238985:238985 [4] NCCL INFO P2P Chunksize set to 131072\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Tuning P2P operations with maxP2pPeers = 4\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003230:238985:241113 [0] NCCL INFO [Proxy Service UDS] Device 4 CPU core 51\ngpulingjun010013003230:238985:241112 [0] NCCL INFO [Proxy Service] Device 4 CPU core 49\ngpulingjun010013003230:238985:241112 [4] NCCL INFO proxy listening socket at 10.13.3.230<43839>\ngpulingjun010013003230:238985:238985 [4] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512\ngpulingjun010013003230:238985:238985 [4] NCCL INFO 2 coll channels, 2 collnet channels, 16 nvls channels, 2 p2p channels, 2 p2p channels per peer\ngpulingjun010013003230:238985:238985 [4] NCCL INFO ncclCommInitRank comm 0x55a483be9bd0 rank 3 nranks 4 cudaDev 4 nvmlDev 4 busId 109000 commId 0x70f0ac5b23502df7 - Init COMPLETE\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Init timings - ncclCommInitRank: rank 3 nranks 4 total 1.38 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.29, topo 0.52, graphs 0.00, connections 0.56, rest 0.00)\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003230:238985:238985 [4] NCCL INFO devCommCreate: creating 4 contexts: 1 GIN connections with 4 contexts each (4 contexts total requested)\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Rank 3 ncclRmaProxyConnectOnce: rmaCommCount 1 rmaProxyCtxCount:1\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Rank 3: finished init RMA CE contexts, numRmaCeCtxs 1\ngpulingjun010013003230:238985:241135 [0] NCCL INFO [Proxy Progress] Device 4 CPU core 50\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 00/0 : 0[0] -> 3[4] [receive] via NET/IB/2/GDRDMA/flush=None\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 01/0 : 0[0] -> 3[4] [receive] via NET/IB/2/GDRDMA/flush=None\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 00/0 : 3[4] -> 2[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Channel 01/0 : 3[4] -> 2[0] via P2P/CUMEM\ngpulingjun010013003230:238985:238985 [4] NCCL INFO Connected all rings, use ring PXN 1 GDR 1\n",
+      "real_rank_exit_count": 8,
+      "real_rank_exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ended": 1796331050.894169
+    }
+  ],
+  "measurement_nodes": [
+    "224",
+    "230"
+  ],
+  "launch_wall_s": 309.243079893291,
+  "mean_step_s": 44.491168808812894,
+  "std_step_s": 0.7732744244110167,
+  "timed_wall_ms": 133473.5064264387,
+  "world": 16,
+  "nvml_peak_1ms_gib": 51.24554443359375,
+  "ablation_checks_by_rank": [
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09886966645717621,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.06832439452409744,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09550744295120239,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09886966645717621,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.06916619092226028,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09575436264276505,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09886966645717621,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.06899853050708771,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09510388225317001,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09886966645717621,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.06919810175895691,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.0954940989613533,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09807799011468887,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.06977967172861099,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09550744295120239,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09807799011468887,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.06804698705673218,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09575436264276505,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09807799011468887,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.068932443857193,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09510388225317001,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09807799011468887,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.06815613806247711,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.0954940989613533,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.0982835665345192,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.0676279291510582,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09550744295120239,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.0982835665345192,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.06868758052587509,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09575436264276505,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.0982835665345192,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.06915712356567383,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09510388225317001,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.0982835665345192,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.06867238879203796,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.0954940989613533,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09852348268032074,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.0689721554517746,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09550744295120239,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09852348268032074,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.06768760085105896,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09575436264276505,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09852348268032074,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.0682627260684967,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09510388225317001,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    },
+    {
+      "tp": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.09852348268032074,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "dp": {
+        "dtype": "torch.float32",
+        "relative_l2": 0.0683346539735794,
+        "limit": 0.15,
+        "elements": 32768,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      },
+      "ag": {
+        "dtype": "torch.bfloat16",
+        "relative_l2": 0.0954940989613533,
+        "limit": 0.15,
+        "elements": 8192,
+        "scope": "small warmup diagnostic; not a convergence or general error-bound proof"
+      }
+    }
+  ],
+  "tokens_per_s": 23568.182811872906,
+  "step0_unique_keys": 28,
+  "step0_setup_s": 0.549910237,
+  "step0_workspace_s": 0.549910237,
+  "step0_profiling_s": 0.0,
+  "pool_peak_gib": 1.6015625,
+  "max_selected_k": 1,
+  "step0_wall_s": 59.734340724069625,
+  "step3_to8_mean_s": 44.491168808812894,
+  "cold_reference": "Step3..5",
+  "cold_reference_mean_s": 44.491168808812894,
+  "cold_wall_excess_s": 15.243171915256731
+}

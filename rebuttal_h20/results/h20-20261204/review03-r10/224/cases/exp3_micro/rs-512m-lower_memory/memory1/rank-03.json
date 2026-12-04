@@ -1,0 +1,129 @@
+{
+  "rank": 3,
+  "world": 16,
+  "method": "runtime",
+  "op": "rs",
+  "codec": "sdp4bit",
+  "pool_mode": null,
+  "nccl_version": 23102,
+  "bytes_per_rank_per_iter": 536870912,
+  "warmup": 5,
+  "rows": [
+    {
+      "seconds": 0.0016953428275883198
+    },
+    {
+      "seconds": 0.0017037359066307545
+    },
+    {
+      "seconds": 0.001756821759045124
+    },
+    {
+      "seconds": 0.0017041130922734737
+    },
+    {
+      "seconds": 0.003326419275254011
+    },
+    {
+      "seconds": 0.0019405484199523926
+    },
+    {
+      "seconds": 0.002471929881721735
+    },
+    {
+      "seconds": 0.0017531821504235268
+    },
+    {
+      "seconds": 0.0017086570151150227
+    },
+    {
+      "seconds": 0.0017618490383028984
+    },
+    {
+      "seconds": 0.0016564857214689255
+    },
+    {
+      "seconds": 0.0017142142169177532
+    },
+    {
+      "seconds": 0.0017031989991664886
+    },
+    {
+      "seconds": 0.00200284318998456
+    },
+    {
+      "seconds": 0.0017287940718233585
+    },
+    {
+      "seconds": 0.001961478963494301
+    },
+    {
+      "seconds": 0.003010982181876898
+    },
+    {
+      "seconds": 0.0017582131549715996
+    },
+    {
+      "seconds": 0.0017547402530908585
+    },
+    {
+      "seconds": 0.001749597955495119
+    }
+  ],
+  "before": {
+    "cuMemCreate_calls": 2,
+    "pool_peak_bytes": 301989888,
+    "pool_physical_bytes": 301989888,
+    "symmetric_ipc_imports": 0,
+    "gpudirect_rdma_registrations": 4,
+    "max_workspace_bytes": 301989888,
+    "max_selected_k": 8,
+    "ncclCommRegister_calls": 2,
+    "ncclCommWindowRegister_calls": 0,
+    "symmetric_windows": 0,
+    "pool_blocks": 2,
+    "slot_wait_calls": 0,
+    "slot_wait_ms": 0.0
+  },
+  "after": {
+    "cuMemCreate_calls": 2,
+    "pool_peak_bytes": 301989888,
+    "pool_physical_bytes": 301989888,
+    "symmetric_ipc_imports": 0,
+    "gpudirect_rdma_registrations": 4,
+    "max_workspace_bytes": 301989888,
+    "max_selected_k": 8,
+    "ncclCommRegister_calls": 2,
+    "ncclCommWindowRegister_calls": 0,
+    "symmetric_windows": 0,
+    "pool_blocks": 2,
+    "slot_wait_calls": 0,
+    "slot_wait_ms": 0.0
+  },
+  "nvml": {
+    "1": {
+      "peak_bytes": 5247533056,
+      "samples": 10672,
+      "target_interval_ms": 1,
+      "duration_s": 15.081062801,
+      "max_gap_ms": 99.29012,
+      "periodic_samples": 10670,
+      "endpoint_samples": 2
+    }
+  },
+  "base_used_bytes": 1692860416,
+  "sampled_numerical_checks": [
+    {
+      "op": "rs",
+      "lane": 0,
+      "elements": 8388608,
+      "sampled_elements": 8192,
+      "relative_l2": 0.19806641340255737,
+      "tolerance": 0.35
+    }
+  ],
+  "compression_scope": "native collective entry",
+  "variant": null,
+  "execution": "concurrent",
+  "input_distribution": "FP32 normal(0,1), generator seed 20261001 + communicator rank"
+}

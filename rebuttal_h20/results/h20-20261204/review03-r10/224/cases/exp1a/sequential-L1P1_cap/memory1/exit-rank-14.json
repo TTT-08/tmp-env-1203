@@ -1,0 +1,32 @@
+{
+  "rank": 14,
+  "pid": 231068,
+  "parent_pid": 231060,
+  "returncode": 0,
+  "started_unix": 1796327620.1954298,
+  "ended_unix": 1796327653.1785672,
+  "argv": [
+    "/home/local/coccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r1/exp1a/sequential-L1P1_cap/memory1",
+    "--method",
+    "runtime",
+    "--codec",
+    "sdp4bit",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "concurrent",
+    "--bytes",
+    "2147483648",
+    "--depth",
+    "4",
+    "--variant",
+    "L1P1_cap",
+    "--execution",
+    "sequential"
+  ]
+}

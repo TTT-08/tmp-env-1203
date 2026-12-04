@@ -1,0 +1,209 @@
+{
+  "rank": 11,
+  "world": 16,
+  "rows": [
+    {
+      "seconds": 0.006023623049259186,
+      "host_submit_us": 431.73879384994507,
+      "bytes": 536870912,
+      "budget_bytes": 1207959552
+    },
+    {
+      "seconds": 0.005910836160182953,
+      "host_submit_us": 391.0064697265625,
+      "bytes": 536870912,
+      "budget_bytes": 2415919104
+    },
+    {
+      "seconds": 0.020714059472084045,
+      "host_submit_us": 798.1359958648682,
+      "bytes": 2147483648,
+      "budget_bytes": 1207959552
+    },
+    {
+      "seconds": 0.02073880285024643,
+      "host_submit_us": 746.0340857505798,
+      "bytes": 2147483648,
+      "budget_bytes": 2415919104
+    },
+    {
+      "seconds": 0.0060193538665771484,
+      "host_submit_us": 660.7174873352051,
+      "bytes": 536870912,
+      "budget_bytes": 1207959552
+    },
+    {
+      "seconds": 0.005983635783195496,
+      "host_submit_us": 487.60324716567993,
+      "bytes": 536870912,
+      "budget_bytes": 2415919104
+    },
+    {
+      "seconds": 0.020744994282722473,
+      "host_submit_us": 1045.6666350364685,
+      "bytes": 2147483648,
+      "budget_bytes": 1207959552
+    },
+    {
+      "seconds": 0.02073446661233902,
+      "host_submit_us": 1115.9032583236694,
+      "bytes": 2147483648,
+      "budget_bytes": 2415919104
+    },
+    {
+      "seconds": 0.005994133651256561,
+      "host_submit_us": 371.6275095939636,
+      "bytes": 536870912,
+      "budget_bytes": 1207959552
+    },
+    {
+      "seconds": 0.006033770740032196,
+      "host_submit_us": 341.4452075958252,
+      "bytes": 536870912,
+      "budget_bytes": 2415919104
+    },
+    {
+      "seconds": 0.020727738738059998,
+      "host_submit_us": 631.473958492279,
+      "bytes": 2147483648,
+      "budget_bytes": 1207959552
+    },
+    {
+      "seconds": 0.020677439868450165,
+      "host_submit_us": 638.1049752235413,
+      "bytes": 2147483648,
+      "budget_bytes": 2415919104
+    },
+    {
+      "seconds": 0.005973681807518005,
+      "host_submit_us": 321.9097852706909,
+      "bytes": 536870912,
+      "budget_bytes": 1207959552
+    },
+    {
+      "seconds": 0.00599273294210434,
+      "host_submit_us": 338.8524055480957,
+      "bytes": 536870912,
+      "budget_bytes": 2415919104
+    },
+    {
+      "seconds": 0.02072463184595108,
+      "host_submit_us": 628.1659007072449,
+      "bytes": 2147483648,
+      "budget_bytes": 1207959552
+    },
+    {
+      "seconds": 0.02074391394853592,
+      "host_submit_us": 622.4140524864197,
+      "bytes": 2147483648,
+      "budget_bytes": 2415919104
+    },
+    {
+      "seconds": 0.005952365696430206,
+      "host_submit_us": 364.0875220298767,
+      "bytes": 536870912,
+      "budget_bytes": 1207959552
+    },
+    {
+      "seconds": 0.00590861588716507,
+      "host_submit_us": 412.91117668151855,
+      "bytes": 536870912,
+      "budget_bytes": 2415919104
+    },
+    {
+      "seconds": 0.020754560828208923,
+      "host_submit_us": 651.7395377159119,
+      "bytes": 2147483648,
+      "budget_bytes": 1207959552
+    },
+    {
+      "seconds": 0.020780369639396667,
+      "host_submit_us": 636.5850567817688,
+      "bytes": 2147483648,
+      "budget_bytes": 2415919104
+    }
+  ],
+  "before": {
+    "cuMemCreate_calls": 47,
+    "pool_peak_bytes": 1207959552,
+    "pool_physical_bytes": 1207959552,
+    "symmetric_ipc_imports": 28,
+    "gpudirect_rdma_registrations": 4,
+    "max_workspace_bytes": 1207959552,
+    "max_selected_k": 16,
+    "ncclCommRegister_calls": 0,
+    "ncclCommWindowRegister_calls": 2,
+    "symmetric_windows": 1,
+    "pool_blocks": 2,
+    "slot_wait_calls": 0,
+    "slot_wait_ms": 0.0
+  },
+  "after": {
+    "cuMemCreate_calls": 47,
+    "pool_peak_bytes": 1207959552,
+    "pool_physical_bytes": 1207959552,
+    "symmetric_ipc_imports": 28,
+    "gpudirect_rdma_registrations": 4,
+    "max_workspace_bytes": 1207959552,
+    "max_selected_k": 16,
+    "ncclCommRegister_calls": 0,
+    "ncclCommWindowRegister_calls": 2,
+    "symmetric_windows": 1,
+    "pool_blocks": 2,
+    "slot_wait_calls": 0,
+    "slot_wait_ms": 0.0
+  },
+  "bytes_per_rank_per_iter": 1342177280,
+  "nvml": {
+    "1": {
+      "peak_bytes": 9431351296,
+      "samples": 9489,
+      "target_interval_ms": 1,
+      "duration_s": 11.940063567,
+      "max_gap_ms": 69.831173,
+      "periodic_samples": 9487,
+      "endpoint_samples": 2
+    }
+  },
+  "base_used_bytes": 7564886016,
+  "dynamic_cache": {
+    "passed": true,
+    "shapes_bytes": [
+      536870912,
+      2147483648
+    ],
+    "budgets_bytes": [
+      1207959552,
+      2415919104
+    ],
+    "changes": {
+      "cuMemCreate_calls": 0,
+      "ncclCommRegister_calls": 0,
+      "ncclCommWindowRegister_calls": 0
+    },
+    "stage_profiling_s": 0.0,
+    "host_submit_us": [
+      431.73879384994507,
+      391.0064697265625,
+      798.1359958648682,
+      746.0340857505798,
+      660.7174873352051,
+      487.60324716567993,
+      1045.6666350364685,
+      1115.9032583236694,
+      371.6275095939636,
+      341.4452075958252,
+      631.473958492279,
+      638.1049752235413,
+      321.9097852706909,
+      338.8524055480957,
+      628.1659007072449,
+      622.4140524864197,
+      364.0875220298767,
+      412.91117668151855,
+      651.7395377159119,
+      636.5850567817688
+    ],
+    "scope": "warmed runtime microbenchmark; host submission includes enqueue, not isolated planner lookup"
+  }
+}

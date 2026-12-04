@@ -1,0 +1,83 @@
+[runtime]
+mode="normal"
+compression_threshold_bytes=0
+[compressor_plugins]
+compressors=["zfp"]
+library_path="/home/local/coccl/tmp-env-h20-20261203/repo/build/plugins"
+
+[normal.all_reduce.default]
+compressor="zfp"
+[normal.all_reduce.default.config]
+rate = 8
+
+
+[normal.all_reduce.intra]
+compressor="zfp"
+[normal.all_reduce.intra.config]
+rate = 8
+
+
+[normal.all_reduce.inter]
+compressor="zfp"
+[normal.all_reduce.inter.config]
+rate = 8
+
+
+[normal.reduce_scatter.default]
+compressor="zfp"
+[normal.reduce_scatter.default.config]
+rate = 8
+
+
+[normal.reduce_scatter.intra]
+compressor="zfp"
+[normal.reduce_scatter.intra.config]
+rate = 8
+
+
+[normal.reduce_scatter.inter]
+compressor="zfp"
+[normal.reduce_scatter.inter.config]
+rate = 8
+
+
+[normal.all_gather.default]
+compressor="zfp"
+[normal.all_gather.default.config]
+rate = 8
+
+
+[normal.all_gather.intra]
+compressor="zfp"
+[normal.all_gather.intra.config]
+rate = 8
+
+
+[normal.all_gather.inter]
+compressor="zfp"
+[normal.all_gather.inter.config]
+rate = 8
+
+
+[normal.all_to_all.default]
+compressor="zfp"
+[normal.all_to_all.default.config]
+rate = 8
+
+
+[normal.all_to_all.intra]
+compressor="zfp"
+[normal.all_to_all.intra.config]
+rate = 8
+
+
+[normal.all_to_all.inter]
+compressor="zfp"
+[normal.all_to_all.inter.config]
+rate = 8
+
+
+[pipeline]
+depth=1
+[autotune]
+enabled=false

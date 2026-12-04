@@ -1,0 +1,4517 @@
+{
+  "run_id": "review03-r10",
+  "controlled_scope_signatures": {
+    "old": [
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ]
+    ],
+    "ncclz": [
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ]
+    ],
+    "runtime": [
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ],
+      [
+        [
+          "SDP4Bit DP RS",
+          37752832,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          48242944,
+          "torch.float32",
+          210
+        ],
+        [
+          "SDP4Bit DP RS",
+          155582464,
+          "torch.float32",
+          6
+        ],
+        [
+          "SDP4Bit DP RS",
+          166076672,
+          "torch.float32",
+          6
+        ],
+        [
+          "native DP AG",
+          9438208,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          12060736,
+          "torch.bfloat16",
+          210
+        ],
+        [
+          "native DP AG",
+          38895616,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native DP AG",
+          41519168,
+          "torch.bfloat16",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.float32",
+          17
+        ],
+        [
+          "native framework AllReduce",
+          1,
+          "torch.int32",
+          19
+        ],
+        [
+          "native framework AllReduce",
+          2,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          8192,
+          "torch.float32",
+          576
+        ],
+        [
+          "native framework AllReduce",
+          9216,
+          "torch.float32",
+          6
+        ],
+        [
+          "native framework AllReduce",
+          33554432,
+          "torch.bfloat16",
+          28032
+        ]
+      ]
+    ]
+  },
+  "controlled_scope_match": true,
+  "protocol_execution_evidence": {
+    "exp4b/2048m-raw-Ring/memory1": {
+      "status": "ok",
+      "requested_algorithm": "Ring",
+      "executed_algorithm_verified": false
+    },
+    "exp4b/2048m-raw-Tree/memory1": {
+      "status": "ok",
+      "requested_algorithm": "Tree",
+      "executed_algorithm_verified": false
+    },
+    "exp4b/2048m-runtime-Ring/memory1": {
+      "status": "ok",
+      "requested_algorithm": "Ring",
+      "executed_algorithm_verified": false
+    },
+    "exp4b/2048m-runtime-Tree/memory1": {
+      "status": "unsupported",
+      "requested_algorithm": "Tree",
+      "executed_algorithm_verified": false
+    }
+  },
+  "prior_failure_archives": {
+    "review03": {
+      "index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/outputs/rebuttal-h20-20261204/review03/local_data_index.json",
+      "sha256": "1c6ae6f6e7a706fa4347e2be49ceac4ed4f9504df52174b28522b5d87ec8a87e",
+      "archives": 6
+    },
+    "review03-r1": {
+      "index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/outputs/rebuttal-h20-20261204/review03-r1/local_data_index.json",
+      "sha256": "c0754eecad1e6514c2ed64f785e6306d883b6df109cf72d7b4e24b49b56fc684",
+      "archives": 22
+    },
+    "review03-r2": {
+      "index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/outputs/rebuttal-h20-20261204/review03-r2/local_data_index.json",
+      "sha256": "ed9362d49961114cf4d1bd49ff42a7417de40dba59f9f7996c3aacc0c222d28f",
+      "archives": 40
+    },
+    "review03-r3": {
+      "index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/outputs/rebuttal-h20-20261204/review03-r3/local_data_index.json",
+      "sha256": "8c245895c224bf3006df7a8044345acec327b57509ef9b6336836f9121fd76e1",
+      "archives": 40
+    },
+    "review03-r4": {
+      "index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/outputs/rebuttal-h20-20261204/review03-r4/local_data_index.json",
+      "sha256": "615d98206c02ed93862124f06c482a284ed03f92b69ccc4733b77cb654a7e809",
+      "archives": 92
+    },
+    "review03-r5": {
+      "index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/outputs/rebuttal-h20-20261204/review03-r5/local_data_index.json",
+      "sha256": "70b92398cec20b0be6963881f1c70338dead85da626df35df226e591e62e3d53",
+      "archives": 92
+    },
+    "review03-r6": {
+      "index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/outputs/rebuttal-h20-20261204/review03-r6/local_data_index.json",
+      "sha256": "9f05c76023e30b2c8f5d444a11b176c50a4c5f554f7743f873244677bc33111f",
+      "archives": 92
+    },
+    "review03-r7": {
+      "index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/outputs/rebuttal-h20-20261204/review03-r7/local_data_index.json",
+      "sha256": "73b6179b78be9f9853c248a63562e3f65017188a6107af2dbc6a4290c1f5d7ae",
+      "archives": 129
+    },
+    "review03-r8": {
+      "index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/outputs/rebuttal-h20-20261204/review03-r8/local_data_index.json",
+      "sha256": "1eb11b6c276e5098ae8c75bffaee58f223ca9edfc019b9883f4f383252d2e9ce",
+      "archives": 129
+    },
+    "review03-r9": {
+      "index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/outputs/rebuttal-h20-20261204/review03-r9/local_data_index.json",
+      "sha256": "39abf263da10de1e42351967918a8001b8530c2947f9d7f72c6e5b59cb7b9c4f",
+      "archives": 135
+    }
+  },
+  "native_fix": "uncapped P0/P1 buffers retain their first CUDA stream; local event timing no longer changes symmetric registration sequence",
+  "native_fix_boundary": "stream-affine reuse can retain more memory; no claim of arbitrary cross-stream lending or exact equivalence to the unpatched paper artifact",
+  "six_reused_micro_cases": "P1/Cap paths retained from review03-r1 with CPU/source equivalence proof; four P0 micro cases and all new training use the r2 fix",
+  "latest_reused_measurement_cases": 71,
+  "latest_reused_successful_measurements": 70,
+  "latest_reused_unsupported_outcomes": 1,
+  "compute_proxy_repair": "preserve initialized parameter bucket for aliased AG; producer-to-waiter CUDA events include actual coalesced work; real controls remain active",
+  "legacy_C3_history": "original uninitialized opcode lists caused CUDA failure; select original RS_Inter transpose config for TwoShot; subsequent AllGather numerical failure is retained separately. Any private codec repair is identified by the actual per-case source/binary receipt, not retroactively applied to old successful training.",
+  "C3_scope": "ReduceScatter, AllGather, AllReduce, AllToAll; old training instead uses OneShot ReduceScatter",
+  "actual_legacy_source_and_library_bindings": {
+    "exp2/old/memory1": {
+      "status": "ok",
+      "bindings": {
+        "224": {
+          "source_manifest": {
+            "path": "/home/shared/moccl/tmp-env-h20-20261203/source-revisions/rebuttal/2607321e6e3714977a33bea6cc6070b157629f3e1b1fd804f1dc49139a384f36/CODE_MANIFEST.json",
+            "sha256": "2607321e6e3714977a33bea6cc6070b157629f3e1b1fd804f1dc49139a384f36"
+          },
+          "private_plugin": null,
+          "private_host_library": null
+        },
+        "230": {
+          "source_manifest": {
+            "path": "/home/local/coccl/tmp-env-h20-20261203/source-revisions/rebuttal/2607321e6e3714977a33bea6cc6070b157629f3e1b1fd804f1dc49139a384f36/CODE_MANIFEST.json",
+            "sha256": "2607321e6e3714977a33bea6cc6070b157629f3e1b1fd804f1dc49139a384f36"
+          },
+          "private_plugin": null,
+          "private_host_library": null
+        }
+      }
+    },
+    "exp2_controlled/old/memory1": {
+      "status": "ok",
+      "bindings": {
+        "224": {
+          "source_manifest": {
+            "path": "/home/shared/moccl/tmp-env-h20-20261203/source-revisions/rebuttal/e958a3a757c3522ee13964e25e43f78c075d3a92c1a641c02740a809b6a5e975/CODE_MANIFEST.json",
+            "sha256": "e958a3a757c3522ee13964e25e43f78c075d3a92c1a641c02740a809b6a5e975"
+          },
+          "private_plugin": null,
+          "private_host_library": null
+        },
+        "230": {
+          "source_manifest": {
+            "path": "/home/local/coccl/tmp-env-h20-20261203/source-revisions/rebuttal/e958a3a757c3522ee13964e25e43f78c075d3a92c1a641c02740a809b6a5e975/CODE_MANIFEST.json",
+            "sha256": "e958a3a757c3522ee13964e25e43f78c075d3a92c1a641c02740a809b6a5e975"
+          },
+          "private_plugin": null,
+          "private_host_library": null
+        }
+      }
+    },
+    "exp4a_chain/1n-c3-old/memory1": {
+      "status": "ok",
+      "bindings": {
+        "224": {
+          "source_manifest": {
+            "path": "/home/shared/moccl/tmp-env-h20-20261203/source-revisions/rebuttal/c6ffe9ce6d1294d2cc482c2ba4f75d6d85c4512584fa54588b1ccd10625bf5ba/CODE_MANIFEST.json",
+            "sha256": "c6ffe9ce6d1294d2cc482c2ba4f75d6d85c4512584fa54588b1ccd10625bf5ba"
+          },
+          "private_plugin": {
+            "path": "/home/shared/moccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-r3/obj/device/compress/libcompress/libsdp4bit.so",
+            "sha256": "4ca66b229432cad4f92394c6efba87055288792b8cc9248686e2220509cfb5c0",
+            "binding": {
+              "directory_relative": "candidate-builds/legacy-fp32-r3/obj/device/compress/libcompress",
+              "sha256": "4ca66b229432cad4f92394c6efba87055288792b8cc9248686e2220509cfb5c0",
+              "local_source_index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-c3-fix/ag-numerical-r3/AUXILIARY_NATIVE_INDEX.json",
+              "original_plugin_sha256": "63c2b6ffa25323cb10d8c699c3ec4bb031e2544757760fe66eaab4bac7f26c30",
+              "header_sha256": "33ffdedd016983d3391856fb591860bf141fe991ab0c1ec22f6318b713cef80e",
+              "only_cases": [
+                "exp4a_chain/1n-c3-old/memory1",
+                "exp4a_chain/2n-c3-old/memory1"
+              ]
+            },
+            "scope": "explicit failed legacy case only; previously successful old training retains its original plugin"
+          },
+          "private_host_library": {
+            "path": "/home/shared/moccl/tmp-env-h20-20261203/candidate-builds/legacy-ag-alias-r4/lib/libnccl.so.2.31.2",
+            "sha256": "eea5e112bc5066d416b19448645118effcbf628a488998ca57fef84acec7e8d6",
+            "binding": {
+              "library_relative": "candidate-builds/legacy-ag-alias-r4/lib/libnccl.so.2.31.2",
+              "build_relative": "candidate-builds/legacy-ag-alias-r4",
+              "sha256": "eea5e112bc5066d416b19448645118effcbf628a488998ca57fef84acec7e8d6",
+              "original_library_sha256": "5b40225b33d52f791a38f77c35102af93da7beba9e1aad5e9493edc110a99efb",
+              "wrapper_sha256": "1322a0cdf7986f33d3ca159e5f3d30c7477cc1dd58eda314454bd3c76ed1e221",
+              "local_source_index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-c3-fix/ag-alias-r4/AUXILIARY_NATIVE_INDEX.json",
+              "only_cases": [
+                "exp4a_chain/1n-c3-old/memory1",
+                "exp4a_chain/2n-c3-old/memory1"
+              ]
+            },
+            "scope": "only old C3; one host wrapper repair, original CUDA objects and plugins unchanged"
+          }
+        }
+      }
+    },
+    "exp4a_chain/2n-c3-old/memory1": {
+      "status": "ok",
+      "bindings": {
+        "224": {
+          "source_manifest": {
+            "path": "/home/shared/moccl/tmp-env-h20-20261203/source-revisions/rebuttal/c6ffe9ce6d1294d2cc482c2ba4f75d6d85c4512584fa54588b1ccd10625bf5ba/CODE_MANIFEST.json",
+            "sha256": "c6ffe9ce6d1294d2cc482c2ba4f75d6d85c4512584fa54588b1ccd10625bf5ba"
+          },
+          "private_plugin": {
+            "path": "/home/shared/moccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-r3/obj/device/compress/libcompress/libsdp4bit.so",
+            "sha256": "4ca66b229432cad4f92394c6efba87055288792b8cc9248686e2220509cfb5c0",
+            "binding": {
+              "directory_relative": "candidate-builds/legacy-fp32-r3/obj/device/compress/libcompress",
+              "sha256": "4ca66b229432cad4f92394c6efba87055288792b8cc9248686e2220509cfb5c0",
+              "local_source_index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-c3-fix/ag-numerical-r3/AUXILIARY_NATIVE_INDEX.json",
+              "original_plugin_sha256": "63c2b6ffa25323cb10d8c699c3ec4bb031e2544757760fe66eaab4bac7f26c30",
+              "header_sha256": "33ffdedd016983d3391856fb591860bf141fe991ab0c1ec22f6318b713cef80e",
+              "only_cases": [
+                "exp4a_chain/1n-c3-old/memory1",
+                "exp4a_chain/2n-c3-old/memory1"
+              ]
+            },
+            "scope": "explicit failed legacy case only; previously successful old training retains its original plugin"
+          },
+          "private_host_library": {
+            "path": "/home/shared/moccl/tmp-env-h20-20261203/candidate-builds/legacy-ag-alias-r4/lib/libnccl.so.2.31.2",
+            "sha256": "eea5e112bc5066d416b19448645118effcbf628a488998ca57fef84acec7e8d6",
+            "binding": {
+              "library_relative": "candidate-builds/legacy-ag-alias-r4/lib/libnccl.so.2.31.2",
+              "build_relative": "candidate-builds/legacy-ag-alias-r4",
+              "sha256": "eea5e112bc5066d416b19448645118effcbf628a488998ca57fef84acec7e8d6",
+              "original_library_sha256": "5b40225b33d52f791a38f77c35102af93da7beba9e1aad5e9493edc110a99efb",
+              "wrapper_sha256": "1322a0cdf7986f33d3ca159e5f3d30c7477cc1dd58eda314454bd3c76ed1e221",
+              "local_source_index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-c3-fix/ag-alias-r4/AUXILIARY_NATIVE_INDEX.json",
+              "only_cases": [
+                "exp4a_chain/1n-c3-old/memory1",
+                "exp4a_chain/2n-c3-old/memory1"
+              ]
+            },
+            "scope": "only old C3; one host wrapper repair, original CUDA objects and plugins unchanged"
+          }
+        },
+        "230": {
+          "source_manifest": {
+            "path": "/home/local/coccl/tmp-env-h20-20261203/source-revisions/rebuttal/c6ffe9ce6d1294d2cc482c2ba4f75d6d85c4512584fa54588b1ccd10625bf5ba/CODE_MANIFEST.json",
+            "sha256": "c6ffe9ce6d1294d2cc482c2ba4f75d6d85c4512584fa54588b1ccd10625bf5ba"
+          },
+          "private_plugin": {
+            "path": "/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-r3/obj/device/compress/libcompress/libsdp4bit.so",
+            "sha256": "4ca66b229432cad4f92394c6efba87055288792b8cc9248686e2220509cfb5c0",
+            "binding": {
+              "directory_relative": "candidate-builds/legacy-fp32-r3/obj/device/compress/libcompress",
+              "sha256": "4ca66b229432cad4f92394c6efba87055288792b8cc9248686e2220509cfb5c0",
+              "local_source_index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-c3-fix/ag-numerical-r3/AUXILIARY_NATIVE_INDEX.json",
+              "original_plugin_sha256": "63c2b6ffa25323cb10d8c699c3ec4bb031e2544757760fe66eaab4bac7f26c30",
+              "header_sha256": "33ffdedd016983d3391856fb591860bf141fe991ab0c1ec22f6318b713cef80e",
+              "only_cases": [
+                "exp4a_chain/1n-c3-old/memory1",
+                "exp4a_chain/2n-c3-old/memory1"
+              ]
+            },
+            "scope": "explicit failed legacy case only; previously successful old training retains its original plugin"
+          },
+          "private_host_library": {
+            "path": "/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-ag-alias-r4/lib/libnccl.so.2.31.2",
+            "sha256": "eea5e112bc5066d416b19448645118effcbf628a488998ca57fef84acec7e8d6",
+            "binding": {
+              "library_relative": "candidate-builds/legacy-ag-alias-r4/lib/libnccl.so.2.31.2",
+              "build_relative": "candidate-builds/legacy-ag-alias-r4",
+              "sha256": "eea5e112bc5066d416b19448645118effcbf628a488998ca57fef84acec7e8d6",
+              "original_library_sha256": "5b40225b33d52f791a38f77c35102af93da7beba9e1aad5e9493edc110a99efb",
+              "wrapper_sha256": "1322a0cdf7986f33d3ca159e5f3d30c7477cc1dd58eda314454bd3c76ed1e221",
+              "local_source_index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-c3-fix/ag-alias-r4/AUXILIARY_NATIVE_INDEX.json",
+              "only_cases": [
+                "exp4a_chain/1n-c3-old/memory1",
+                "exp4a_chain/2n-c3-old/memory1"
+              ]
+            },
+            "scope": "only old C3; one host wrapper repair, original CUDA objects and plugins unchanged"
+          }
+        }
+      }
+    },
+    "exp5_boundary/old-launch-1/memory1": {
+      "status": "ok",
+      "bindings": {
+        "224": {
+          "source_manifest": {
+            "path": "/home/shared/moccl/tmp-env-h20-20261203/source-revisions/rebuttal/ef019e55c940f6de6ff7ea31ca64f881643fd425bb2086991d7c7da457040390/CODE_MANIFEST.json",
+            "sha256": "ef019e55c940f6de6ff7ea31ca64f881643fd425bb2086991d7c7da457040390"
+          },
+          "private_plugin": null,
+          "private_host_library": null
+        },
+        "230": {
+          "source_manifest": {
+            "path": "/home/local/coccl/tmp-env-h20-20261203/source-revisions/rebuttal/ef019e55c940f6de6ff7ea31ca64f881643fd425bb2086991d7c7da457040390/CODE_MANIFEST.json",
+            "sha256": "ef019e55c940f6de6ff7ea31ca64f881643fd425bb2086991d7c7da457040390"
+          },
+          "private_plugin": null,
+          "private_host_library": null
+        }
+      }
+    },
+    "exp5_fallback/old-tp8/memory1": {
+      "status": "failed",
+      "bindings": {
+        "224": {
+          "source_manifest": {
+            "path": "/home/shared/moccl/tmp-env-h20-20261203/source-revisions/rebuttal/38c489d544b89d887654f74826612204ef46fc14018290812855b25bd3f6efda/CODE_MANIFEST.json",
+            "sha256": "38c489d544b89d887654f74826612204ef46fc14018290812855b25bd3f6efda"
+          },
+          "private_plugin": {
+            "path": "/home/shared/moccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-ht-tail-r4/obj/device/compress/libcompress/libsdp4bit.so",
+            "sha256": "a749da83f6ae35493b9e87ab60af239b0e0e4e7cc2c3d4188397fffcae5b6f18",
+            "binding": {
+              "directory_relative": "candidate-builds/legacy-fp32-ht-tail-r4/obj/device/compress/libcompress",
+              "build_relative": "candidate-builds/legacy-fp32-ht-tail-r4",
+              "sha256": "a749da83f6ae35493b9e87ab60af239b0e0e4e7cc2c3d4188397fffcae5b6f18",
+              "local_source_index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-tp8-fix/AUXILIARY_NATIVE_INDEX.json",
+              "original_plugin_sha256": "63c2b6ffa25323cb10d8c699c3ec4bb031e2544757760fe66eaab4bac7f26c30",
+              "header_sha256": "33ffdedd016983d3391856fb591860bf141fe991ab0c1ec22f6318b713cef80e",
+              "quantizer_sha256": "386897c7a4346097af1b80e29f15bb2096e4d848c062697b49e1a8598d217604",
+              "only_cases": [
+                "exp5_fallback/old-tp8/memory1"
+              ]
+            },
+            "scope": "explicit failed legacy case only; previously successful old training retains its original plugin"
+          },
+          "private_host_library": null
+        },
+        "230": {
+          "source_manifest": {
+            "path": "/home/local/coccl/tmp-env-h20-20261203/source-revisions/rebuttal/38c489d544b89d887654f74826612204ef46fc14018290812855b25bd3f6efda/CODE_MANIFEST.json",
+            "sha256": "38c489d544b89d887654f74826612204ef46fc14018290812855b25bd3f6efda"
+          },
+          "private_plugin": {
+            "path": "/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-ht-tail-r4/obj/device/compress/libcompress/libsdp4bit.so",
+            "sha256": "a749da83f6ae35493b9e87ab60af239b0e0e4e7cc2c3d4188397fffcae5b6f18",
+            "binding": {
+              "directory_relative": "candidate-builds/legacy-fp32-ht-tail-r4/obj/device/compress/libcompress",
+              "build_relative": "candidate-builds/legacy-fp32-ht-tail-r4",
+              "sha256": "a749da83f6ae35493b9e87ab60af239b0e0e4e7cc2c3d4188397fffcae5b6f18",
+              "local_source_index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-tp8-fix/AUXILIARY_NATIVE_INDEX.json",
+              "original_plugin_sha256": "63c2b6ffa25323cb10d8c699c3ec4bb031e2544757760fe66eaab4bac7f26c30",
+              "header_sha256": "33ffdedd016983d3391856fb591860bf141fe991ab0c1ec22f6318b713cef80e",
+              "quantizer_sha256": "386897c7a4346097af1b80e29f15bb2096e4d848c062697b49e1a8598d217604",
+              "only_cases": [
+                "exp5_fallback/old-tp8/memory1"
+              ]
+            },
+            "scope": "explicit failed legacy case only; previously successful old training retains its original plugin"
+          },
+          "private_host_library": null
+        }
+      }
+    }
+  },
+  "legacy_repair_causality": "Source/API defects and repair-followed-by-original-protocol outcomes are separate evidence. No claim that any one defect uniquely caused each asynchronous CUDA or numerical failure.",
+  "dtype_boundary": "BF16 model parameters; FP32 DP gradient ReduceScatter payloads observed; FP32 optimizer dtypes configured, not a full optimizer tensor audit",
+  "model_boundary": "user-authorized Qwen3-8B Dense random/mock, not the upstream default14B and not a convergence/quality experiment",
+  "sampling_boundary": "three measured optimizer steps in one launch, no cross-launch RSD or OOM probability",
+  "compute_reference_boundary": "communication-elided diagnostic proxy, not valid distributed training",
+  "epoch": 1796346649.143679,
+  "auxiliary_CPU_builds": [
+    {
+      "node": "230",
+      "max_compiler_jobs": 2,
+      "nice": 10,
+      "GPU_calls": false,
+      "build_receipt": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-c3-fix/ag-numerical-r3/verified-build230/BUILD_RECEIPT.json",
+      "launch_overlaps": [
+        {
+          "case": "exp5_boundary/runtime-launch-1/memory1",
+          "launch_overlap_s": 45.79294514656067
+        },
+        {
+          "case": "exp5_boundary/raw-launch-1/memory1",
+          "launch_overlap_s": 97.36371731758118
+        }
+      ],
+      "interpretation": "Reported overlaps concern launch windows, not exact measured-step intervals. No claim of an otherwise idle CPU or a measured zero compilation effect; no extra GPU reruns were introduced."
+    },
+    {
+      "node": "230",
+      "max_compiler_jobs": 2,
+      "nice": 10,
+      "GPU_calls": false,
+      "build_receipt": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-tp8-fix/verified-build230/BUILD_RECEIPT.json",
+      "launch_overlaps": [],
+      "interpretation": "Reported overlaps concern launch windows, not exact measured-step intervals. No claim of an otherwise idle CPU or a measured zero compilation effect; no extra GPU reruns were introduced."
+    },
+    {
+      "node": "230",
+      "max_compiler_jobs": 1,
+      "nice": 10,
+      "GPU_calls": false,
+      "build_receipt": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-c3-fix/ag-alias-r4/verified-build230/BUILD_RECEIPT.json",
+      "launch_overlaps": [
+        {
+          "case": "exp5_fallback/uccl-tp8/memory1",
+          "launch_overlap_s": 4.241279125213623
+        }
+      ],
+      "interpretation": "Reported overlaps concern launch windows, not exact measured-step intervals. No claim of an otherwise idle CPU or a measured zero compilation effect; no extra GPU reruns were introduced."
+    }
+  ]
+}

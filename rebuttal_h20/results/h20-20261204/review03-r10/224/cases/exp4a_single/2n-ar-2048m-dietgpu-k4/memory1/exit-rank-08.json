@@ -1,0 +1,30 @@
+{
+  "rank": 8,
+  "pid": 275100,
+  "parent_pid": 275092,
+  "returncode": 0,
+  "started_unix": 1796336767.8267977,
+  "ended_unix": 1796336786.7198114,
+  "argv": [
+    "/home/local/coccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp4a_single/2n-ar-2048m-dietgpu-k4/memory1",
+    "--method",
+    "runtime",
+    "--codec",
+    "dietgpu",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "ar",
+    "--bytes",
+    "2147483648",
+    "--depth",
+    "4",
+    "--execution",
+    "concurrent"
+  ]
+}

@@ -1,0 +1,2279 @@
+{
+  "compute_only": false,
+  "mock_data": true,
+  "shape_sequence": [],
+  "initialization": "random",
+  "initialization_seed": 20261001,
+  "model_variant": "8b",
+  "model_name": "Qwen3-8B",
+  "model_config": {
+    "architectures": [
+      "Qwen3ForCausalLM"
+    ],
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "eos_token_id": 151645,
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 4096,
+    "initializer_range": 0.02,
+    "intermediate_size": 12288,
+    "max_position_embeddings": 40960,
+    "max_window_layers": 36,
+    "model_type": "qwen3",
+    "num_attention_heads": 32,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 8,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": null,
+    "rope_theta": 1000000,
+    "sliding_window": null,
+    "tie_word_embeddings": false,
+    "torch_dtype": "bfloat16",
+    "transformers_version": "4.51.0",
+    "use_cache": true,
+    "use_sliding_window": false,
+    "vocab_size": 151936
+  },
+  "weights_source": null,
+  "tokenizer_source": null,
+  "tokenizer_type": "NullTokenizer",
+  "native_flags": {
+    "COCCL_STAGE_LIFETIME": "1",
+    "COCCL_REUSE_PARENT_COMM": "1",
+    "NCCLZ_ENABLE": "0",
+    "NCCLZ_FIXEDLEN_ENABLE": "0",
+    "NCCLZ_HUFFMAN_ENABLE": "0",
+    "NCCLZ_REA_TIME_ENABLE": "0",
+    "UZIP_NCCL_ENABLE": "0",
+    "UZIP_NCCL_CODEC_ENABLE": "0"
+  },
+  "method": "old",
+  "model": "random-Qwen3-8B",
+  "rank": 4,
+  "world": 16,
+  "seq": 8192,
+  "micro_batch": 1,
+  "global_batch": 128,
+  "warmup": 3,
+  "iterations": 3,
+  "steps": [
+    {
+      "step": 0,
+      "seq": 8192,
+      "seconds": 52.96548977866769,
+      "phase": "warmup",
+      "loss": {
+        "lm loss": 12.740328788757324
+      },
+      "torch_peak_allocated": 34577131008,
+      "torch_peak_reserved": 35930505216,
+      "device_used_snapshot": 39753809920,
+      "torch_allocated_snapshot": 18944407552,
+      "torch_reserved_snapshot": 35930505216,
+      "non_torch_used_snapshot": 3823304704,
+      "ag_calls": 0,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 26.161306381225586,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "method": "old",
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 38,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "staging_bytes": 407654912,
+          "plan_stats": [
+            {
+              "elements": 155582464,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "elements": 37752832,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "elements": 48242944,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                35,
+                1
+              ]
+            },
+            {
+              "elements": 166076672,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "algorithm": "legacy native RS2 plus hierarchical pack",
+          "depth": 1,
+          "library": "/home/shared/moccl/tmp-env-h20-20261203/repo/build/lib/libnccl_old.so",
+          "metadata_exchange": "same-backend AllGather",
+          "scope": "local codec-adapted backend; not original paper persistent kernel fusion; legacy TP DietGPU uses adapter",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 0.598008340690285,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {}
+    },
+    {
+      "step": 1,
+      "seq": 8192,
+      "seconds": 41.7622150988318,
+      "phase": "warmup",
+      "loss": {
+        "lm loss": 7.514348030090332
+      },
+      "torch_peak_allocated": 39081311232,
+      "torch_peak_reserved": 40735080448,
+      "device_used_snapshot": 44768100352,
+      "torch_allocated_snapshot": 18944408576,
+      "torch_reserved_snapshot": 40735080448,
+      "non_torch_used_snapshot": 4033019904,
+      "ag_calls": 38,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 24.521766662597656,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "method": "old",
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 76,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "staging_bytes": 407654912,
+          "plan_stats": [
+            {
+              "elements": 155582464,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                2,
+                1
+              ]
+            },
+            {
+              "elements": 37752832,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                2,
+                1
+              ]
+            },
+            {
+              "elements": 48242944,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                70,
+                1
+              ]
+            },
+            {
+              "elements": 166076672,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                2,
+                1
+              ]
+            }
+          ],
+          "algorithm": "legacy native RS2 plus hierarchical pack",
+          "depth": 1,
+          "library": "/home/shared/moccl/tmp-env-h20-20261203/repo/build/lib/libnccl_old.so",
+          "metadata_exchange": "same-backend AllGather",
+          "scope": "local codec-adapted backend; not original paper persistent kernel fusion; legacy TP DietGPU uses adapter",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 10.915430973283947,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {}
+    },
+    {
+      "step": 2,
+      "seq": 8192,
+      "seconds": 43.10548079526052,
+      "phase": "warmup",
+      "loss": {
+        "lm loss": 3.511457920074463
+      },
+      "torch_peak_allocated": 39081311232,
+      "torch_peak_reserved": 40735080448,
+      "device_used_snapshot": 44768100352,
+      "torch_allocated_snapshot": 18944408576,
+      "torch_reserved_snapshot": 40735080448,
+      "non_torch_used_snapshot": 4033019904,
+      "ag_calls": 76,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 14.820964813232422,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "method": "old",
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 114,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "staging_bytes": 407654912,
+          "plan_stats": [
+            {
+              "elements": 155582464,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                3,
+                1
+              ]
+            },
+            {
+              "elements": 37752832,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                3,
+                1
+              ]
+            },
+            {
+              "elements": 48242944,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                105,
+                1
+              ]
+            },
+            {
+              "elements": 166076672,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                3,
+                1
+              ]
+            }
+          ],
+          "algorithm": "legacy native RS2 plus hierarchical pack",
+          "depth": 1,
+          "library": "/home/shared/moccl/tmp-env-h20-20261203/repo/build/lib/libnccl_old.so",
+          "metadata_exchange": "same-backend AllGather",
+          "scope": "local codec-adapted backend; not original paper persistent kernel fusion; legacy TP DietGPU uses adapter",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 22.49577666912228,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {}
+    },
+    {
+      "step": 3,
+      "seq": 8192,
+      "seconds": 43.25393073493615,
+      "phase": "measure",
+      "loss": {
+        "lm loss": 1.9879032373428345
+      },
+      "torch_peak_allocated": 39080803328,
+      "torch_peak_reserved": 40735080448,
+      "device_used_snapshot": 44768100352,
+      "torch_allocated_snapshot": 18944408576,
+      "torch_reserved_snapshot": 40735080448,
+      "non_torch_used_snapshot": 4033019904,
+      "ag_calls": 114,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 7.2529168128967285,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "method": "old",
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 152,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "staging_bytes": 407654912,
+          "plan_stats": [
+            {
+              "elements": 155582464,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                4,
+                1
+              ]
+            },
+            {
+              "elements": 37752832,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                4,
+                1
+              ]
+            },
+            {
+              "elements": 48242944,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                140,
+                1
+              ]
+            },
+            {
+              "elements": 166076672,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                4,
+                1
+              ]
+            }
+          ],
+          "algorithm": "legacy native RS2 plus hierarchical pack",
+          "depth": 1,
+          "library": "/home/shared/moccl/tmp-env-h20-20261203/repo/build/lib/libnccl_old.so",
+          "metadata_exchange": "same-backend AllGather",
+          "scope": "local codec-adapted backend; not original paper persistent kernel fusion; legacy TP DietGPU uses adapter",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 34.22648290684447,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {}
+    },
+    {
+      "step": 4,
+      "seq": 8192,
+      "seconds": 43.99894919525832,
+      "phase": "measure",
+      "loss": {
+        "lm loss": 1.5678060054779053
+      },
+      "torch_peak_allocated": 39080803328,
+      "torch_peak_reserved": 40735080448,
+      "device_used_snapshot": 44768100352,
+      "torch_allocated_snapshot": 18944408576,
+      "torch_reserved_snapshot": 40735080448,
+      "non_torch_used_snapshot": 4033019904,
+      "ag_calls": 152,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 4.9638142585754395,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "method": "old",
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 190,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "staging_bytes": 407654912,
+          "plan_stats": [
+            {
+              "elements": 155582464,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                5,
+                1
+              ]
+            },
+            {
+              "elements": 37752832,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                5,
+                1
+              ]
+            },
+            {
+              "elements": 48242944,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                175,
+                1
+              ]
+            },
+            {
+              "elements": 166076672,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                5,
+                1
+              ]
+            }
+          ],
+          "algorithm": "legacy native RS2 plus hierarchical pack",
+          "depth": 1,
+          "library": "/home/shared/moccl/tmp-env-h20-20261203/repo/build/lib/libnccl_old.so",
+          "metadata_exchange": "same-backend AllGather",
+          "scope": "local codec-adapted backend; not original paper persistent kernel fusion; legacy TP DietGPU uses adapter",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 46.68810449820012,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {}
+    },
+    {
+      "step": 5,
+      "seq": 8192,
+      "seconds": 43.9415876287967,
+      "phase": "measure",
+      "loss": {
+        "lm loss": 1.395670771598816
+      },
+      "torch_peak_allocated": 39080803328,
+      "torch_peak_reserved": 40735080448,
+      "device_used_snapshot": 44768100352,
+      "torch_allocated_snapshot": 18944408576,
+      "torch_reserved_snapshot": 40735080448,
+      "non_torch_used_snapshot": 4033019904,
+      "ag_calls": 190,
+      "train_step": {
+        "skipped_iter": 0,
+        "should_checkpoint": false,
+        "should_exit": false,
+        "exit_code": 0,
+        "grad_norm": 4.355992794036865,
+        "num_zeros_in_grad": null,
+        "max_attention_logit": 0,
+        "samples_seen_in_iteration": 128
+      },
+      "communication_contexts": [
+        {
+          "method": "old",
+          "role": "dp",
+          "codec": "sdp4bit",
+          "calls": 228,
+          "group": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "samples": [
+            {
+              "elements": 155582464,
+              "dtype": "torch.float32",
+              "bytes": 622329856
+            },
+            {
+              "elements": 37752832,
+              "dtype": "torch.float32",
+              "bytes": 151011328
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            },
+            {
+              "elements": 48242944,
+              "dtype": "torch.float32",
+              "bytes": 192971776
+            }
+          ],
+          "staging_bytes": 407654912,
+          "plan_stats": [
+            {
+              "elements": 155582464,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                6,
+                1
+              ]
+            },
+            {
+              "elements": 37752832,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                6,
+                1
+              ]
+            },
+            {
+              "elements": 48242944,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                210,
+                1
+              ]
+            },
+            {
+              "elements": 166076672,
+              "dtype": 7,
+              "legacy_pack_counters": [
+                0,
+                0,
+                0,
+                6,
+                1
+              ]
+            }
+          ],
+          "algorithm": "legacy native RS2 plus hierarchical pack",
+          "depth": 1,
+          "library": "/home/shared/moccl/tmp-env-h20-20261203/repo/build/lib/libnccl_old.so",
+          "metadata_exchange": "same-backend AllGather",
+          "scope": "local codec-adapted backend; not original paper persistent kernel fusion; legacy TP DietGPU uses adapter",
+          "output_mode": "sizes",
+          "sync_policy": "async",
+          "host_submit_s": 59.08901507826522,
+          "shapes": {
+            "155582464:38895616:torch.float32": {
+              "input_bytes": 622329856,
+              "output_bytes": 155582464,
+              "calls": 6
+            },
+            "37752832:9438208:torch.float32": {
+              "input_bytes": 151011328,
+              "output_bytes": 37752832,
+              "calls": 6
+            },
+            "48242944:12060736:torch.float32": {
+              "input_bytes": 192971776,
+              "output_bytes": 48242944,
+              "calls": 210
+            },
+            "166076672:41519168:torch.float32": {
+              "input_bytes": 664306688,
+              "output_bytes": 166076672,
+              "calls": 6
+            }
+          }
+        }
+      ],
+      "runtime_stats": {}
+    }
+  ],
+  "buckets": [
+    {
+      "elements": 166076672,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 41519168,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 48242944,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 12060736,
+      "inplace": true
+    },
+    {
+      "elements": 37752832,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 9438208,
+      "inplace": true
+    },
+    {
+      "elements": 155582464,
+      "dtype": "torch.bfloat16",
+      "local_shard_elements": 38895616,
+      "inplace": true
+    }
+  ],
+  "backend": {
+    "method": "raw",
+    "group_members": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "allgather_dtype": "bfloat16",
+    "semantics": "bitwise_lossless",
+    "calls": 228,
+    "shape_contexts": 0,
+    "library": "framework NCCL / Zip native extension",
+    "native_version": null,
+    "explicit_workspace_bytes": 0,
+    "workspace_scope": "Zip codec scratch only; NCCL and other native allocations not counted here",
+    "ncclz_policy": null
+  },
+  "gradient_path": "FP32 native quantized/COCCL RS",
+  "dp_backend": {
+    "method": "old",
+    "role": "dp",
+    "codec": "sdp4bit",
+    "calls": 228,
+    "group": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "samples": [
+      {
+        "elements": 155582464,
+        "dtype": "torch.float32",
+        "bytes": 622329856
+      },
+      {
+        "elements": 37752832,
+        "dtype": "torch.float32",
+        "bytes": 151011328
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      },
+      {
+        "elements": 48242944,
+        "dtype": "torch.float32",
+        "bytes": 192971776
+      }
+    ],
+    "staging_bytes": 407654912,
+    "plan_stats": [
+      {
+        "elements": 155582464,
+        "dtype": 7,
+        "legacy_pack_counters": [
+          0,
+          0,
+          0,
+          6,
+          1
+        ]
+      },
+      {
+        "elements": 37752832,
+        "dtype": 7,
+        "legacy_pack_counters": [
+          0,
+          0,
+          0,
+          6,
+          1
+        ]
+      },
+      {
+        "elements": 48242944,
+        "dtype": 7,
+        "legacy_pack_counters": [
+          0,
+          0,
+          0,
+          210,
+          1
+        ]
+      },
+      {
+        "elements": 166076672,
+        "dtype": 7,
+        "legacy_pack_counters": [
+          0,
+          0,
+          0,
+          6,
+          1
+        ]
+      }
+    ],
+    "algorithm": "legacy native RS2 plus hierarchical pack",
+    "depth": 1,
+    "library": "/home/shared/moccl/tmp-env-h20-20261203/repo/build/lib/libnccl_old.so",
+    "metadata_exchange": "same-backend AllGather",
+    "scope": "local codec-adapted backend; not original paper persistent kernel fusion; legacy TP DietGPU uses adapter",
+    "output_mode": "sizes",
+    "sync_policy": "async",
+    "host_submit_s": 59.08901507826522,
+    "shapes": {
+      "155582464:38895616:torch.float32": {
+        "input_bytes": 622329856,
+        "output_bytes": 155582464,
+        "calls": 6
+      },
+      "37752832:9438208:torch.float32": {
+        "input_bytes": 151011328,
+        "output_bytes": 37752832,
+        "calls": 6
+      },
+      "48242944:12060736:torch.float32": {
+        "input_bytes": 192971776,
+        "output_bytes": 48242944,
+        "calls": 210
+      },
+      "166076672:41519168:torch.float32": {
+        "input_bytes": 664306688,
+        "output_bytes": 166076672,
+        "calls": 6
+      }
+    }
+  },
+  "tp_backend": null,
+  "tp_fallback_calls": 28422,
+  "codec": "sdp4bit",
+  "tp": 4,
+  "dp": 4,
+  "pp": 1,
+  "scope": "local-implementation capacity/performance scan; not author-artifact equivalence or convergence proof",
+  "nvml": {
+    "1": {
+      "peak_bytes": 45482442752,
+      "samples": 212330,
+      "target_interval_ms": 1,
+      "duration_s": 269.071063917,
+      "max_gap_ms": 252.819371,
+      "periodic_samples": 212328,
+      "endpoint_samples": 2
+    }
+  },
+  "framework": {
+    "model": "Qwen3-8B",
+    "model_geometry": {
+      "num_layers": 36,
+      "hidden_size": 4096,
+      "ffn_hidden_size": 12288,
+      "num_attention_heads": 32,
+      "num_query_groups": 8,
+      "kv_channels": 128,
+      "qk_layernorm": true,
+      "add_qkv_bias": false,
+      "add_bias_linear": false,
+      "layernorm_epsilon": 1e-06,
+      "gradient_accumulation_fusion": false,
+      "vocab_size": 151936,
+      "max_sequence_length": 40960,
+      "share_embeddings_and_output_weights": false,
+      "position_embedding_type": "rope",
+      "rotary_base": 1000000
+    },
+    "groups": {
+      "tp_members": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "dp_members": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "control_members": [
+        [
+          0,
+          4,
+          8,
+          12
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "source": "model.pg_collection; adapter-owned Gloo control groups"
+    },
+    "parameter_elements_by_dtype": {
+      "torch.bfloat16": 2047915008
+    },
+    "optimizer_dtypes": {
+      "main_grads_dtype": "torch.float32",
+      "main_params_dtype": "torch.float32",
+      "exp_avg_dtype": "torch.float32",
+      "exp_avg_sq_dtype": "torch.float32"
+    },
+    "torch_version": "2.11.0",
+    "torch_cuda_version": "12.9",
+    "megatron_core_version": "0.20.0+d113016bb",
+    "transformer_engine_version": "2.20.2",
+    "optimizer_class": "transformer_engine.pytorch.optimizers.fused_adam.FusedAdam",
+    "megatron_root": "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM",
+    "optimizer_uses_explicit_model_process_groups": true,
+    "optimizer_uses_mpu_gloo_groups": false,
+    "initialization": "random",
+    "seed": 20261001
+  },
+  "compute_reference_policy": null,
+  "variant": null,
+  "ablation_roles_observed": [],
+  "auto_requested": false,
+  "pipeline_depth_setting": null,
+  "runtime_counters": {},
+  "runtime_counters_scope": null,
+  "ablation_checks": {},
+  "slicing": {
+    "depth": 1,
+    "auto": false
+  },
+  "compression_scope": "backend-native supported operations; inspect per-role records",
+  "nccl_policy": {
+    "NCCL_ALGO": null,
+    "NCCL_PROTO": null,
+    "NCCL_NVLS_ENABLE": null
+  },
+  "scope_signature": []
+}

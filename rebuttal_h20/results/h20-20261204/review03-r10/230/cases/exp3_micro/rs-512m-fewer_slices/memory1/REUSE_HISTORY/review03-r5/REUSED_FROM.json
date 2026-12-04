@@ -1,0 +1,318 @@
+{
+  "source": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp3_micro/rs-512m-fewer_slices/memory1",
+  "reason": "unchanged successful random-input measurement or verified unchanged native execution path; no GPU repeat",
+  "files": [
+    {
+      "path": "case.json",
+      "sha256": "e832c6aa699c92cf4ec9a6b3bb060f91e5b26adcc2b2c74776faa315afff98ea"
+    },
+    {
+      "path": "exit-rank-10.json",
+      "sha256": "361719b58d2058ff586acecd15b91f9c078a9f67a8baed27bb17ca9d9a2ade67"
+    },
+    {
+      "path": "rank-11.json",
+      "sha256": "5a7abe3d9621f01a415cbd3d87c88aaf23e480d96187117bf6eddaa3b14f0f4d"
+    },
+    {
+      "path": "exit-rank-12.json",
+      "sha256": "48b7188aafccc361f3b90b0c4f917ab2477d678a7c69402f8ed3b41f12ecac00"
+    },
+    {
+      "path": "exit-rank-08.json",
+      "sha256": "7f8981ebfcd3675c17bf86b626c303eea5d77f11a804ec0915fe7ed8bbc8e857"
+    },
+    {
+      "path": "exit-rank-09.json",
+      "sha256": "c2864498119d4d0b44e3ec2814ecbef4e5f3ba738e12a03d3407f4dffd1bcc4f"
+    },
+    {
+      "path": "codec-13.toml",
+      "sha256": "60e097386618319d7f58728c57cfd8f914b4a127948fb8822197492b275e38b9"
+    },
+    {
+      "path": "ACTUAL_LAUNCH.json",
+      "sha256": "df7ce0f24d90c27da4a2e57439db8772859e42df8e243e00c0e17eae7576a9a4"
+    },
+    {
+      "path": "codec-8.toml",
+      "sha256": "60e097386618319d7f58728c57cfd8f914b4a127948fb8822197492b275e38b9"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.270883.log",
+      "sha256": "5dc53a7661eb66e6598045b4d6137c0a431ca55c7e1aa98c5c9f5e9b346f655d"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.270881.log",
+      "sha256": "7654e528baf1dcb368e9b56e61a9847d774075453c7b1fa543e50eef970f35b4"
+    },
+    {
+      "path": "stdout-rank-15.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "rank-15.json",
+      "sha256": "0a14931533fe127331fbb3accb8802e4be6e5b9e79b4d7e8626c29c27009caaf"
+    },
+    {
+      "path": "exit-rank-11.json",
+      "sha256": "bdeba142379f7f2041c4138e4be5c86fd039f91f402076f4706bb9ea953d5d74"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.270886.log",
+      "sha256": "167ccf068dc80dd0890555ee3eaed7556aa2c5df7fcfdaa7a3a3436d46110eb2"
+    },
+    {
+      "path": "stdout-rank-13.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.270887.log",
+      "sha256": "c1024c77770f7a330294b4c65dca35807dbf64f87d1087ff46ff9fc8c3a0070f"
+    },
+    {
+      "path": "codec-10.toml",
+      "sha256": "60e097386618319d7f58728c57cfd8f914b4a127948fb8822197492b275e38b9"
+    },
+    {
+      "path": "stdout-rank-08.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "rank-14.json",
+      "sha256": "ab43cd0dab1b5914635137988b8508ce17aaa2eeea217d33e37342dc8fe1bf86"
+    },
+    {
+      "path": "rank-12.json",
+      "sha256": "3e462b81d1fbaf37494ecfd70c94059523c8e31a8acd9ad0c3f695f5dc099b9d"
+    },
+    {
+      "path": "LOCAL_EXIT.json",
+      "sha256": "0195e7872831985a239e25ec1097ebf178abefc563839150384f25ef6dc9d3be"
+    },
+    {
+      "path": "stdout-rank-10.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.270882.log",
+      "sha256": "87139eda169e15851cd1ff5439c5c0c6c80b0ff6b298a0625cf8393c5e54652d"
+    },
+    {
+      "path": "stdout-rank-14.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "stdout-rank-11.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "rank-09.json",
+      "sha256": "d93eaa8ea8ecbe4826c68d6e8a59ac579f8d40993ef8405a87c97d60e15083c9"
+    },
+    {
+      "path": "stdout-rank-12.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "exit-rank-14.json",
+      "sha256": "b823cad2ae9e35367e068bc7734544f28a4549b4227a4d5deb879905ae6728cc"
+    },
+    {
+      "path": "launcher-1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "d87b0689f70ed12a9873018f0d3a730499d458f46b3d76aaae0b2b5d876d99a8"
+    },
+    {
+      "path": "rank-08.json",
+      "sha256": "b863ab821d89bff242256ee0201514b2df259f04b80f439dc1d1676dc0a0cfbc"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.270880.log",
+      "sha256": "97c40909b07fc1f1fc9422f906ee07130fa7ed1c38e3ef09bb670aaea8bd8f99"
+    },
+    {
+      "path": "codec-15.toml",
+      "sha256": "60e097386618319d7f58728c57cfd8f914b4a127948fb8822197492b275e38b9"
+    },
+    {
+      "path": "exit-rank-13.json",
+      "sha256": "8e71ec6455a60f29160abe2c82932b537dad162bdda4a7cb8b2bfd91359df7d7"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.270885.log",
+      "sha256": "3054538478e7f8ca725f77bdc94448981fcc8b57aa241d21b1f47b5dceedef8a"
+    },
+    {
+      "path": "codec-9.toml",
+      "sha256": "60e097386618319d7f58728c57cfd8f914b4a127948fb8822197492b275e38b9"
+    },
+    {
+      "path": "codec-11.toml",
+      "sha256": "60e097386618319d7f58728c57cfd8f914b4a127948fb8822197492b275e38b9"
+    },
+    {
+      "path": "rank-13.json",
+      "sha256": "144a7fc412808d1b497d1ead395d5d7927f861d1f65dafd436063bce971e7d97"
+    },
+    {
+      "path": "exit-rank-15.json",
+      "sha256": "20a0e51b110e9be3e2ac3fff61c69b15e0be49eb845274b7a547c2d5e41d2c80"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.270884.log",
+      "sha256": "f864be0e77c478a2546750788fd1e5c3ee9456bd33a8460222155e88fc7957f6"
+    },
+    {
+      "path": "codec-14.toml",
+      "sha256": "60e097386618319d7f58728c57cfd8f914b4a127948fb8822197492b275e38b9"
+    },
+    {
+      "path": "rank-10.json",
+      "sha256": "81fcd3c8df989ca1886ba9640d04dcc3e98ca398052879105c25fb1cbdfdbe5b"
+    },
+    {
+      "path": "codec-12.toml",
+      "sha256": "60e097386618319d7f58728c57cfd8f914b4a127948fb8822197492b275e38b9"
+    },
+    {
+      "path": "CHILD_PROCESS.json",
+      "sha256": "1e52d7abd44a8b137bdb864b25ab55087b8e735dde3800f654a891b1a90fe84f"
+    },
+    {
+      "path": "stdout-rank-09.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "prior_reuse_receipt": null,
+  "source_execution_path_proof": {
+    "file": "scripts/runtime_config.py",
+    "candidate_sha256": "b75c7f3f187e557a1603b2495023440baa6d3cec9cdab387cfde4765f9fa44d9",
+    "reuse": {
+      "unchanged_execution_paths": [
+        "exp1a/concurrent-L0P0/memory1",
+        "exp1a/concurrent-L0P1/memory1",
+        "exp1a/concurrent-L1P0/memory1",
+        "exp1a/concurrent-L1P1/memory1",
+        "exp1a/concurrent-L1P1_cap/memory1",
+        "exp1a/sequential-L0P0/memory1",
+        "exp1a/sequential-L0P1/memory1",
+        "exp1a/sequential-L1P0/memory1",
+        "exp1a/sequential-L1P1/memory1",
+        "exp1a/sequential-L1P1_cap/memory1",
+        "exp1b/L0P0/memory1",
+        "exp1b/L1P0/memory1",
+        "exp1b/L1P1/memory1",
+        "exp2/ncclz/memory1",
+        "exp2/old/memory1",
+        "exp2/raw/memory1",
+        "exp2/runtime/dual_nvml",
+        "exp2/uccl/memory1",
+        "exp2/zip/memory1",
+        "exp2_controlled/ncclz/memory1",
+        "exp2_controlled/old/memory1",
+        "exp2_controlled/runtime/memory1",
+        "exp2_dynamic/shape-budget-cache/memory1",
+        "exp3_micro/ar-1024m-fewer_slices/memory1",
+        "exp3_micro/ar-1024m-lower_memory/memory1",
+        "exp3_micro/ar-2048m-fewer_slices/memory1",
+        "exp3_micro/ar-2048m-lower_memory/memory1",
+        "exp3_micro/ar-512m-fewer_slices/memory1",
+        "exp3_micro/ar-512m-lower_memory/memory1",
+        "exp3_micro/rs-1024m-fewer_slices/memory1",
+        "exp3_micro/rs-1024m-lower_memory/memory1",
+        "exp3_micro/rs-2048m-fewer_slices/memory1",
+        "exp3_micro/rs-2048m-lower_memory/memory1",
+        "exp3_micro/rs-512m-fewer_slices/memory1",
+        "exp3_micro/rs-512m-lower_memory/memory1",
+        "exp3_training/lower_memory/memory1",
+        "exp4a_chain/2n-c3-runtime/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k4/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k8/memory1",
+        "exp4a_single/2n-ar-2048m-raw/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k4/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k8/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k4/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k8/memory1"
+      ]
+    },
+    "proof_type": "old micro-only operation codec-list initialization; no prior successful old micro case, both old training paths independent",
+    "original_record": {
+      "status": "ready_local_cpu_contract_pass_gpu_confirmation_pending",
+      "created_utc": "2026-12-03T22:42:40.538457+00:00",
+      "deployment_anchor": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/candidate/scripts/runtime_config.py",
+      "candidate_sha256": "b75c7f3f187e557a1603b2495023440baa6d3cec9cdab387cfde4765f9fa44d9",
+      "before_sha256": "18ba6b942a9432712eba785e5ea7e29a9506623e5e96ec6bcdd65caea3d0606f",
+      "files": [
+        {
+          "path": "scripts/runtime_config.py",
+          "candidate": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/candidate/scripts/runtime_config.py",
+          "candidate_sha256": "b75c7f3f187e557a1603b2495023440baa6d3cec9cdab387cfde4765f9fa44d9",
+          "before_sha256": "18ba6b942a9432712eba785e5ea7e29a9506623e5e96ec6bcdd65caea3d0606f"
+        }
+      ],
+      "patch": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/LEGACY_MICRO_CODEC_LISTS.patch",
+      "patch_sha256": "54975526869f3aca0322a00026b12932dcb1915e7f44b489b3857f27efdeda3c",
+      "scope": "only six task-process environment keys for old micro codec initialization; no installed environment/native/GPU/source mutation",
+      "evidence": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/FAILURE_EVIDENCE.json",
+      "source_evidence": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/SOURCE_EVIDENCE.json",
+      "cpu_contract": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/CPU_CONTRACT_VERIFIED.json",
+      "library_evidence": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/LIBRARY_IDENTITY_AND_DEPENDENCIES.json",
+      "reuse": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/REUSE_SUCCESSFUL_CONFIGS.json",
+      "reuse_case_paths": [
+        "exp1a/concurrent-L0P0/memory1",
+        "exp1a/concurrent-L0P1/memory1",
+        "exp1a/concurrent-L1P0/memory1",
+        "exp1a/concurrent-L1P1/memory1",
+        "exp1a/concurrent-L1P1_cap/memory1",
+        "exp1a/sequential-L0P0/memory1",
+        "exp1a/sequential-L0P1/memory1",
+        "exp1a/sequential-L1P0/memory1",
+        "exp1a/sequential-L1P1/memory1",
+        "exp1a/sequential-L1P1_cap/memory1",
+        "exp1b/L0P0/memory1",
+        "exp1b/L1P0/memory1",
+        "exp1b/L1P1/memory1",
+        "exp2/ncclz/memory1",
+        "exp2/old/memory1",
+        "exp2/raw/memory1",
+        "exp2/runtime/dual_nvml",
+        "exp2/uccl/memory1",
+        "exp2/zip/memory1",
+        "exp2_controlled/ncclz/memory1",
+        "exp2_controlled/old/memory1",
+        "exp2_controlled/runtime/memory1",
+        "exp2_dynamic/shape-budget-cache/memory1",
+        "exp3_micro/ar-1024m-fewer_slices/memory1",
+        "exp3_micro/ar-1024m-lower_memory/memory1",
+        "exp3_micro/ar-2048m-fewer_slices/memory1",
+        "exp3_micro/ar-2048m-lower_memory/memory1",
+        "exp3_micro/ar-512m-fewer_slices/memory1",
+        "exp3_micro/ar-512m-lower_memory/memory1",
+        "exp3_micro/rs-1024m-fewer_slices/memory1",
+        "exp3_micro/rs-1024m-lower_memory/memory1",
+        "exp3_micro/rs-2048m-fewer_slices/memory1",
+        "exp3_micro/rs-2048m-lower_memory/memory1",
+        "exp3_micro/rs-512m-fewer_slices/memory1",
+        "exp3_micro/rs-512m-lower_memory/memory1",
+        "exp3_training/lower_memory/memory1",
+        "exp4a_chain/2n-c3-runtime/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k4/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k8/memory1",
+        "exp4a_single/2n-ar-2048m-raw/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k4/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k8/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k4/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k8/memory1"
+      ],
+      "gpu_confirmation": "only original failed C3 2GiB FP32 5 warmup + 20 measured; same sampled numerical threshold; all real rank exits0",
+      "native_rebuild_required": false,
+      "gpu_recovery_confirmed": false
+    },
+    "original_record_sha256": "4bc16069bc4c006f44575d9cefe93902f61bb3050bf07f9c71ea00fd531a9c07",
+    "gpu_recovery_confirmed": false
+  }
+}

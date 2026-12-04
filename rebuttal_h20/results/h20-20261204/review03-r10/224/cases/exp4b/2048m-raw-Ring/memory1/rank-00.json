@@ -1,0 +1,101 @@
+{
+  "rank": 0,
+  "world": 16,
+  "method": "raw",
+  "op": "ar",
+  "codec": "sdp4bit",
+  "pool_mode": null,
+  "nccl_version": 22803,
+  "bytes_per_rank_per_iter": 2147483648,
+  "warmup": 5,
+  "rows": [
+    {
+      "seconds": 0.02166024222970009
+    },
+    {
+      "seconds": 0.021816267166286707
+    },
+    {
+      "seconds": 0.021692896727472544
+    },
+    {
+      "seconds": 0.02173322904855013
+    },
+    {
+      "seconds": 0.0217116829007864
+    },
+    {
+      "seconds": 0.021656034979969263
+    },
+    {
+      "seconds": 0.022653584834188223
+    },
+    {
+      "seconds": 0.02197094587609172
+    },
+    {
+      "seconds": 0.021640660241246223
+    },
+    {
+      "seconds": 0.022800953593105078
+    },
+    {
+      "seconds": 0.027498668991029263
+    },
+    {
+      "seconds": 0.02169601572677493
+    },
+    {
+      "seconds": 0.02271290821954608
+    },
+    {
+      "seconds": 0.02187020657584071
+    },
+    {
+      "seconds": 0.02172769559547305
+    },
+    {
+      "seconds": 0.021628885064274073
+    },
+    {
+      "seconds": 0.021775899920612574
+    },
+    {
+      "seconds": 0.02165372110903263
+    },
+    {
+      "seconds": 0.021699182223528624
+    },
+    {
+      "seconds": 0.02171708783134818
+    }
+  ],
+  "before": {},
+  "after": {},
+  "nvml": {
+    "1": {
+      "peak_bytes": 5534842880,
+      "samples": 877,
+      "target_interval_ms": 1,
+      "duration_s": 0.951277886,
+      "max_gap_ms": 10.56028,
+      "periodic_samples": 875,
+      "endpoint_samples": 2
+    }
+  },
+  "base_used_bytes": 5316739072,
+  "sampled_numerical_checks": [
+    {
+      "op": "ar",
+      "lane": 0,
+      "elements": 536870912,
+      "sampled_elements": 8192,
+      "relative_l2": 1.0384383841710587e-07,
+      "tolerance": 1e-05
+    }
+  ],
+  "compression_scope": "native collective entry",
+  "variant": null,
+  "execution": "concurrent",
+  "input_distribution": "FP32 normal(0,1), generator seed 20261001 + communicator rank"
+}

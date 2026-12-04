@@ -1,0 +1,30 @@
+{
+  "rank": 2,
+  "pid": 147811,
+  "parent_pid": 147803,
+  "returncode": 0,
+  "started_unix": 1796336708.695742,
+  "ended_unix": 1796336719.131888,
+  "argv": [
+    "/home/shared/moccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/shared/moccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp4a_single/2n-ar-2048m-sdp4bit-k4/memory1",
+    "--method",
+    "runtime",
+    "--codec",
+    "sdp4bit",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "ar",
+    "--bytes",
+    "2147483648",
+    "--depth",
+    "4",
+    "--execution",
+    "concurrent"
+  ]
+}

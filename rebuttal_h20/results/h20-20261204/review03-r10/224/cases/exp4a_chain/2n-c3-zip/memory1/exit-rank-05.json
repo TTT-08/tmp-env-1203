@@ -1,0 +1,30 @@
+{
+  "rank": 5,
+  "pid": 152793,
+  "parent_pid": 152785,
+  "returncode": 0,
+  "started_unix": 1796339324.6735888,
+  "ended_unix": 1796339335.380374,
+  "argv": [
+    "/home/shared/moccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/shared/moccl/tmp-env-h20-20261203/rebuttal-results/review03-r7/exp4a_chain/2n-c3-zip/memory1",
+    "--method",
+    "zip",
+    "--codec",
+    "sdp4bit",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "c3",
+    "--bytes",
+    "2147483648",
+    "--depth",
+    "1",
+    "--execution",
+    "concurrent"
+  ]
+}

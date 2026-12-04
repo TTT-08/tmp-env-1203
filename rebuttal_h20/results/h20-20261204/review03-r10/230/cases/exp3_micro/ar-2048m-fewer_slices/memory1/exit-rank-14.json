@@ -1,0 +1,31 @@
+{
+  "rank": 14,
+  "pid": 270533,
+  "parent_pid": 270525,
+  "returncode": 0,
+  "started_unix": 1796336189.6425233,
+  "ended_unix": 1796336208.3623626,
+  "argv": [
+    "/home/local/coccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp3_micro/ar-2048m-fewer_slices/memory1",
+    "--method",
+    "runtime",
+    "--codec",
+    "sdp4bit",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "ar",
+    "--bytes",
+    "2147483648",
+    "--depth",
+    "1",
+    "--auto",
+    "--execution",
+    "concurrent"
+  ]
+}

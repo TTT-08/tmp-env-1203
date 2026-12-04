@@ -1,0 +1,83 @@
+{
+  "node": "230",
+  "argv": [
+    "bash",
+    "/home/local/coccl/tmp-env-h20-20261203/repo/scripts/launch.sh",
+    "/home/local/coccl/tmp-env-h20-20261203/rank_worker.py",
+    "/home/local/coccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r10/exp4a_chain/2n-c3-old/memory1",
+    "--method",
+    "old",
+    "--codec",
+    "sdp4bit",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "c3",
+    "--bytes",
+    "2147483648",
+    "--depth",
+    "1",
+    "--execution",
+    "concurrent"
+  ],
+  "selected_environment": {
+    "PYTHON": "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/bin/python",
+    "MEGATRON_ROOT": "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/workspace/moccl/Megatron-LM",
+    "CUDA_HOME": "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/opt/conda/envs/ctk",
+    "LD_PRELOAD": "/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/libstdc++.so.6:/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/task38/ncclep030_smoke_20261103/nccl-install-r2/lib/libnccl.so.2:/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/libcudnn.so.9",
+    "LD_LIBRARY_PATH": "/home/local/coccl/tmp-env-h20-20261203/repo/build/coccl_baseline/obj/device/compress/zfp/build/lib:/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/task38/ncclep030_smoke_20261103/nccl-install-r2/lib:/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib/python3.12/site-packages/transformer_engine/wheel_lib:/home/shared/moccl/task38/migration-2_9-to-224-20261125/snapshot/home/shared/moccl/envs/mep-ncclep030/lib",
+    "MOCK_DATA": "1",
+    "NCCL_ALGO": null,
+    "NCCL_PROTO": null,
+    "NCCL_NVLS_ENABLE": null,
+    "NCCL_SOCKET_IFNAME": "eth0",
+    "NCCL_IB_HCA": "mlx5_bond_0:1,mlx5_bond_1:1,mlx5_bond_2:1,mlx5_bond_3:1",
+    "NCCL_IB_GID_INDEX": "3",
+    "GLOO_SOCKET_IFNAME": "eth0",
+    "MASTER_ADDR": "10.13.3.224",
+    "MASTER_PORT": "32747"
+  },
+  "source_manifest": {
+    "path": "/home/local/coccl/tmp-env-h20-20261203/source-revisions/rebuttal/c6ffe9ce6d1294d2cc482c2ba4f75d6d85c4512584fa54588b1ccd10625bf5ba/CODE_MANIFEST.json",
+    "sha256": "c6ffe9ce6d1294d2cc482c2ba4f75d6d85c4512584fa54588b1ccd10625bf5ba"
+  },
+  "legacy_plugin": {
+    "path": "/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-r3/obj/device/compress/libcompress/libsdp4bit.so",
+    "sha256": "4ca66b229432cad4f92394c6efba87055288792b8cc9248686e2220509cfb5c0",
+    "binding": {
+      "directory_relative": "candidate-builds/legacy-fp32-r3/obj/device/compress/libcompress",
+      "sha256": "4ca66b229432cad4f92394c6efba87055288792b8cc9248686e2220509cfb5c0",
+      "local_source_index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-c3-fix/ag-numerical-r3/AUXILIARY_NATIVE_INDEX.json",
+      "original_plugin_sha256": "63c2b6ffa25323cb10d8c699c3ec4bb031e2544757760fe66eaab4bac7f26c30",
+      "header_sha256": "33ffdedd016983d3391856fb591860bf141fe991ab0c1ec22f6318b713cef80e",
+      "only_cases": [
+        "exp4a_chain/1n-c3-old/memory1",
+        "exp4a_chain/2n-c3-old/memory1"
+      ]
+    },
+    "scope": "explicit failed legacy case only; previously successful old training retains its original plugin"
+  },
+  "legacy_host_library": {
+    "path": "/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-ag-alias-r4/lib/libnccl.so.2.31.2",
+    "sha256": "eea5e112bc5066d416b19448645118effcbf628a488998ca57fef84acec7e8d6",
+    "binding": {
+      "library_relative": "candidate-builds/legacy-ag-alias-r4/lib/libnccl.so.2.31.2",
+      "build_relative": "candidate-builds/legacy-ag-alias-r4",
+      "sha256": "eea5e112bc5066d416b19448645118effcbf628a488998ca57fef84acec7e8d6",
+      "original_library_sha256": "5b40225b33d52f791a38f77c35102af93da7beba9e1aad5e9493edc110a99efb",
+      "wrapper_sha256": "1322a0cdf7986f33d3ca159e5f3d30c7477cc1dd58eda314454bd3c76ed1e221",
+      "local_source_index": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/legacy-c3-fix/ag-alias-r4/AUXILIARY_NATIVE_INDEX.json",
+      "only_cases": [
+        "exp4a_chain/1n-c3-old/memory1",
+        "exp4a_chain/2n-c3-old/memory1"
+      ]
+    },
+    "scope": "only old C3; one host wrapper repair, original CUDA objects and plugins unchanged"
+  },
+  "started": 1796346281.960296
+}

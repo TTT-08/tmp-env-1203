@@ -1,0 +1,31 @@
+{
+  "rank": 10,
+  "pid": 271459,
+  "parent_pid": 271451,
+  "returncode": 0,
+  "started_unix": 1796336314.8288145,
+  "ended_unix": 1796336337.9050102,
+  "argv": [
+    "/home/local/coccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp3_micro/rs-1024m-lower_memory/memory1",
+    "--method",
+    "runtime",
+    "--codec",
+    "sdp4bit",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "rs",
+    "--bytes",
+    "1073741824",
+    "--depth",
+    "1",
+    "--auto",
+    "--execution",
+    "concurrent"
+  ]
+}

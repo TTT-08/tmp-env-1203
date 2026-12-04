@@ -1,0 +1,33 @@
+{
+  "group": "exp1a",
+  "name": "sequential-L1P1_cap",
+  "method": "runtime",
+  "nodes": 2,
+  "op": "concurrent",
+  "size": 2147483648,
+  "codec": "sdp4bit",
+  "depth": 4,
+  "auto": false,
+  "modes": [
+    "memory1"
+  ],
+  "pool_mode": null,
+  "policy": null,
+  "algorithm": null,
+  "model": null,
+  "sequence": null,
+  "tp": 4,
+  "warmup": 5,
+  "iterations": 20,
+  "repeat": null,
+  "controlled": false,
+  "shapes": [],
+  "environment": {},
+  "variant": "L1P1_cap",
+  "execution": "sequential",
+  "initialization": "random",
+  "mock_data": "1",
+  "mode": "memory1",
+  "profile": "quick",
+  "matrix": "sdp-main-r23-three-3w3m-v1"
+}

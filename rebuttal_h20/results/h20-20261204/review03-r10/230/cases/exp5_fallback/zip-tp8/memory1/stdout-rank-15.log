@@ -1,0 +1,77 @@
+PROGRESS training_entry
+WARNING: one_logger package is required to enable e2e metrics tracking. please go to https://confluence.nvidia.com/display/MLWFO/Package+Repositories for details to install it
+WARNING:megatron.training.kernel_warmup:This PyTorch build lacks empty_host_cache; pinned cache may remain
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    startup-program-entry-spread ...................: (17.75, 674.15)
+    startup-library-setup ..........................: (9.10, 11.83)
+    startup-program-setup ..........................: (1131.69, 1275.61)
+    startup-in-process-setup .......................: (0.01, 0.04)
+    startup-in-job-setup ...........................: (67.25, 72.26)
+    startup-initialize-megatron ....................: (4869.20, 5561.58)
+    startup-set-jit-fusion-options .................: (4934.41, 6403.99)
+    all-reduce-start-timestamps-tensor .............: (2.54, 1472.69)
+    startup-megatron-init-local ....................: (11344.65, 12036.39)
+    startup-megatron-init-global ...................: (13235.62, 13236.46)
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    model-and-optimizer-setup ......................: (558.58, 560.27)
+    train/valid/test-data-iterators-setup ..........: (13.03, 70.37)
+PROGRESS {"rank": 15, "step": 0, "seq": 11264, "seconds": 111.60660830885172, "phase": "warmup", "loss": {"lm loss": 12.725805282592773}, "torch_peak_allocated": 29122336256, "torch_peak_reserved": 30268194816, "device_used_snapshot": 38868811776, "torch_allocated_snapshot": 12501851648, "torch_reserved_snapshot": 30268194816, "non_torch_used_snapshot": 8600616960, "ag_calls": 0, "train_step": {"skipped_iter": 0, "should_checkpoint": false, "should_exit": false, "exit_code": 0, "grad_norm": 29.647350311279297, "num_zeros_in_grad": null, "max_attention_logit": 0, "samples_seen_in_iteration": 128}, "communication_contexts": [], "runtime_stats": {}}
+ [2026-12-04 08:39:52.021864] iteration        1/       6 | consumed samples:          128 | elapsed time per iteration (ms): 111644.7 | throughput per GPU (TFLOP/s/GPU): 44.7 | learning rate: 9.397114E-06 | global batch size:   128 | lm loss: 1.272581E+01 | loss scale: 1.0 | grad norm: 29.647 | number of skipped iterations:   0 | number of nan iterations:   0 |
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    forward-backward ...............................: (102901.46, 102960.87)
+    embedding-grads-all-reduce .....................: (0.02, 0.03)
+    all-grads-sync .................................: (2259.40, 2847.86)
+    optimizer-copy-to-main-grad ....................: (0.82, 1.48)
+    optimizer-inner-step ...........................: (10.82, 12.97)
+    optimizer-copy-main-to-model-params ............: (1.49, 2.75)
+    optimizer ......................................: (4173.83, 4175.17)
+PROGRESS {"rank": 15, "step": 1, "seq": 11264, "seconds": 108.59732037037611, "phase": "warmup", "loss": {"lm loss": 6.859212875366211}, "torch_peak_allocated": 33168776192, "torch_peak_reserved": 35882270720, "device_used_snapshot": 46657634304, "torch_allocated_snapshot": 12501855232, "torch_reserved_snapshot": 35882270720, "non_torch_used_snapshot": 10775363584, "ag_calls": 25, "train_step": {"skipped_iter": 0, "should_checkpoint": false, "should_exit": false, "exit_code": 0, "grad_norm": 27.249065399169922, "num_zeros_in_grad": null, "max_attention_logit": 0, "samples_seen_in_iteration": 128}, "communication_contexts": [], "runtime_stats": {}}
+ [2026-12-04 08:41:40.622584] iteration        2/       6 | consumed samples:          256 | elapsed time per iteration (ms): 108600.7 | throughput per GPU (TFLOP/s/GPU): 45.9 | learning rate: 7.750000E-06 | global batch size:   128 | lm loss: 6.859213E+00 | loss scale: 1.0 | grad norm: 27.249 | number of skipped iterations:   0 | number of nan iterations:   0 |
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    forward-backward ...............................: (108579.35, 108579.87)
+    embedding-grads-all-reduce .....................: (0.02, 0.02)
+    all-grads-sync .................................: (0.20, 0.39)
+    optimizer-copy-to-main-grad ....................: (0.64, 1.47)
+    optimizer-inner-step ...........................: (5.59, 6.04)
+    optimizer-copy-main-to-model-params ............: (1.37, 2.58)
+    optimizer ......................................: (12.89, 14.11)
+PROGRESS {"rank": 15, "step": 2, "seq": 11264, "seconds": 83.75449588149786, "phase": "warmup", "loss": {"lm loss": 2.9589898586273193}, "torch_peak_allocated": 33168776192, "torch_peak_reserved": 35882270720, "device_used_snapshot": 46657634304, "torch_allocated_snapshot": 12501855232, "torch_reserved_snapshot": 35882270720, "non_torch_used_snapshot": 10775363584, "ag_calls": 50, "train_step": {"skipped_iter": 0, "should_checkpoint": false, "should_exit": false, "exit_code": 0, "grad_norm": 14.080538749694824, "num_zeros_in_grad": null, "max_attention_logit": 0, "samples_seen_in_iteration": 128}, "communication_contexts": [], "runtime_stats": {}}
+ [2026-12-04 08:43:04.382534] iteration        3/       6 | consumed samples:          384 | elapsed time per iteration (ms): 83759.9 | throughput per GPU (TFLOP/s/GPU): 59.6 | learning rate: 5.500000E-06 | global batch size:   128 | lm loss: 2.958990E+00 | loss scale: 1.0 | grad norm: 14.081 | number of skipped iterations:   0 | number of nan iterations:   0 |
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    forward-backward ...............................: (83736.82, 83737.58)
+    embedding-grads-all-reduce .....................: (0.02, 0.02)
+    all-grads-sync .................................: (0.22, 0.37)
+    optimizer-copy-to-main-grad ....................: (0.75, 1.23)
+    optimizer-inner-step ...........................: (5.67, 5.96)
+    optimizer-copy-main-to-model-params ............: (1.41, 2.42)
+    optimizer ......................................: (12.67, 13.68)
+PROGRESS {"rank": 15, "step": 3, "seq": 11264, "seconds": 84.68538441509008, "phase": "measure", "loss": {"lm loss": 1.687782645225525}, "torch_peak_allocated": 33168776192, "torch_peak_reserved": 35882270720, "device_used_snapshot": 46657634304, "torch_allocated_snapshot": 12501855232, "torch_reserved_snapshot": 35882270720, "non_torch_used_snapshot": 10775363584, "ag_calls": 75, "train_step": {"skipped_iter": 0, "should_checkpoint": false, "should_exit": false, "exit_code": 0, "grad_norm": 6.412688732147217, "num_zeros_in_grad": null, "max_attention_logit": 0, "samples_seen_in_iteration": 128}, "communication_contexts": [], "runtime_stats": {}}
+ [2026-12-04 08:44:29.070685] iteration        4/       6 | consumed samples:          512 | elapsed time per iteration (ms): 84688.1 | throughput per GPU (TFLOP/s/GPU): 58.9 | learning rate: 3.250000E-06 | global batch size:   128 | lm loss: 1.687783E+00 | loss scale: 1.0 | grad norm: 6.413 | number of skipped iterations:   0 | number of nan iterations:   0 |
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    forward-backward ...............................: (84667.04, 84667.65)
+    embedding-grads-all-reduce .....................: (0.02, 0.02)
+    all-grads-sync .................................: (0.21, 0.41)
+    optimizer-copy-to-main-grad ....................: (0.74, 1.49)
+    optimizer-inner-step ...........................: (5.62, 6.25)
+    optimizer-copy-main-to-model-params ............: (1.41, 2.47)
+    optimizer ......................................: (13.52, 14.59)
+PROGRESS {"rank": 15, "step": 4, "seq": 11264, "seconds": 84.34165205806494, "phase": "measure", "loss": {"lm loss": 1.2849589586257935}, "torch_peak_allocated": 33168776192, "torch_peak_reserved": 35882270720, "device_used_snapshot": 46657634304, "torch_allocated_snapshot": 12501855232, "torch_reserved_snapshot": 35882270720, "non_torch_used_snapshot": 10775363584, "ag_calls": 100, "train_step": {"skipped_iter": 0, "should_checkpoint": false, "should_exit": false, "exit_code": 0, "grad_norm": 4.393278121948242, "num_zeros_in_grad": null, "max_attention_logit": 0, "samples_seen_in_iteration": 128}, "communication_contexts": [], "runtime_stats": {}}
+ [2026-12-04 08:45:53.415222] iteration        5/       6 | consumed samples:          640 | elapsed time per iteration (ms): 84344.4 | throughput per GPU (TFLOP/s/GPU): 59.2 | learning rate: 1.602886E-06 | global batch size:   128 | lm loss: 1.284959E+00 | loss scale: 1.0 | grad norm: 4.393 | number of skipped iterations:   0 | number of nan iterations:   0 |
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    forward-backward ...............................: (84323.68, 84324.40)
+    embedding-grads-all-reduce .....................: (0.02, 0.03)
+    all-grads-sync .................................: (0.22, 0.36)
+    optimizer-copy-to-main-grad ....................: (0.74, 1.37)
+    optimizer-inner-step ...........................: (5.65, 6.08)
+    optimizer-copy-main-to-model-params ............: (1.37, 2.49)
+    optimizer ......................................: (13.11, 14.23)
+PROGRESS {"rank": 15, "step": 5, "seq": 11264, "seconds": 84.81756561994553, "phase": "measure", "loss": {"lm loss": 1.1200741529464722}, "torch_peak_allocated": 33168776192, "torch_peak_reserved": 35882270720, "device_used_snapshot": 46657634304, "torch_allocated_snapshot": 12501855232, "torch_reserved_snapshot": 35882270720, "non_torch_used_snapshot": 10775363584, "ag_calls": 125, "train_step": {"skipped_iter": 0, "should_checkpoint": false, "should_exit": false, "exit_code": 0, "grad_norm": 3.590657949447632, "num_zeros_in_grad": null, "max_attention_logit": 0, "samples_seen_in_iteration": 128}, "communication_contexts": [], "runtime_stats": {}}
+ [2026-12-04 08:47:18.236404] iteration        6/       6 | consumed samples:          768 | elapsed time per iteration (ms): 84821.1 | throughput per GPU (TFLOP/s/GPU): 58.8 | learning rate: 1.000000E-06 | global batch size:   128 | lm loss: 1.120074E+00 | loss scale: 1.0 | grad norm: 3.591 | number of skipped iterations:   0 | number of nan iterations:   0 |
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    forward-backward ...............................: (84799.82, 84800.54)
+    embedding-grads-all-reduce .....................: (0.02, 0.05)
+    all-grads-sync .................................: (0.22, 0.39)
+    optimizer-copy-to-main-grad ....................: (0.73, 1.34)
+    optimizer-inner-step ...........................: (5.66, 6.15)
+    optimizer-copy-main-to-model-params ............: (1.37, 2.55)
+    optimizer ......................................: (12.87, 14.07)

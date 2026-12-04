@@ -1,0 +1,125 @@
+{
+  "rank": 5,
+  "world": 8,
+  "method": "old",
+  "op": "c3",
+  "codec": "sdp4bit",
+  "pool_mode": null,
+  "nccl_version": 23102,
+  "bytes_per_rank_per_iter": 6710886400,
+  "warmup": 5,
+  "rows": [
+    {
+      "seconds": 0.10693324590101838
+    },
+    {
+      "seconds": 0.1068805786781013
+    },
+    {
+      "seconds": 0.10703090392053127
+    },
+    {
+      "seconds": 0.10689412616193295
+    },
+    {
+      "seconds": 0.106963902246207
+    },
+    {
+      "seconds": 0.1067692250944674
+    },
+    {
+      "seconds": 0.10708290664479136
+    },
+    {
+      "seconds": 0.10694360733032227
+    },
+    {
+      "seconds": 0.10681080492213368
+    },
+    {
+      "seconds": 0.10693307593464851
+    },
+    {
+      "seconds": 0.10690347058698535
+    },
+    {
+      "seconds": 0.10700708022341132
+    },
+    {
+      "seconds": 0.1067455061711371
+    },
+    {
+      "seconds": 0.1070383321493864
+    },
+    {
+      "seconds": 0.10690597398206592
+    },
+    {
+      "seconds": 0.1068090908229351
+    },
+    {
+      "seconds": 0.10694563901051879
+    },
+    {
+      "seconds": 0.10670174891129136
+    },
+    {
+      "seconds": 0.10688308626413345
+    },
+    {
+      "seconds": 0.10675247758626938
+    }
+  ],
+  "before": {},
+  "after": {},
+  "nvml": {
+    "1": {
+      "peak_bytes": 23574544384,
+      "samples": 9102,
+      "target_interval_ms": 1,
+      "duration_s": 13.807571323,
+      "max_gap_ms": 82.106024,
+      "periodic_samples": 9100,
+      "endpoint_samples": 2
+    }
+  },
+  "base_used_bytes": 10081468416,
+  "sampled_numerical_checks": [
+    {
+      "op": "rs",
+      "lane": 0,
+      "elements": 67108864,
+      "sampled_elements": 8192,
+      "relative_l2": 0.19259250164031982,
+      "tolerance": 0.35
+    },
+    {
+      "op": "ag",
+      "lane": 0,
+      "elements": 536870912,
+      "sampled_elements": 8192,
+      "relative_l2": 0.13549116253852844,
+      "tolerance": 0.35
+    },
+    {
+      "op": "ar",
+      "lane": 0,
+      "elements": 536870912,
+      "sampled_elements": 8192,
+      "relative_l2": 0.13325048983097076,
+      "tolerance": 0.35
+    },
+    {
+      "op": "a2a",
+      "lane": 0,
+      "elements": 536870912,
+      "sampled_elements": 8192,
+      "relative_l2": 0.13207785785198212,
+      "tolerance": 0.35
+    }
+  ],
+  "compression_scope": "native collective entry",
+  "variant": null,
+  "execution": "concurrent",
+  "input_distribution": "FP32 normal(0,1), generator seed 20261001 + communicator rank"
+}

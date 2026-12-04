@@ -1,0 +1,31 @@
+gpulingjun010013003224:153843:153843 [2] NCCL INFO cudaDriverVersion 12080
+gpulingjun010013003224:153843:153843 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+gpulingjun010013003224:153843:153843 [2] NCCL INFO Bootstrap: Using eth0:10.13.3.224<0>
+gpulingjun010013003224:153843:153843 [2] NCCL INFO NCCL version 2.28.3+cuda12.8
+gpulingjun010013003224:153843:153843 [2] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+gpulingjun010013003224:153843:153843 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+gpulingjun010013003224:153843:153843 [2] NCCL INFO NCCL_IB_HCA set to mlx5_bond_0:1,mlx5_bond_1:1,mlx5_bond_2:1,mlx5_bond_3:1
+gpulingjun010013003224:153843:153843 [2] NCCL INFO NET/IB : Using [0]mlx5_bond_0:1/RoCE [1]mlx5_bond_1:1/RoCE [2]mlx5_bond_2:1/RoCE [3]mlx5_bond_3:1/RoCE [RO]; OOB eth0:10.13.3.224<0>
+gpulingjun010013003224:153843:153843 [2] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:153843:153843 [2] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:153843:153843 [2] NCCL INFO Using network IB
+gpulingjun010013003224:153843:153843 [2] NCCL INFO ncclCommInitRank comm 0x562241162850 rank 2 nranks 8 cudaDev 2 nvmlDev 2 busId a2000 commId 0xcc6fe6aff7f55d39 - Init START
+gpulingjun010013003224:153843:153843 [2] NCCL INFO RAS client listening socket at ::1<28028>
+gpulingjun010013003224:153843:153843 [2] NCCL INFO Bootstrap timings total 0.191857 (create 0.000030, send 0.000081, recv 0.000077, ring 0.027584, delay 0.000000)
+gpulingjun010013003224:153843:153843 [2] NCCL INFO NCCL_CUMEM_ENABLE set by environment to 1.
+gpulingjun010013003224:153843:153843 [2] NCCL INFO MNNVL busId 0xa2000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:153843:153843 [2] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 2 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:153843:153843 [2] NCCL INFO NVLS multicast support is available on dev 2 (NVLS_NCHANNELS 16)
+gpulingjun010013003224:153843:153843 [2] NCCL INFO comm 0x562241162850 rank 2 nRanks 8 nNodes 1 localRanks 8 localRank 2 MNNVL 0
+gpulingjun010013003224:153843:153843 [2] NCCL INFO Trees [0] 4/-1/-1->2->3 [1] 4/-1/-1->2->3 [2] 4/-1/-1->2->3 [3] 4/-1/-1->2->3 [4] 4/-1/-1->2->3 [5] 4/-1/-1->2->3 [6] 4/-1/-1->2->3 [7] 4/-1/-1->2->3 [8] 4/-1/-1->2->3 [9] 4/-1/-1->2->3 [10] 4/-1/-1->2->3 [11] 4/-1/-1->2->3 [12] 4/-1/-1->2->3 [13] 4/-1/-1->2->3 [14] 4/-1/-1->2->3 [15] 4/-1/-1->2->3 [16] 4/-1/-1->2->3 [17] 4/-1/-1->2->3 [18] 4/-1/-1->2->3 [19] 4/-1/-1->2->3 [20] 4/-1/-1->2->3 [21] 4/-1/-1->2->3 [22] 4/-1/-1->2->3 [23] 4/-1/-1->2->3
+gpulingjun010013003224:153843:153843 [2] NCCL INFO P2P Chunksize set to 524288
+gpulingjun010013003224:153843:153843 [2] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+gpulingjun010013003224:153843:153979 [0] NCCL INFO [Proxy Service] Device 2 CPU core 3
+gpulingjun010013003224:153843:153980 [0] NCCL INFO [Proxy Service UDS] Device 2 CPU core 4
+gpulingjun010013003224:153843:153843 [2] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so. Using internal tuner plugin.
+gpulingjun010013003224:153843:153843 [2] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+gpulingjun010013003224:153843:153843 [2] NCCL INFO 24 coll channels, 24 collnet channels, 16 nvls channels, 32 p2p channels, 32 p2p channels per peer
+gpulingjun010013003224:153843:153843 [2] NCCL INFO ncclCommInitRank comm 0x562241162850 rank 2 nranks 8 cudaDev 2 nvmlDev 2 busId a2000 commId 0xcc6fe6aff7f55d39 - Init COMPLETE
+gpulingjun010013003224:153843:153843 [2] NCCL INFO Init timings - ncclCommInitRank: rank 2 nranks 8 total 2.60 (kernels 0.18, alloc 1.01, bootstrap 0.19, allgathers 0.02, topo 0.57, graphs 0.01, connections 0.46, rest 0.15)
+gpulingjun010013003224:153843:153843 [2] NCCL INFO NVLS comm 0x562241162850 headRank 3 nHeads 8 nvlsRanks 8 buffSize 1048576 nvlsPerRankSize 33554432 nvlsTotalSize 268435456
+gpulingjun010013003224:153843:153843 [2] NCCL INFO comm 0x562241162850 rank 2 nranks 8 cudaDev 2 busId a2000 - Destroy COMPLETE

@@ -1,0 +1,151 @@
+{
+  "phase": "built",
+  "pid": 334088,
+  "started_epoch": 1796343301.421071,
+  "repo": "/home/local/coccl/tmp-env-h20-20261203/repo",
+  "private_root": "/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-ht-tail-r4",
+  "target": "/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-ht-tail-r4/obj/device/compress/libcompress/libsdp4bit.so",
+  "candidate_header_sha256": "33ffdedd016983d3391856fb591860bf141fe991ab0c1ec22f6318b713cef80e",
+  "candidate_quantizer_sha256": "386897c7a4346097af1b80e29f15bb2096e4d848c062697b49e1a8598d217604",
+  "original_plugin_sha256": "63c2b6ffa25323cb10d8c699c3ec4bb031e2544757760fe66eaab4bac7f26c30",
+  "argv": [
+    "/usr/bin/make",
+    "-j2",
+    "-C",
+    "/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-ht-tail-r4/source/sdp4bit",
+    "NCCLDIR=/home/local/coccl/tmp-env-h20-20261203/repo/third_party_baselines/coccl_baseline",
+    "BUILDDIR=/home/local/coccl/tmp-env-h20-20261203/repo/build/coccl_baseline",
+    "SUBOBJDIR=/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-ht-tail-r4/obj/device/compress",
+    "CUDA_HOME=/usr/local/cuda",
+    "NVHPC_CUDA_HOME=/usr/local/cuda",
+    "NVCC=/usr/local/cuda/bin/nvcc",
+    "CXX=/usr/bin/g++",
+    "NVCC_GENCODE=-gencode=arch=compute_90,code=sm_90",
+    "INCFLAGS=-I/usr/local/cuda/include -I/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-ht-tail-r4/source/sdp4bit/includes -I/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-ht-tail-r4/source/sdp4bit -I/home/local/coccl/tmp-env-h20-20261203/repo/third_party_baselines/coccl_baseline/src/device -I/home/local/coccl/tmp-env-h20-20261203/repo/build/coccl_baseline/include -I/home/local/coccl/tmp-env-h20-20261203/repo/third_party_baselines/coccl_baseline/src/include -I/home/local/coccl/tmp-env-h20-20261203/repo/third_party_baselines/coccl_baseline/src/include/plugin",
+    "/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-ht-tail-r4/obj/device/compress/libcompress/libsdp4bit.so"
+  ],
+  "copied_plugin_sources": [
+    {
+      "path": "Makefile",
+      "sha256": "d2286ef0c05f8ceda0f9106ba61dd5d7807ee790704852f504235f326bb1b280"
+    },
+    {
+      "path": "hadamard/fast_hadamard_transform_cuda.cu",
+      "sha256": "8cc427065d40293994454e33b085bdaad00d484ab320d34876a521d73d008c33"
+    },
+    {
+      "path": "includes/conversion_utils.h",
+      "sha256": "6ae82af197feb78e8c6b15a1d2bc856f8ebf1aec6e7749389082be87ddeb23c6"
+    },
+    {
+      "path": "includes/dequantization_utils.h",
+      "sha256": "33ffdedd016983d3391856fb591860bf141fe991ab0c1ec22f6318b713cef80e"
+    },
+    {
+      "path": "includes/ds_kernel_utils.h",
+      "sha256": "48d6ff7cc304f02039608d70b389025bdf634784b671c42a2204c0ef29a6b6d4"
+    },
+    {
+      "path": "includes/fast_hadamard_transform.h",
+      "sha256": "9bfc22d5d962fe2ea3dcac20926190b7ae621640f1e2557c0eba1cc59f3aea71"
+    },
+    {
+      "path": "includes/fast_hadamard_transform_common.h",
+      "sha256": "b5ba5c06b1160d887eb3670d524f22a6b20e6913d6a110a3b4a7a452b03de67c"
+    },
+    {
+      "path": "includes/fast_hadamard_transform_special.h",
+      "sha256": "69218d735e36dce5408cf633c2851d7fb6e9d6ebad3e15ef46d5b5157f04eaa8"
+    },
+    {
+      "path": "includes/memory_access_utils.h",
+      "sha256": "bb48fc58af2a7c86d9e4becf705ba73a63b160911cecff86aee7723f8c446796"
+    },
+    {
+      "path": "includes/quantization.h",
+      "sha256": "c5a047b94039ccdbfbd96563061bb7eb0d2e4d078dd900b819463ad3923a3a95"
+    },
+    {
+      "path": "includes/quantization_utils.h",
+      "sha256": "439d3d039fedd2f9b9da12838e1bff7d1349a023c4450c60401d45fcfc5d087f"
+    },
+    {
+      "path": "includes/reduction_utils.h",
+      "sha256": "dd938a8c02177db227df1fb28e4ab8b9ee777414bf9043f916a2fae557b0f8e7"
+    },
+    {
+      "path": "includes/static_switch.h",
+      "sha256": "83ce578746f39cfbeaea60b3eb2b526dcf2299efa9e3231bad8672db0b1e87d3"
+    },
+    {
+      "path": "quantization/dequant_reduce_quant.cu",
+      "sha256": "7cef982fdaae0e48752b47f3d029553438d0e10eabaa078f4801d0c438fa0edc"
+    },
+    {
+      "path": "quantization/dequantize.cu",
+      "sha256": "33e57e5c00ac052faf9ad90413812aa1efa5fd1e62744af0db0b177c9166dab9"
+    },
+    {
+      "path": "quantization/dequantize_add.cu",
+      "sha256": "9ebdf6920483ddf568db9dce68113541921e62108bfc91166b1e1e8e8b2161d6"
+    },
+    {
+      "path": "quantization/dequantize_ht.cu",
+      "sha256": "0f43d0b40fed99aacabd12a180c0a8ae0731273195ae7cfec4d00a1f008e8438"
+    },
+    {
+      "path": "quantization/fused_add.cu",
+      "sha256": "dff956616da6d20fef8a9f08dd55318876e590bfe1960b77ddb3083de84330d4"
+    },
+    {
+      "path": "quantization/fused_sub.cu",
+      "sha256": "a1e5390f653dfce18a72478ac5ab9ed59b317c9c7675a318e9f2abc8f18b76f7"
+    },
+    {
+      "path": "quantization/quant_reduce.cu",
+      "sha256": "9bf5d137355f3b371541420d5e858a96aea48fa47507ac099525354e3423c9f1"
+    },
+    {
+      "path": "quantization/quant_reduce_ht.cu",
+      "sha256": "8eed5a2d2e6396eb0183299466acb83f04f32b58241bc8d8b0e8a63fd0e0deed"
+    },
+    {
+      "path": "quantization/stochastic_quantize.cu",
+      "sha256": "19563ef745f9fccc31fb113df4c03a2cf5f33b5a81e89fe72d3c2fb7b5f67885"
+    },
+    {
+      "path": "quantization/stochastic_quantize_ht.cu",
+      "sha256": "386897c7a4346097af1b80e29f15bb2096e4d848c062697b49e1a8598d217604"
+    },
+    {
+      "path": "quantization/sub_quantize.cu",
+      "sha256": "4ab5d7cee64491e50ec00b4e76de78515ab082d755acb6fc6dd0d8de75f9f821"
+    },
+    {
+      "path": "quantization/swizzled_quantize.cu",
+      "sha256": "3de5ca63b95cb11acfa2921d362b5db75e32e78d5364e4cc75be229e933224f6"
+    },
+    {
+      "path": "quantization/swizzled_quantize_ht.cu",
+      "sha256": "8ebe97082faaf025d23e647fd8d6fa153ac78bee11a607434ecedd3f6c379a23"
+    },
+    {
+      "path": "sdp4bit_quan.cu",
+      "sha256": "2f7f0b57edf6a5b10399133b260235e8e12d3452ce19ec377b31e35611e0a9b3"
+    }
+  ],
+  "scope": "CPU compiler/linker only; standalone legacy plugin; no GPU calls; original repository/build read-only",
+  "expected_source_units": 15,
+  "native_relink": false,
+  "compile_exit_code": 0,
+  "ended_epoch": 1796343444.8831687,
+  "original_plugin_after_sha256": "63c2b6ffa25323cb10d8c699c3ec4bb031e2544757760fe66eaab4bac7f26c30",
+  "plugin_sha256": "a749da83f6ae35493b9e87ab60af239b0e0e4e7cc2c3d4188397fffcae5b6f18",
+  "plugin_bytes": 18118248,
+  "explicit_case_binding": {
+    "SUITE_OLD_SDP4BIT_PLUGIN_DIR": "/home/local/coccl/tmp-env-h20-20261203/candidate-builds/legacy-fp32-ht-tail-r4/obj/device/compress/libcompress"
+  },
+  "readelf_dynamic_exit_code": 0,
+  "readelf_export_exit_code": 0,
+  "numerical_confirmation": "not run; original failed old-tp8 six-step case required"
+}

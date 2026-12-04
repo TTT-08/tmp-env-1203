@@ -1,0 +1,394 @@
+{
+  "source": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r3/exp2/uccl/memory1",
+  "reason": "unchanged successful random-input measurement or verified unchanged native execution path; no GPU repeat",
+  "files": [
+    {
+      "path": "case.json",
+      "sha256": "6defa5a7216c6640098b0a4fc0e30aa6eae69006581651f8335d28a612232dee"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.252514.log",
+      "sha256": "38b8c2112fe3558145e1904e51db84b033e69e0a75e7f0f1d17a291423ed313b"
+    },
+    {
+      "path": "args-rank-08.json",
+      "sha256": "ce1258dec635439cc057acfde637dcf6265c663d90226d34eb3f8aec041c6138"
+    },
+    {
+      "path": "exit-rank-10.json",
+      "sha256": "bb12ddcf3ab59dbf2d9e9c7ddc93341227f0cd617d5fca53dcc6463d9599cc6a"
+    },
+    {
+      "path": "rank-11.json",
+      "sha256": "0e44566c6d30ed1fa0cf15b6099d31ffc23979e3921e0dc8887152a523eea348"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.252511.log",
+      "sha256": "1fd710d7904686a58d722178bf2b9d2c187a9281e31b45ba5d1cbf794e965a05"
+    },
+    {
+      "path": "initial-weights-11.json",
+      "sha256": "07cfbde704aa531f5cf0974c49db0c7e92f4f503243374587d4812071b875985"
+    },
+    {
+      "path": "steps-rank-14.jsonl",
+      "sha256": "4247e63e48156401ed579b856c8a88606f61fc9dfcf031da314ad69ebe7d9559"
+    },
+    {
+      "path": "exit-rank-12.json",
+      "sha256": "d6d4cbd913f486d83f7c721b0ed715b65dd6971152f70215df7d45b86d8c00ce"
+    },
+    {
+      "path": "steps-rank-11.jsonl",
+      "sha256": "e24e1a0d06ce1044f957095fe30d26503b34c5c1df28e8ce9dcb9eb273a423e5"
+    },
+    {
+      "path": "exit-rank-08.json",
+      "sha256": "e3d3e14e529eceedc7c2be612f979202c86572578c8c9a0e1a568c66666a3d27"
+    },
+    {
+      "path": "exit-rank-09.json",
+      "sha256": "ad94e08994a2df88f817c4a457978e69d32494819cb301e55a163c58ccca97ed"
+    },
+    {
+      "path": "args-rank-15.json",
+      "sha256": "3740cc5d6e279999399f309c574bda10461aecca550a7685b52f2edc770c7857"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.252509.log",
+      "sha256": "063f82886904cc0ae2ef1c1a2c6bbb2cb6fb428ae2d9a6ceab16ef5f3d47bc8d"
+    },
+    {
+      "path": "ACTUAL_LAUNCH.json",
+      "sha256": "df839d486260dbd1af77ba366449a6fdf73690de637951f6f066de79ccbdb806"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.252516.log",
+      "sha256": "ff255f6da56f9d42cea6ebb959a31205110f7945c391945d81d7f07b34c17218"
+    },
+    {
+      "path": "steps-rank-09.jsonl",
+      "sha256": "c93e6d0ebb12109863b0e48167a4e8f30f2a53eb4df99cdb6c9532c876530450"
+    },
+    {
+      "path": "stdout-rank-15.log",
+      "sha256": "ae9eb3ac87a86bab3bf1bbd1c8c4908a39ca394a21c1b9c80f45c0f886befb04"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.252510.log",
+      "sha256": "ab0c4e690c36576dda7d6f1bfdc134e175297cd5b81299006c42ae25e1d0d5fc"
+    },
+    {
+      "path": "args-rank-10.json",
+      "sha256": "a3aa05a0b7a8d5a2c519a404bf6bb2b3ab15bf4e610919254ff1cde69752910c"
+    },
+    {
+      "path": "rank-15.json",
+      "sha256": "113a7b66d9e7203351c828aa957574d730ce6937f7e42d871b26dafebc3621a5"
+    },
+    {
+      "path": "exit-rank-11.json",
+      "sha256": "f343bfc099107ce26af8a88de394b2f8e25a9c4d978a3f94734008b94b5f8772"
+    },
+    {
+      "path": "args-rank-11.json",
+      "sha256": "81c4a4cbc3509fad7d55e23d15f75da39f42508933a9cc680f3edb0780fc0961"
+    },
+    {
+      "path": "args-rank-14.json",
+      "sha256": "9fd8b68ef242a0d6d95f75514dcd0051cf21f0d9e60339200af201702fbdb57d"
+    },
+    {
+      "path": "framework-rank-15.json",
+      "sha256": "4981885cf8268840a167f13b85c09970703ac6d15aa12c42858f7b832a25302d"
+    },
+    {
+      "path": "initial-weights-15.json",
+      "sha256": "07cfbde704aa531f5cf0974c49db0c7e92f4f503243374587d4812071b875985"
+    },
+    {
+      "path": "stdout-rank-13.log",
+      "sha256": "7ca05d6548d9fbb7c42b281983eb54011a97809551c2527a7d3e5b98ced279a9"
+    },
+    {
+      "path": "stdout-rank-08.log",
+      "sha256": "0030db60ba1f38c46d4ec815b0f8dcac0c9de108f0dcea830f247353f85f3e4c"
+    },
+    {
+      "path": "steps-rank-10.jsonl",
+      "sha256": "5d6b5da272ed24c2d97ef117ad11c6196680486890677be0601421e71f406b7f"
+    },
+    {
+      "path": "rank-14.json",
+      "sha256": "9faa5c07b445c1b77b19d3394e628b029e49d149b3ef0187f563dbf86636365c"
+    },
+    {
+      "path": "rank-12.json",
+      "sha256": "ac5ecdd2e0554c5dbe072db9ee4cb13ca9a369d4211859d88f0e3265b02e7d37"
+    },
+    {
+      "path": "framework-rank-09.json",
+      "sha256": "f0cdd6b195246301a2c6e005084b28bc9c5b27a5fa6e93ebf8b48027d4dcef06"
+    },
+    {
+      "path": "LOCAL_EXIT.json",
+      "sha256": "a6a64aaa06bff72015cd815783398c29ba5b59936b3a2e5b3d6fd6e78eef05a7"
+    },
+    {
+      "path": "stdout-rank-10.log",
+      "sha256": "04f616736a46641f33382f2902db9614b911599f4a378cd8117298ecc0c7b35e"
+    },
+    {
+      "path": "args-rank-12.json",
+      "sha256": "c36d0a22202b62ff4e4093caf3c4139e434c03d01ec33a5196298a0d9cb5a54d"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.252515.log",
+      "sha256": "0c75f1281dae3a3d3917bb85bdaa682ffecb10b5b6f90b0a02d09248feac2b94"
+    },
+    {
+      "path": "stdout-rank-14.log",
+      "sha256": "a91706f7a807586c50aecaba4718cb686c7148a8f28841443b3329891d2de1f1"
+    },
+    {
+      "path": "stdout-rank-11.log",
+      "sha256": "a08f106db8f92660eaa45e2e673823f0d8ecd3b5e499b5883766999af04ed0f5"
+    },
+    {
+      "path": "rank-09.json",
+      "sha256": "e71a71f9efaab6a4fff840d832d94b158a52c8e7cc38185a85861b66c7f5d415"
+    },
+    {
+      "path": "stdout-rank-12.log",
+      "sha256": "0556158f2f9e5dc6459c61d632f862799e9fb2d9e5d64fdbccef0968d740e4f4"
+    },
+    {
+      "path": "initial-weights-12.json",
+      "sha256": "ed587f88ef8d6c66f7e15880835059239825f92fd0f2f66267a1e329cb5e5382"
+    },
+    {
+      "path": "args-rank-13.json",
+      "sha256": "6d218a4c37ad2b9f720916b010f68a07d570a8350273b4895009b3b398baa9e3"
+    },
+    {
+      "path": "framework-rank-10.json",
+      "sha256": "7d6b3ea2e1625054a5d4f6b6d2c0f870ba11593228e97cbe96c66e37d6d2ac0f"
+    },
+    {
+      "path": "exit-rank-14.json",
+      "sha256": "9d568626cfb390d647508caa8ecbebdff7ba63f5eb42be51e689a357750cfa14"
+    },
+    {
+      "path": "launcher-1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "steps-rank-15.jsonl",
+      "sha256": "5de385adbffa43baf30e1aa5056904043e2cc2b3b662fa876011112b4e1de929"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "f71e7da927df5869ae3d7fc4875a5acab7fff82fef9a509ea05eb09ddf31893d"
+    },
+    {
+      "path": "initial-weights-13.json",
+      "sha256": "e75f049ed721075ffd303c82bded2a51897378ce05ecb30058fafc879fa82451"
+    },
+    {
+      "path": "rank-08.json",
+      "sha256": "cb775325126dbf901062035c083fdcf28abca6f79eca0bb53a0cb00f5af76880"
+    },
+    {
+      "path": "framework-rank-13.json",
+      "sha256": "76bc6c58187deddefa0fb9cecc60f5521a6a39b8e704179b1c6c02fd42789b29"
+    },
+    {
+      "path": "initial-weights-09.json",
+      "sha256": "e75f049ed721075ffd303c82bded2a51897378ce05ecb30058fafc879fa82451"
+    },
+    {
+      "path": "exit-rank-13.json",
+      "sha256": "972a3f99a4aac50f84540767c30d8175a6da3a03e28f98af6803b90feb7c2c09"
+    },
+    {
+      "path": "initial-weights-08.json",
+      "sha256": "ed587f88ef8d6c66f7e15880835059239825f92fd0f2f66267a1e329cb5e5382"
+    },
+    {
+      "path": "steps-rank-12.jsonl",
+      "sha256": "bc2c83316122071e91dafa119f64bd6eae8da3271f30b39a7082f3f32b0df56a"
+    },
+    {
+      "path": "framework-rank-08.json",
+      "sha256": "c881dc52f0a1c278ad9cd1c6f4e17f7f7959ee4762fe8c856725b43284c5e3b0"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.252513.log",
+      "sha256": "84b210c0e00d8419b4fb1b0f8cd99453a38e40ba4a19dbd35dca7bbd79e1fdae"
+    },
+    {
+      "path": "rank-13.json",
+      "sha256": "3b76c55d6bbef2e07def5c7e0e14fbe312cf73920f4690197c252c3bc1b0023c"
+    },
+    {
+      "path": "framework-rank-12.json",
+      "sha256": "65786e9d7bfe34144bc5b546f7c70c14c8b1a10dd2d06045fb404336f7806570"
+    },
+    {
+      "path": "framework-rank-11.json",
+      "sha256": "b370cb268c4e9137a54ccf12db65885ab637c9050daf01f52b7e650875db2354"
+    },
+    {
+      "path": "exit-rank-15.json",
+      "sha256": "91b00dc582e5ef0701be747484020eb5f9b30fa8fb6a78778864aa17042e4499"
+    },
+    {
+      "path": "steps-rank-08.jsonl",
+      "sha256": "50d2a1fa3e00660940edde7f57e30248ae8f9c572fd94cf2c351ff1497131f02"
+    },
+    {
+      "path": "steps-rank-13.jsonl",
+      "sha256": "f7be51e2188dd9c618d55d17e38ac833ae1bdbf76e3fe76311ab35ba3ed6ddc9"
+    },
+    {
+      "path": "initial-weights-10.json",
+      "sha256": "dfd6a4d93ea8968036b6b7e77c2ff22ee4b391751936590d6d383eda441267bd"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.252512.log",
+      "sha256": "059fd48ba8dac52c1936f5f32ac1e841c74d01ca841ad81337627691bbdd3bf7"
+    },
+    {
+      "path": "args-rank-09.json",
+      "sha256": "b6b441d05fd77e30431d1ededb51a6f666ed256931e791ab4dfd51110049de87"
+    },
+    {
+      "path": "rank-10.json",
+      "sha256": "61317c436bc1955793346cf9fdbab3549fdf6ab9587c2823f2b148a5cb97ab1e"
+    },
+    {
+      "path": "initial-weights-14.json",
+      "sha256": "dfd6a4d93ea8968036b6b7e77c2ff22ee4b391751936590d6d383eda441267bd"
+    },
+    {
+      "path": "framework-rank-14.json",
+      "sha256": "12dc3aa1e1a0b615752da92a9ab6c3f0b0bed2acee8941fe5b6b789bdaab1b71"
+    },
+    {
+      "path": "CHILD_PROCESS.json",
+      "sha256": "e067c967fcababafc6f72097bb3b58d85de0b654f0e24274b03c9910bdb463b7"
+    },
+    {
+      "path": "stdout-rank-09.log",
+      "sha256": "efa4bb3a5a4ddcfe0c3a4436359de768303a35a486e5aa7bddfc6e4ada626b36"
+    }
+  ],
+  "prior_reuse_receipt": {
+    "path": "REUSE_HISTORY/review03-r3/REUSED_FROM.json",
+    "sha256": "b522ca7d649dc864a78d944c255f7dbed06eb55ee35e71bb42aa8fe96117da38"
+  },
+  "source_execution_path_proof": {
+    "file": "training_adapters/compute_reference.py",
+    "candidate_sha256": "46e3f66b9d5042e03d0f495ee86f43dead22d320ae032bc271a5dbd9670fce05",
+    "reuse": {
+      "unchanged_execution_paths": [
+        "exp1a/concurrent-L0P0/memory1",
+        "exp1a/concurrent-L0P1/memory1",
+        "exp1a/concurrent-L1P0/memory1",
+        "exp1a/concurrent-L1P1/memory1",
+        "exp1a/concurrent-L1P1_cap/memory1",
+        "exp1a/sequential-L0P0/memory1",
+        "exp1a/sequential-L0P1/memory1",
+        "exp1a/sequential-L1P0/memory1",
+        "exp1a/sequential-L1P1/memory1",
+        "exp1a/sequential-L1P1_cap/memory1",
+        "exp1b/L0P0/memory1",
+        "exp1b/L1P0/memory1",
+        "exp1b/L1P1/memory1",
+        "exp2/ncclz/memory1",
+        "exp2/old/memory1",
+        "exp2/raw/memory1",
+        "exp2/runtime/dual_nvml",
+        "exp2/uccl/memory1",
+        "exp2/zip/memory1"
+      ]
+    },
+    "proof_type": "compute-only replacement and fatal-record correction; normal successful noncompute execution unchanged",
+    "ready_record": "/Users/maomaohpp/Documents/Codex/2026-10-29/new-chat-6/work/rebuttal-h20-20261204/review03/compute-observation-fix/PATCH_READY.json",
+    "ready_record_sha256": "3a00b6b04c0cfd8c5b29cb9f89721fe3a85909b81d432d115a0267833e4506aa",
+    "full_candidate_record": {
+      "status": "candidate_ready_cpu_contract_pass_runtime_recovery_unconfirmed",
+      "created_utc": "2026-12-03T21:46:10.863131+00:00",
+      "scope": "local-only three training adapter files; shared repository, native libraries, remote processes and environment untouched",
+      "patch": "work/rebuttal-h20-20261204/review03/compute-observation-fix/COMPUTE_PROXY_AND_OBSERVATION.patch",
+      "patch_sha256": "cce731fc3c76779e27694e0376b747254faf275d664fec61d9cce3e58a4b2408",
+      "files": [
+        {
+          "path": "training_adapters/compute_reference.py",
+          "before_sha256": "1b7f85de34d1f0292efa1d2d7b01f7998043fa3a7d636289b5ed2cb8fc2d2845",
+          "candidate_sha256": "46e3f66b9d5042e03d0f495ee86f43dead22d320ae032bc271a5dbd9670fce05",
+          "candidate": "work/rebuttal-h20-20261204/review03/compute-observation-fix/candidate/training_adapters/compute_reference.py"
+        },
+        {
+          "path": "training_adapters/model_arguments.py",
+          "before_sha256": "5279dcdb6fe5fd670b924de18bf3cfb1d0274b8db7245ad51870fc2b09a2375d",
+          "candidate_sha256": "acbcbd774a870f88dde02eed2102c812b5bb1111dd9a45a2889f509128bb66ad",
+          "candidate": "work/rebuttal-h20-20261204/review03/compute-observation-fix/candidate/training_adapters/model_arguments.py"
+        },
+        {
+          "path": "training_adapters/full_training_worker.py",
+          "before_sha256": "f2aee381b631ac397b16ad7e36cb429d758dc7a4eca6bae63ae3f135fb0166ae",
+          "candidate_sha256": "9c0ba16ae8899ce5cf0ac0242e51393f04dc619ce3931e6b1ccbc7fc85e579b5",
+          "candidate": "work/rebuttal-h20-20261204/review03/compute-observation-fix/candidate/training_adapters/full_training_worker.py"
+        }
+      ],
+      "cpu_contract": "work/rebuttal-h20-20261204/review03/compute-observation-fix/CPU_CONTRACT_VERIFIED.json",
+      "cpu_contract_sha256": "11557e06b1f029443bdea636320fcdc65297086a4c639899db4ad67ed936e402",
+      "evidence": "work/rebuttal-h20-20261204/review03/compute-observation-fix/FAILURE_EVIDENCE.json",
+      "source_anchors": "work/rebuttal-h20-20261204/review03/compute-observation-fix/SOURCE_EVIDENCE.json",
+      "reuse_index": "work/rebuttal-h20-20261204/review03/compute-observation-fix/REUSE_SUCCESSFUL_CONFIGS.json",
+      "reuse_successful_cases": 19,
+      "underlying_nan_recovery_confirmed": false,
+      "authorized_gpu_confirmation": "only original planned 6 optimizer steps (3 warmup + 3 measure); finite loss/skip0/16 real exits0; no extra GPU diagnostics",
+      "semantics": [
+        "all model tensor sizes/GEMMs/optimizer work preserved",
+        "same-storage parameter AG keeps initialized remote shards stale and local optimizer shard updated; not valid distributed training",
+        "large payload communications remain elided; controls stay original",
+        "events record after local payload operations before original coalescer exit; native synchronous wait precedes wrapper event wait; async cm.wait covers both",
+        "None is retained only for actual requested exit; failed attempt exits with actual framework code and never becomes completed step"
+      ],
+      "not_claimed": [
+        "first-step NaN root cause solved by AG fix",
+        "same math as distributed training",
+        "candidate GPU recovery complete"
+      ],
+      "patch_dry_run": "git apply --check passed in target repository; not applied",
+      "chinese_record": "work/rebuttal-h20-20261204/review03/compute-observation-fix/\u6545\u969c\u4e0e\u5019\u9009\u4fee\u590d_\u4e2d\u6587.txt",
+      "chinese_record_sha256": "3858829a5f60bcc3095b75d8060af9fa19ae4f15694c320bb96906465e64fd96",
+      "deployment_anchor": "work/rebuttal-h20-20261204/review03/compute-observation-fix/candidate/training_adapters/compute_reference.py",
+      "candidate_sha256": "46e3f66b9d5042e03d0f495ee86f43dead22d320ae032bc271a5dbd9670fce05",
+      "reuse_case_paths": [
+        "exp1a/concurrent-L0P0/memory1",
+        "exp1a/concurrent-L0P1/memory1",
+        "exp1a/concurrent-L1P0/memory1",
+        "exp1a/concurrent-L1P1/memory1",
+        "exp1a/concurrent-L1P1_cap/memory1",
+        "exp1a/sequential-L0P0/memory1",
+        "exp1a/sequential-L0P1/memory1",
+        "exp1a/sequential-L1P0/memory1",
+        "exp1a/sequential-L1P1/memory1",
+        "exp1a/sequential-L1P1_cap/memory1",
+        "exp1b/L0P0/memory1",
+        "exp1b/L1P0/memory1",
+        "exp1b/L1P1/memory1",
+        "exp2/ncclz/memory1",
+        "exp2/old/memory1",
+        "exp2/raw/memory1",
+        "exp2/runtime/dual_nvml",
+        "exp2/uccl/memory1",
+        "exp2/zip/memory1"
+      ]
+    },
+    "underlying_nan_recovery_confirmed": false
+  }
+}

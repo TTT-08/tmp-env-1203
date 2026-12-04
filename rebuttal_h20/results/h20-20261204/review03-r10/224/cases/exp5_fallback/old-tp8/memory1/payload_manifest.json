@@ -1,0 +1,1626 @@
+{
+  "node": "224",
+  "case": "exp5_fallback/old-tp8/memory1",
+  "files": [
+    {
+      "path": "ACTUAL_LAUNCH.json",
+      "bytes": 3880,
+      "sha256": "61799450f0f9d8c37c0204e4234fe734d7583970fed3a9afff3a68691de449b4"
+    },
+    {
+      "path": "CHILD_PROCESS.json",
+      "bytes": 71,
+      "sha256": "fc84c426df0f0b370a1f85ba8770b0dbd892e3b975557d6ed7a013ecef2f95c1"
+    },
+    {
+      "path": "EXCLUDED_FAILED_OUTCOME.json",
+      "bytes": 73449,
+      "sha256": "0b2d34e29400dd408f3795eeba0a18ff4f2989dbd0df5460af632b5eb55ebaff"
+    },
+    {
+      "path": "LEGACY_PLUGIN_BUILD_RECEIPT.json",
+      "bytes": 6747,
+      "sha256": "449e2e238534aa6be6fd090bc44aa9afbbc8d49fe8b76d7fb2755709044ef12f"
+    },
+    {
+      "path": "LEGACY_PLUGIN_CANDIDATE_HEADER.h",
+      "bytes": 16535,
+      "sha256": "33ffdedd016983d3391856fb591860bf141fe991ab0c1ec22f6318b713cef80e"
+    },
+    {
+      "path": "LEGACY_PLUGIN_ELF_DYNAMIC.txt",
+      "bytes": 1907,
+      "sha256": "decfd87893f8043e5f14d6dd56509bd6b61653546b22f0113eba70cfd02dcaa1"
+    },
+    {
+      "path": "LEGACY_PLUGIN_QUANTIZER.cu",
+      "bytes": 22818,
+      "sha256": "386897c7a4346097af1b80e29f15bb2096e4d848c062697b49e1a8598d217604"
+    },
+    {
+      "path": "LOCAL_EXIT.json",
+      "bytes": 16481,
+      "sha256": "c1e61c4a7e592270a4d0758682ac42726c139da87b950404cacfa1a00a40d5d5"
+    },
+    {
+      "path": "ORIGINAL_FAILED_SUMMARY_OLD_TP8.json",
+      "bytes": 71090,
+      "sha256": "e9cbff5e0610596d254eab0fef24fb8bd6769203f54fd751eeecfce99689e10f"
+    },
+    {
+      "path": "args-rank-00.json",
+      "bytes": 2164,
+      "sha256": "542dc0521165e1d1407dbed233315a4a479fe744e8b358ed2348a00799ac7e96"
+    },
+    {
+      "path": "args-rank-01.json",
+      "bytes": 2164,
+      "sha256": "8ebbda40777db0f9d47189d18fae4d490b3f7ca1d8427c6eb1f3d9098e7a78c2"
+    },
+    {
+      "path": "args-rank-02.json",
+      "bytes": 2164,
+      "sha256": "a1fafad3e3811307c873a903217e6da7e38ffc0599a21a14f012d3dcd96cca46"
+    },
+    {
+      "path": "args-rank-03.json",
+      "bytes": 2164,
+      "sha256": "cff3083dc31a5806f6fa35e7e3ee8d9d1237768d52fec341925a2224a98e1172"
+    },
+    {
+      "path": "args-rank-04.json",
+      "bytes": 2164,
+      "sha256": "49c9353bc39f1f6bda8af314276e5c5b2b36d52b78ea9e058b3b1fff5e641cb9"
+    },
+    {
+      "path": "args-rank-05.json",
+      "bytes": 2164,
+      "sha256": "79b5f511392b412b6f6338ebb945abfd8288e55fac26e1a2da7dd8313b254004"
+    },
+    {
+      "path": "args-rank-06.json",
+      "bytes": 2164,
+      "sha256": "ef817921a3bea943b5807696e39125d7b29e599a12953e5f80b13184fb3e192e"
+    },
+    {
+      "path": "args-rank-07.json",
+      "bytes": 2164,
+      "sha256": "d3825137e558527c2ee151e0e8343e8dce5600afae1ccc492544bc9d23faf026"
+    },
+    {
+      "path": "case.json",
+      "bytes": 610,
+      "sha256": "e2e01c0189350019cef5b65a4144fc335caa484621218b2b5aec7be7e47b4282"
+    },
+    {
+      "path": "exit-rank-00.json",
+      "bytes": 745,
+      "sha256": "78acafcb7d2156f2a195827b8f65695d703cfe5ce42f7c491edf815a86bd1785"
+    },
+    {
+      "path": "exit-rank-01.json",
+      "bytes": 742,
+      "sha256": "7b834ceb4a7a032500fc47986a79d733b4c62f6d87cb17a1e593a13d34a1e92f"
+    },
+    {
+      "path": "exit-rank-02.json",
+      "bytes": 744,
+      "sha256": "d10d9c550669262f5086d201412b7fe8b1baefaaaea36657bf6d9375de14e263"
+    },
+    {
+      "path": "exit-rank-03.json",
+      "bytes": 745,
+      "sha256": "c2b37f9a9b382e3b8522f54853f9a4106b1455fc86dc833a804f71917453b022"
+    },
+    {
+      "path": "exit-rank-04.json",
+      "bytes": 744,
+      "sha256": "16ffb00c69834930632ae71cb7ad472e139cbc403a74c07d32870ce1a3334081"
+    },
+    {
+      "path": "exit-rank-05.json",
+      "bytes": 743,
+      "sha256": "ce269d0dad752e265ffe0133a840dbf8c4597f4f036247114ae213d8d0900295"
+    },
+    {
+      "path": "exit-rank-06.json",
+      "bytes": 745,
+      "sha256": "c3845048e8625d34c842d049ca6062566723f9d9fa304c136a5e45c11db74c90"
+    },
+    {
+      "path": "exit-rank-07.json",
+      "bytes": 744,
+      "sha256": "4e4970cf23239dfff238fa084c030e9aa7d191ebdb43d3abda558a85432dc365"
+    },
+    {
+      "path": "exit-rank-08.json",
+      "bytes": 743,
+      "sha256": "01fbe59b4fbc88f7f32f029ea6a65bcd7174054b413e6d6ec8b51a39d94cad61"
+    },
+    {
+      "path": "exit-rank-09.json",
+      "bytes": 743,
+      "sha256": "e55785b65b88c82e40cb771482444662de611792e3770c9684b73a36e060cefa"
+    },
+    {
+      "path": "exit-rank-10.json",
+      "bytes": 743,
+      "sha256": "638280e400505f587b76017c225bdc64f60e09dbe03f7afaeb62ab00c133a606"
+    },
+    {
+      "path": "exit-rank-11.json",
+      "bytes": 744,
+      "sha256": "c509f45e511921a4abb50b555d2d4601341b2ce7a4901205da8c887c2c519d3f"
+    },
+    {
+      "path": "exit-rank-12.json",
+      "bytes": 744,
+      "sha256": "57c671eda02a6a28693529f8e60b0e17734b79edbf6fceee2230b67d0540b129"
+    },
+    {
+      "path": "exit-rank-13.json",
+      "bytes": 744,
+      "sha256": "cd853e0f38658a843a1f9ee7881e8448172bccb7de7ca6d5eb8e74042074bf60"
+    },
+    {
+      "path": "exit-rank-14.json",
+      "bytes": 744,
+      "sha256": "794d572ab559e47c085e0ea4be8e403db888552097cfefd6740cce5982ec3360"
+    },
+    {
+      "path": "exit-rank-15.json",
+      "bytes": 743,
+      "sha256": "c2166c96f55938535e121d3c4a41d8186c2a2f12118b5053bdeb68acf54886a5"
+    },
+    {
+      "path": "framework-rank-00.json",
+      "bytes": 1710,
+      "sha256": "05c991856d274c52129ee0a61e3f555fb0924b86c9d5d96c96f599525a42ee9b"
+    },
+    {
+      "path": "framework-rank-01.json",
+      "bytes": 1710,
+      "sha256": "2c37e2a5b31f5905ffa185dbc92b2e6e39f64f0e1595cc44d84f9b074dcd5946"
+    },
+    {
+      "path": "framework-rank-02.json",
+      "bytes": 1712,
+      "sha256": "09b7d89df29958a8e2a43d87d1950c2b618ecb3e635d58ec2cb23336827f0163"
+    },
+    {
+      "path": "framework-rank-03.json",
+      "bytes": 1712,
+      "sha256": "0432c60ee812a5e52410149934358a1ccb155cacda23185db90f08153788465b"
+    },
+    {
+      "path": "framework-rank-04.json",
+      "bytes": 1712,
+      "sha256": "c0ebb40d763769e233c467f19e9ca7d660b9e67c297aca3e1e82d07b3f44cbc9"
+    },
+    {
+      "path": "framework-rank-05.json",
+      "bytes": 1712,
+      "sha256": "8ce6f8c228f8a58d1a87ebaaf7c222decd1ef46ce63c4c0ec4ef68ba14498482"
+    },
+    {
+      "path": "framework-rank-06.json",
+      "bytes": 1712,
+      "sha256": "b383d4666723dcf4dfb2bb22cbf0860271faf0a67f9ebc4ba06ea974064430d3"
+    },
+    {
+      "path": "framework-rank-07.json",
+      "bytes": 1712,
+      "sha256": "28d6222be4f0af192203d0cff672d6ca58fa53c9acd660a9acf747e7214cffa8"
+    },
+    {
+      "path": "initial-weights-00.json",
+      "bytes": 904,
+      "sha256": "889f7b620fc3d7d76a60e4770580f4c91a83bf3e52a5d5ed99e8cd60160d768d"
+    },
+    {
+      "path": "initial-weights-01.json",
+      "bytes": 904,
+      "sha256": "3eb13c48586d3f286dd0c4677addcbbaa95e621d46ceaad157b19144ca1a8f6e"
+    },
+    {
+      "path": "initial-weights-02.json",
+      "bytes": 904,
+      "sha256": "4428571d415e71c3107d56077a53683351e617024974260f4968d511d04b9710"
+    },
+    {
+      "path": "initial-weights-03.json",
+      "bytes": 904,
+      "sha256": "c2bfa79c24d6784e185216891d655f93ba7f4c671135e7033adebef6b07dde93"
+    },
+    {
+      "path": "initial-weights-04.json",
+      "bytes": 904,
+      "sha256": "2fe951b318aa9662eda7b37e8938a9c76ec3da33f4d72a04c4ad12e2ec7b78d8"
+    },
+    {
+      "path": "initial-weights-05.json",
+      "bytes": 904,
+      "sha256": "ae47957146f0028a21d0cefb380f05137233954ce0e5861366be29a83131bf46"
+    },
+    {
+      "path": "initial-weights-06.json",
+      "bytes": 904,
+      "sha256": "92abdf405d28f5e065cd2533f9d3288006a21424f67387cc9bc9e2f794523227"
+    },
+    {
+      "path": "initial-weights-07.json",
+      "bytes": 904,
+      "sha256": "361c0b09c08635edfda8f4bbb6d68a005cd84abb7388a6086ecf3c6155b24106"
+    },
+    {
+      "path": "launcher-0.log",
+      "bytes": 5342,
+      "sha256": "d4d7a90e3f38ed90739f360966cd08e433324048a6b707663bbc6fad6cf79e54"
+    },
+    {
+      "path": "legacy-0/cuzfp/cuzfp_A2A.config",
+      "bytes": 7,
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-0/cuzfp/cuzfp_AG.config",
+      "bytes": 9,
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-0/cuzfp/cuzfp_AR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-0/cuzfp/cuzfp_RS.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-0/cuzfp/cuzfp_RS_Inter.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-0/cuzfp/cuzfp_SR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-0/cuzfp/cuzfp_SR_BWD.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-0/sdp4bit/sdp4bit_A2A.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-0/sdp4bit/sdp4bit_AG.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-0/sdp4bit/sdp4bit_AG_Inter.config",
+      "bytes": 48,
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-0/sdp4bit/sdp4bit_AR.config",
+      "bytes": 61,
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-0/sdp4bit/sdp4bit_AR_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-0/sdp4bit/sdp4bit_RS.config",
+      "bytes": 78,
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-0/sdp4bit/sdp4bit_RS_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-0/taco/taco_A2A.config",
+      "bytes": 390,
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-0/taco/taco_AG.config",
+      "bytes": 373,
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-0/taco/taco_AG_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-0/taco/taco_AR.config",
+      "bytes": 376,
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-0/taco/taco_AR_Inter.config",
+      "bytes": 372,
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-0/taco/taco_RS.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-0/taco/taco_RS_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-0/taco/taco_SR.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-0/taco/taco_SR_BWD.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-0/tahquant/tahquant_A2A.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-0/tahquant/tahquant_AG.config",
+      "bytes": 80,
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-0/tahquant/tahquant_AR.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-0/tahquant/tahquant_AR_Inter.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-0/tahquant/tahquant_RS.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-0/tahquant/tahquant_RS_Inter.config",
+      "bytes": 79,
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-0/tahquant/tahquant_SR.config",
+      "bytes": 81,
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-0/tahquant/tahquant_SR_BWD.config",
+      "bytes": 80,
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-1/cuzfp/cuzfp_A2A.config",
+      "bytes": 7,
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-1/cuzfp/cuzfp_AG.config",
+      "bytes": 9,
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-1/cuzfp/cuzfp_AR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-1/cuzfp/cuzfp_RS.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-1/cuzfp/cuzfp_RS_Inter.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-1/cuzfp/cuzfp_SR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-1/cuzfp/cuzfp_SR_BWD.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-1/sdp4bit/sdp4bit_A2A.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-1/sdp4bit/sdp4bit_AG.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-1/sdp4bit/sdp4bit_AG_Inter.config",
+      "bytes": 48,
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-1/sdp4bit/sdp4bit_AR.config",
+      "bytes": 61,
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-1/sdp4bit/sdp4bit_AR_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-1/sdp4bit/sdp4bit_RS.config",
+      "bytes": 78,
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-1/sdp4bit/sdp4bit_RS_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-1/taco/taco_A2A.config",
+      "bytes": 390,
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-1/taco/taco_AG.config",
+      "bytes": 373,
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-1/taco/taco_AG_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-1/taco/taco_AR.config",
+      "bytes": 376,
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-1/taco/taco_AR_Inter.config",
+      "bytes": 372,
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-1/taco/taco_RS.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-1/taco/taco_RS_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-1/taco/taco_SR.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-1/taco/taco_SR_BWD.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-1/tahquant/tahquant_A2A.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-1/tahquant/tahquant_AG.config",
+      "bytes": 80,
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-1/tahquant/tahquant_AR.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-1/tahquant/tahquant_AR_Inter.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-1/tahquant/tahquant_RS.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-1/tahquant/tahquant_RS_Inter.config",
+      "bytes": 79,
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-1/tahquant/tahquant_SR.config",
+      "bytes": 81,
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-1/tahquant/tahquant_SR_BWD.config",
+      "bytes": 80,
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-2/cuzfp/cuzfp_A2A.config",
+      "bytes": 7,
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-2/cuzfp/cuzfp_AG.config",
+      "bytes": 9,
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-2/cuzfp/cuzfp_AR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-2/cuzfp/cuzfp_RS.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-2/cuzfp/cuzfp_RS_Inter.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-2/cuzfp/cuzfp_SR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-2/cuzfp/cuzfp_SR_BWD.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-2/sdp4bit/sdp4bit_A2A.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-2/sdp4bit/sdp4bit_AG.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-2/sdp4bit/sdp4bit_AG_Inter.config",
+      "bytes": 48,
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-2/sdp4bit/sdp4bit_AR.config",
+      "bytes": 61,
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-2/sdp4bit/sdp4bit_AR_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-2/sdp4bit/sdp4bit_RS.config",
+      "bytes": 78,
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-2/sdp4bit/sdp4bit_RS_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-2/taco/taco_A2A.config",
+      "bytes": 390,
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-2/taco/taco_AG.config",
+      "bytes": 373,
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-2/taco/taco_AG_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-2/taco/taco_AR.config",
+      "bytes": 376,
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-2/taco/taco_AR_Inter.config",
+      "bytes": 372,
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-2/taco/taco_RS.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-2/taco/taco_RS_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-2/taco/taco_SR.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-2/taco/taco_SR_BWD.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-2/tahquant/tahquant_A2A.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-2/tahquant/tahquant_AG.config",
+      "bytes": 80,
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-2/tahquant/tahquant_AR.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-2/tahquant/tahquant_AR_Inter.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-2/tahquant/tahquant_RS.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-2/tahquant/tahquant_RS_Inter.config",
+      "bytes": 79,
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-2/tahquant/tahquant_SR.config",
+      "bytes": 81,
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-2/tahquant/tahquant_SR_BWD.config",
+      "bytes": 80,
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-3/cuzfp/cuzfp_A2A.config",
+      "bytes": 7,
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-3/cuzfp/cuzfp_AG.config",
+      "bytes": 9,
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-3/cuzfp/cuzfp_AR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-3/cuzfp/cuzfp_RS.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-3/cuzfp/cuzfp_RS_Inter.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-3/cuzfp/cuzfp_SR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-3/cuzfp/cuzfp_SR_BWD.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-3/sdp4bit/sdp4bit_A2A.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-3/sdp4bit/sdp4bit_AG.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-3/sdp4bit/sdp4bit_AG_Inter.config",
+      "bytes": 48,
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-3/sdp4bit/sdp4bit_AR.config",
+      "bytes": 61,
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-3/sdp4bit/sdp4bit_AR_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-3/sdp4bit/sdp4bit_RS.config",
+      "bytes": 78,
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-3/sdp4bit/sdp4bit_RS_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-3/taco/taco_A2A.config",
+      "bytes": 390,
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-3/taco/taco_AG.config",
+      "bytes": 373,
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-3/taco/taco_AG_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-3/taco/taco_AR.config",
+      "bytes": 376,
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-3/taco/taco_AR_Inter.config",
+      "bytes": 372,
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-3/taco/taco_RS.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-3/taco/taco_RS_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-3/taco/taco_SR.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-3/taco/taco_SR_BWD.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-3/tahquant/tahquant_A2A.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-3/tahquant/tahquant_AG.config",
+      "bytes": 80,
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-3/tahquant/tahquant_AR.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-3/tahquant/tahquant_AR_Inter.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-3/tahquant/tahquant_RS.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-3/tahquant/tahquant_RS_Inter.config",
+      "bytes": 79,
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-3/tahquant/tahquant_SR.config",
+      "bytes": 81,
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-3/tahquant/tahquant_SR_BWD.config",
+      "bytes": 80,
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-4/cuzfp/cuzfp_A2A.config",
+      "bytes": 7,
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-4/cuzfp/cuzfp_AG.config",
+      "bytes": 9,
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-4/cuzfp/cuzfp_AR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-4/cuzfp/cuzfp_RS.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-4/cuzfp/cuzfp_RS_Inter.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-4/cuzfp/cuzfp_SR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-4/cuzfp/cuzfp_SR_BWD.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-4/sdp4bit/sdp4bit_A2A.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-4/sdp4bit/sdp4bit_AG.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-4/sdp4bit/sdp4bit_AG_Inter.config",
+      "bytes": 48,
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-4/sdp4bit/sdp4bit_AR.config",
+      "bytes": 61,
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-4/sdp4bit/sdp4bit_AR_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-4/sdp4bit/sdp4bit_RS.config",
+      "bytes": 78,
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-4/sdp4bit/sdp4bit_RS_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-4/taco/taco_A2A.config",
+      "bytes": 390,
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-4/taco/taco_AG.config",
+      "bytes": 373,
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-4/taco/taco_AG_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-4/taco/taco_AR.config",
+      "bytes": 376,
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-4/taco/taco_AR_Inter.config",
+      "bytes": 372,
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-4/taco/taco_RS.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-4/taco/taco_RS_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-4/taco/taco_SR.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-4/taco/taco_SR_BWD.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-4/tahquant/tahquant_A2A.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-4/tahquant/tahquant_AG.config",
+      "bytes": 80,
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-4/tahquant/tahquant_AR.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-4/tahquant/tahquant_AR_Inter.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-4/tahquant/tahquant_RS.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-4/tahquant/tahquant_RS_Inter.config",
+      "bytes": 79,
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-4/tahquant/tahquant_SR.config",
+      "bytes": 81,
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-4/tahquant/tahquant_SR_BWD.config",
+      "bytes": 80,
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-5/cuzfp/cuzfp_A2A.config",
+      "bytes": 7,
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-5/cuzfp/cuzfp_AG.config",
+      "bytes": 9,
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-5/cuzfp/cuzfp_AR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-5/cuzfp/cuzfp_RS.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-5/cuzfp/cuzfp_RS_Inter.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-5/cuzfp/cuzfp_SR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-5/cuzfp/cuzfp_SR_BWD.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-5/sdp4bit/sdp4bit_A2A.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-5/sdp4bit/sdp4bit_AG.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-5/sdp4bit/sdp4bit_AG_Inter.config",
+      "bytes": 48,
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-5/sdp4bit/sdp4bit_AR.config",
+      "bytes": 61,
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-5/sdp4bit/sdp4bit_AR_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-5/sdp4bit/sdp4bit_RS.config",
+      "bytes": 78,
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-5/sdp4bit/sdp4bit_RS_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-5/taco/taco_A2A.config",
+      "bytes": 390,
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-5/taco/taco_AG.config",
+      "bytes": 373,
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-5/taco/taco_AG_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-5/taco/taco_AR.config",
+      "bytes": 376,
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-5/taco/taco_AR_Inter.config",
+      "bytes": 372,
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-5/taco/taco_RS.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-5/taco/taco_RS_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-5/taco/taco_SR.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-5/taco/taco_SR_BWD.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-5/tahquant/tahquant_A2A.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-5/tahquant/tahquant_AG.config",
+      "bytes": 80,
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-5/tahquant/tahquant_AR.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-5/tahquant/tahquant_AR_Inter.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-5/tahquant/tahquant_RS.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-5/tahquant/tahquant_RS_Inter.config",
+      "bytes": 79,
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-5/tahquant/tahquant_SR.config",
+      "bytes": 81,
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-5/tahquant/tahquant_SR_BWD.config",
+      "bytes": 80,
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-6/cuzfp/cuzfp_A2A.config",
+      "bytes": 7,
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-6/cuzfp/cuzfp_AG.config",
+      "bytes": 9,
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-6/cuzfp/cuzfp_AR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-6/cuzfp/cuzfp_RS.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-6/cuzfp/cuzfp_RS_Inter.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-6/cuzfp/cuzfp_SR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-6/cuzfp/cuzfp_SR_BWD.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-6/sdp4bit/sdp4bit_A2A.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-6/sdp4bit/sdp4bit_AG.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-6/sdp4bit/sdp4bit_AG_Inter.config",
+      "bytes": 48,
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-6/sdp4bit/sdp4bit_AR.config",
+      "bytes": 61,
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-6/sdp4bit/sdp4bit_AR_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-6/sdp4bit/sdp4bit_RS.config",
+      "bytes": 78,
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-6/sdp4bit/sdp4bit_RS_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-6/taco/taco_A2A.config",
+      "bytes": 390,
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-6/taco/taco_AG.config",
+      "bytes": 373,
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-6/taco/taco_AG_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-6/taco/taco_AR.config",
+      "bytes": 376,
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-6/taco/taco_AR_Inter.config",
+      "bytes": 372,
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-6/taco/taco_RS.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-6/taco/taco_RS_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-6/taco/taco_SR.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-6/taco/taco_SR_BWD.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-6/tahquant/tahquant_A2A.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-6/tahquant/tahquant_AG.config",
+      "bytes": 80,
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-6/tahquant/tahquant_AR.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-6/tahquant/tahquant_AR_Inter.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-6/tahquant/tahquant_RS.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-6/tahquant/tahquant_RS_Inter.config",
+      "bytes": 79,
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-6/tahquant/tahquant_SR.config",
+      "bytes": 81,
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-6/tahquant/tahquant_SR_BWD.config",
+      "bytes": 80,
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "legacy-7/cuzfp/cuzfp_A2A.config",
+      "bytes": 7,
+      "sha256": "3a76dc7bb9ef74c25ee75c7ff89fee7400e64adcb51962f7220517e331b9a529"
+    },
+    {
+      "path": "legacy-7/cuzfp/cuzfp_AG.config",
+      "bytes": 9,
+      "sha256": "911ce91acafcad76f3c58da654a98c85daf71f062a73f1055ec40d6f22db7fc5"
+    },
+    {
+      "path": "legacy-7/cuzfp/cuzfp_AR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-7/cuzfp/cuzfp_RS.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-7/cuzfp/cuzfp_RS_Inter.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-7/cuzfp/cuzfp_SR.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-7/cuzfp/cuzfp_SR_BWD.config",
+      "bytes": 7,
+      "sha256": "c88ab5e4e6e97483f5842dec550dd11509e7c337f3340e76e6583b4190f6d108"
+    },
+    {
+      "path": "legacy-7/sdp4bit/sdp4bit_A2A.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-7/sdp4bit/sdp4bit_AG.config",
+      "bytes": 49,
+      "sha256": "eb9ff1df8ffe03d6787128c2849acd9d5c1cd8e2f2cfd4fc236445fe25585ddb"
+    },
+    {
+      "path": "legacy-7/sdp4bit/sdp4bit_AG_Inter.config",
+      "bytes": 48,
+      "sha256": "38226ad5c12fd87e1c205f64f38fdcc7768136f796618230be43c2fa44c3fb8f"
+    },
+    {
+      "path": "legacy-7/sdp4bit/sdp4bit_AR.config",
+      "bytes": 61,
+      "sha256": "1e9c6f82dcb08e51cbd169b5de8996f388e82b1b41e344483a4012ce5a2ede92"
+    },
+    {
+      "path": "legacy-7/sdp4bit/sdp4bit_AR_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-7/sdp4bit/sdp4bit_RS.config",
+      "bytes": 78,
+      "sha256": "029860ec0cb3f96dbe45b9bb549e92577e52f28c70d76eed5af826172ceccd19"
+    },
+    {
+      "path": "legacy-7/sdp4bit/sdp4bit_RS_Inter.config",
+      "bytes": 130,
+      "sha256": "fad5240af46ca40f535da276cf0e15ad45e99d0504205ce455911acbaad1d872"
+    },
+    {
+      "path": "legacy-7/taco/taco_A2A.config",
+      "bytes": 390,
+      "sha256": "cefed938b8dcef6d011c57410178ca02dbf41e28de79731d49b4843a9c78831c"
+    },
+    {
+      "path": "legacy-7/taco/taco_AG.config",
+      "bytes": 373,
+      "sha256": "c120c2c1feb857f4db4dc933aeeb4d1ce6a9f526a8efa27c7089036b91452588"
+    },
+    {
+      "path": "legacy-7/taco/taco_AG_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-7/taco/taco_AR.config",
+      "bytes": 376,
+      "sha256": "c38660a9e319473f4bbb01c973e08ca97a1f90c178efb590cdd5d03164b30ec6"
+    },
+    {
+      "path": "legacy-7/taco/taco_AR_Inter.config",
+      "bytes": 372,
+      "sha256": "c9ef38b96bd5816391d08faa8ef093a198713de4b40b44ddeb4f8c743427c1d6"
+    },
+    {
+      "path": "legacy-7/taco/taco_RS.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-7/taco/taco_RS_Inter.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-7/taco/taco_SR.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-7/taco/taco_SR_BWD.config",
+      "bytes": 333,
+      "sha256": "102b575a75e636ef40f6386d36429ac7fb12c5de5764096328e625cf0e242444"
+    },
+    {
+      "path": "legacy-7/tahquant/tahquant_A2A.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-7/tahquant/tahquant_AG.config",
+      "bytes": 80,
+      "sha256": "4f4088f9ae993279683f3c5256c9f138afd5a28a314e9ff7e0ed012ab40dd896"
+    },
+    {
+      "path": "legacy-7/tahquant/tahquant_AR.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-7/tahquant/tahquant_AR_Inter.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-7/tahquant/tahquant_RS.config",
+      "bytes": 81,
+      "sha256": "19248239da1cbf9653de086e9443dab58f6391887f9f05ef0e14c134840e9f55"
+    },
+    {
+      "path": "legacy-7/tahquant/tahquant_RS_Inter.config",
+      "bytes": 79,
+      "sha256": "4ea077c4c66d3680d1ae037115fa3720a13acf12e5bd634db02d7dcd30bb03aa"
+    },
+    {
+      "path": "legacy-7/tahquant/tahquant_SR.config",
+      "bytes": 81,
+      "sha256": "f7b0b5e8bef9c0fa6cd4a1296c979ddffa1ea2a7e6817a1b04d7bc126f73b97e"
+    },
+    {
+      "path": "legacy-7/tahquant/tahquant_SR_BWD.config",
+      "bytes": 80,
+      "sha256": "0d70799d5bee4007431fd847fa0e6127c8ccb9644871fab16a9e6c4df72a0f15"
+    },
+    {
+      "path": "nccl.gpulingjun010013003224.181798.log",
+      "bytes": 7320,
+      "sha256": "66dfe5fbe0fde228ea72070e0ba8012f806f9830973bcee5b55f2ab2ca4a1b66"
+    },
+    {
+      "path": "nccl.gpulingjun010013003224.181799.log",
+      "bytes": 6769,
+      "sha256": "8640b0a95ff329d1881dd9a4412de3ed159ea4495b06a840c3ded8f89907aa87"
+    },
+    {
+      "path": "nccl.gpulingjun010013003224.181800.log",
+      "bytes": 7325,
+      "sha256": "673898e4e8a6b097e6732543415286dbacb53548bd8ff8bd86d2791b7b10ae7c"
+    },
+    {
+      "path": "nccl.gpulingjun010013003224.181801.log",
+      "bytes": 6761,
+      "sha256": "319823895f19cae30dde232267583edcdea840ad88399603fa1de6fc45441652"
+    },
+    {
+      "path": "nccl.gpulingjun010013003224.181802.log",
+      "bytes": 6776,
+      "sha256": "5e49511f57b02c29fb8ce3e6fd3eb9787f52eb0bbbce8944ce2f2cca3ee004da"
+    },
+    {
+      "path": "nccl.gpulingjun010013003224.181803.log",
+      "bytes": 7336,
+      "sha256": "aa20e80719e198ef5eed153dc191e054c56b57455c9aee787e0e0d4d5817121c"
+    },
+    {
+      "path": "nccl.gpulingjun010013003224.181804.log",
+      "bytes": 6773,
+      "sha256": "81a2bed649d6859d25567d1e2fc0a417a1e3003fb3fa511f3d454667197ae101"
+    },
+    {
+      "path": "nccl.gpulingjun010013003224.181805.log",
+      "bytes": 17318,
+      "sha256": "c31859792d0e1b6ecbee2841069c3034559369a679de439759c01ec92c1a5f0a"
+    },
+    {
+      "path": "old-native-first-shapes-00.jsonl",
+      "bytes": 3578,
+      "sha256": "12747d832c13de8ccb2a5fbdb754f6c621d70882bf14828ee512498abe4c585c"
+    },
+    {
+      "path": "old-native-first-shapes-01.jsonl",
+      "bytes": 3578,
+      "sha256": "1ab5853cced5f29e598a0cb676a1b4b6fdad54f72ca182fc0ca56e3c5aff7acb"
+    },
+    {
+      "path": "old-native-first-shapes-02.jsonl",
+      "bytes": 3578,
+      "sha256": "f6d70f2bcb7ed01cfbeba4559f6712061b9447b66e26de72a4d2909a20497131"
+    },
+    {
+      "path": "old-native-first-shapes-03.jsonl",
+      "bytes": 3578,
+      "sha256": "740f230567960eaa92c7ca3d9aea88ff930618fd6a08786a0266fded33207e8a"
+    },
+    {
+      "path": "old-native-first-shapes-04.jsonl",
+      "bytes": 3578,
+      "sha256": "34d2f86df9472325a62ede387f9cb050d859fa8cc7f3e20ffffa5d13689db96c"
+    },
+    {
+      "path": "old-native-first-shapes-05.jsonl",
+      "bytes": 3578,
+      "sha256": "19cb98d0f5a65e60002a50ffa310785f794737d9513d8973745f63b19b335487"
+    },
+    {
+      "path": "old-native-first-shapes-06.jsonl",
+      "bytes": 3578,
+      "sha256": "e7eceba99ead65eb4600b07088684b35ba8736d3a1f8ef1bd4d436beed384a4a"
+    },
+    {
+      "path": "old-native-first-shapes-07.jsonl",
+      "bytes": 3578,
+      "sha256": "e4de26caadc2aeace899eb50cca2de86bfb135b2206d3b637b8d8230c10d879e"
+    },
+    {
+      "path": "stdout-rank-00.log",
+      "bytes": 100695,
+      "sha256": "26be3d7bd3380757589a2fcc7be2ba3d3bf5f12437557f771175f72af7353582"
+    },
+    {
+      "path": "stdout-rank-01.log",
+      "bytes": 230,
+      "sha256": "16044767a4b5cf5c2544662d90f3f566265ec243bb8947ae5dce0c0231f49fa2"
+    },
+    {
+      "path": "stdout-rank-02.log",
+      "bytes": 230,
+      "sha256": "0740c8f470adec263c713f87fc5b45b47123df8858444fe769d4a2975c725df4"
+    },
+    {
+      "path": "stdout-rank-03.log",
+      "bytes": 230,
+      "sha256": "317e1fdc2d7a0e19c943ebf1c90072afa50d6c79fb6f94f429714cd87f1c72dc"
+    },
+    {
+      "path": "stdout-rank-04.log",
+      "bytes": 230,
+      "sha256": "5f8eb994d3bcd006f3d31084c7b971af19b06ae33c5f9b3f6dfd6cece73fe226"
+    },
+    {
+      "path": "stdout-rank-05.log",
+      "bytes": 230,
+      "sha256": "778b6ac5d3115fe673595af844a775c1273c2acebebb4bbba362213f64ed9670"
+    },
+    {
+      "path": "stdout-rank-06.log",
+      "bytes": 230,
+      "sha256": "c7792d571f960dba2f1488f45052ee3e6cc91f3431a7d9d3004b34fe3d4a5aeb"
+    },
+    {
+      "path": "stdout-rank-07.log",
+      "bytes": 8595,
+      "sha256": "f19aca384135e6097bfb43ab4842a6e9e3e59fa1a65bc6c00d644e64ca4ba43b"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 71337,
+      "sha256": "ae8094c56b9bd29af3e8f3e5c563c2d298fc7954841c973eafc070f36902e9e9"
+    }
+  ]
+}

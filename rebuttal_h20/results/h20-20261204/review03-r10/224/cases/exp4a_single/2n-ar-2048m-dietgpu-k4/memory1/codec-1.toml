@@ -1,0 +1,95 @@
+[runtime]
+mode="normal"
+compression_threshold_bytes=0
+[compressor_plugins]
+compressors=["dietgpu"]
+library_path="/home/shared/moccl/tmp-env-h20-20261203/repo/build/plugins"
+
+[normal.all_reduce.default]
+compressor="dietgpu"
+[normal.all_reduce.default.config]
+probBits = 10
+batchFrames = 16
+
+
+[normal.all_reduce.intra]
+compressor="dietgpu"
+[normal.all_reduce.intra.config]
+probBits = 10
+batchFrames = 16
+
+
+[normal.all_reduce.inter]
+compressor="dietgpu"
+[normal.all_reduce.inter.config]
+probBits = 10
+batchFrames = 16
+
+
+[normal.reduce_scatter.default]
+compressor="dietgpu"
+[normal.reduce_scatter.default.config]
+probBits = 10
+batchFrames = 16
+
+
+[normal.reduce_scatter.intra]
+compressor="dietgpu"
+[normal.reduce_scatter.intra.config]
+probBits = 10
+batchFrames = 16
+
+
+[normal.reduce_scatter.inter]
+compressor="dietgpu"
+[normal.reduce_scatter.inter.config]
+probBits = 10
+batchFrames = 16
+
+
+[normal.all_gather.default]
+compressor="dietgpu"
+[normal.all_gather.default.config]
+probBits = 10
+batchFrames = 16
+
+
+[normal.all_gather.intra]
+compressor="dietgpu"
+[normal.all_gather.intra.config]
+probBits = 10
+batchFrames = 16
+
+
+[normal.all_gather.inter]
+compressor="dietgpu"
+[normal.all_gather.inter.config]
+probBits = 10
+batchFrames = 16
+
+
+[normal.all_to_all.default]
+compressor="dietgpu"
+[normal.all_to_all.default.config]
+probBits = 10
+batchFrames = 16
+
+
+[normal.all_to_all.intra]
+compressor="dietgpu"
+[normal.all_to_all.intra.config]
+probBits = 10
+batchFrames = 16
+
+
+[normal.all_to_all.inter]
+compressor="dietgpu"
+[normal.all_to_all.inter.config]
+probBits = 10
+batchFrames = 16
+
+
+[pipeline]
+depth=4
+[autotune]
+enabled=false

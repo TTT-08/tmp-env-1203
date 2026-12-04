@@ -1,0 +1,30 @@
+{
+  "rank": 9,
+  "pid": 380645,
+  "parent_pid": 380637,
+  "returncode": 0,
+  "started_unix": 1796346285.023922,
+  "ended_unix": 1796346304.0450332,
+  "argv": [
+    "/home/local/coccl/tmp-env-h20-20261203/repo/scripts/micro_worker.py",
+    "--output",
+    "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r10/exp4a_chain/2n-c3-old/memory1",
+    "--method",
+    "old",
+    "--codec",
+    "sdp4bit",
+    "--warmup",
+    "5",
+    "--iterations",
+    "20",
+    "--quick-test",
+    "--op",
+    "c3",
+    "--bytes",
+    "2147483648",
+    "--depth",
+    "1",
+    "--execution",
+    "concurrent"
+  ]
+}

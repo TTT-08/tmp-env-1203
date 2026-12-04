@@ -1,0 +1,65 @@
+gpulingjun010013003224:153153:153153 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Bootstrap: Using eth0:10.13.3.224<0>
+gpulingjun010013003224:153153:153153 [0] NCCL INFO cudaDriverVersion 12080
+gpulingjun010013003224:153153:153153 [0] NCCL INFO NCCL version 2.28.3+cuda12.8
+gpulingjun010013003224:153153:153153 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+gpulingjun010013003224:153153:153153 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+gpulingjun010013003224:153153:153153 [0] NCCL INFO NCCL_IB_HCA set to mlx5_bond_0:1,mlx5_bond_1:1,mlx5_bond_2:1,mlx5_bond_3:1
+gpulingjun010013003224:153153:153153 [0] NCCL INFO NET/IB : Using [0]mlx5_bond_0:1/RoCE [1]mlx5_bond_1:1/RoCE [2]mlx5_bond_2:1/RoCE [3]mlx5_bond_3:1/RoCE [RO]; OOB eth0:10.13.3.224<0>
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Initialized NET plugin IB
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Assigned NET plugin IB to comm
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Using network IB
+gpulingjun010013003224:153153:153153 [0] NCCL INFO ncclCommInitRank comm 0x55fce77ef1a0 rank 0 nranks 16 cudaDev 0 nvmlDev 0 busId 8000 commId 0xc3b68f9f712a082d - Init START
+gpulingjun010013003224:153153:153153 [0] NCCL INFO RAS client listening socket at ::1<28028>
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Bootstrap timings total 0.124033 (create 0.000029, send 0.000066, recv 0.083899, ring 0.000939, delay 0.000001)
+gpulingjun010013003224:153153:153153 [0] NCCL INFO NCCL_CUMEM_ENABLE set by environment to 1.
+gpulingjun010013003224:153153:153153 [0] NCCL INFO MNNVL busId 0x8000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0
+gpulingjun010013003224:153153:153153 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-47,96-143. (GPU affinity = 0-47,96-143 ; CPU affinity = 0-191).
+gpulingjun010013003224:153153:153153 [0] NCCL INFO NCCL_NVLS_ENABLE set by environment to 0.
+gpulingjun010013003224:153153:153153 [0] NCCL INFO comm 0x55fce77ef1a0 rank 0 nRanks 16 nNodes 2 localRanks 8 localRank 0 MNNVL 0
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 00/08 :  0  7  5  6  4  2  3  9  8 15 13 14 12 10 11  1
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 01/08 :  0  7  5  6  4  2 11  9  8 15 13 14 12 10  3  1
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 02/08 :  0  7  5  6 12 10 11  9  8 15 13 14  4  2  3  1
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 03/08 :  0  7  5 14 12 10 11  9  8 15 13  6  4  2  3  1
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 04/08 :  0  7  5  6  4  2  3  9  8 15 13 14 12 10 11  1
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 05/08 :  0  7  5  6  4  2 11  9  8 15 13 14 12 10  3  1
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 06/08 :  0  7  5  6 12 10 11  9  8 15 13 14  4  2  3  1
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 07/08 :  0  7  5 14 12 10 11  9  8 15 13  6  4  2  3  1
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Trees [0] -1/-1/-1->0->7 [1] 1/-1/-1->0->7 [2] 1/-1/-1->0->7 [3] 1/-1/-1->0->7 [4] -1/-1/-1->0->7 [5] 1/-1/-1->0->7 [6] 1/-1/-1->0->7 [7] 1/-1/-1->0->7
+gpulingjun010013003224:153153:153153 [0] NCCL INFO P2P Chunksize set to 131072
+gpulingjun010013003224:153153:153153 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0
+gpulingjun010013003224:153153:153287 [0] NCCL INFO [Proxy Service] Device 0 CPU core 28
+gpulingjun010013003224:153153:153288 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 29
+gpulingjun010013003224:153153:153153 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so. Using internal tuner plugin.
+gpulingjun010013003224:153153:153153 [0] NCCL INFO NCCL_PROTO set by environment to Simple
+gpulingjun010013003224:153153:153153 [0] NCCL INFO NCCL_ALGO set by environment to Tree
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Enabled NCCL Func/Proto/Algo Matrix:
+     Function |       LL     LL128    Simple   |          Tree           Ring  CollNetDirect   CollNetChain           NVLS       NVLSTree            PAT  
+    Broadcast |        0         0         1   |             1              0              0              0              0              0              0  
+       Reduce |        0         0         1   |             1              0              0              0              0              0              0  
+    AllGather |        0         0         1   |             1              0              0              0              0              0              0  
+ReduceScatter |        0         0         1   |             1              0              0              0              0              0              0  
+    AllReduce |        0         0         1   |             1              0              0              0              0              0              0  
+
+gpulingjun010013003224:153153:153153 [0] NCCL INFO threadThresholds 8/8/64 | 128/8/64 | 512 | 512
+gpulingjun010013003224:153153:153153 [0] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+gpulingjun010013003224:153153:153153 [0] NCCL INFO CC Off, workFifoBytes 1048576
+gpulingjun010013003224:153153:153153 [0] NCCL INFO ncclCommInitRank comm 0x55fce77ef1a0 rank 0 nranks 16 cudaDev 0 nvmlDev 0 busId 8000 commId 0xc3b68f9f712a082d - Init COMPLETE
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 16 total 2.07 (kernels 0.17, alloc 1.03, bootstrap 0.12, allgathers 0.04, topo 0.58, graphs 0.04, connections 0.09, rest 0.00)
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 02/0 : 0[0] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 03/0 : 0[0] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 05/0 : 0[0] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 06/0 : 0[0] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 07/0 : 0[0] -> 1[1] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 00/0 : 0[0] -> 7[7] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 01/0 : 0[0] -> 7[7] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 02/0 : 0[0] -> 7[7] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 03/0 : 0[0] -> 7[7] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 04/0 : 0[0] -> 7[7] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 05/0 : 0[0] -> 7[7] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 06/0 : 0[0] -> 7[7] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Channel 07/0 : 0[0] -> 7[7] via P2P/CUMEM
+gpulingjun010013003224:153153:153153 [0] NCCL INFO Connected all trees
+gpulingjun010013003224:153153:153153 [0] NCCL INFO comm 0x55fce77ef1a0 rank 0 nranks 16 cudaDev 0 busId 8000 - Destroy COMPLETE

@@ -1,0 +1,31 @@
+{
+  "reason": "framework_requested_exit",
+  "attempted_step": 1,
+  "completed_recorded_steps": 1,
+  "iteration_complete": false,
+  "seconds": 59.74968475103378,
+  "observation": {
+    "loss": {},
+    "skipped_iter": 1,
+    "should_checkpoint": true,
+    "should_exit": true,
+    "exit_code": 16,
+    "grad_norm": null,
+    "num_zeros_in_grad": null,
+    "max_attention_logit": 0,
+    "samples_seen_in_iteration": null
+  },
+  "compute_reference_calls": {
+    "elided_all_reduce": 14307,
+    "elided_all_gather": 76,
+    "elided_reduce_scatter": 114,
+    "retained_collectives": 17,
+    "gpu_control_drains": 17,
+    "nccl_barrier_drains": 36,
+    "preserved_alias_all_gather": 76,
+    "filled_all_gather": 0,
+    "payload_events": 7198,
+    "payload_event_waits": 7198,
+    "coalescing_contexts": 190
+  }
+}

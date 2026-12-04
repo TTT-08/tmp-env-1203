@@ -1,0 +1,33 @@
+{
+  "group": "exp3_micro",
+  "name": "rs-1024m-fewer_slices",
+  "method": "runtime",
+  "nodes": 2,
+  "op": "rs",
+  "size": 1073741824,
+  "codec": "sdp4bit",
+  "depth": 1,
+  "auto": true,
+  "modes": [
+    "memory1"
+  ],
+  "pool_mode": null,
+  "policy": "fewer_slices",
+  "algorithm": null,
+  "model": null,
+  "sequence": null,
+  "tp": 4,
+  "warmup": 5,
+  "iterations": 20,
+  "repeat": null,
+  "controlled": false,
+  "shapes": [],
+  "environment": {},
+  "variant": null,
+  "execution": "concurrent",
+  "initialization": "random",
+  "mock_data": "1",
+  "mode": "memory1",
+  "profile": "quick",
+  "matrix": "sdp-main-r23-three-3w3m-v1"
+}

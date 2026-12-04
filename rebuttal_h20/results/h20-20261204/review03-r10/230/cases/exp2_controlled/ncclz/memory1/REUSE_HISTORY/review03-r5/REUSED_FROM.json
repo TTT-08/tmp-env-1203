@@ -1,0 +1,414 @@
+{
+  "source": "/home/local/coccl/tmp-env-h20-20261203/rebuttal-results/review03-r4/exp2_controlled/ncclz/memory1",
+  "reason": "unchanged successful random-input measurement or verified unchanged native execution path; no GPU repeat",
+  "files": [
+    {
+      "path": "case.json",
+      "sha256": "437bb348d4a64fc07d2e6504234d52719095b033fd5cbc415c94eb7906cf6c84"
+    },
+    {
+      "path": "args-rank-08.json",
+      "sha256": "ce1258dec635439cc057acfde637dcf6265c663d90226d34eb3f8aec041c6138"
+    },
+    {
+      "path": "exit-rank-10.json",
+      "sha256": "1042408bca76fcdc7e1438b54c1e876db1c1485e573d6dbd47d837cb8ad22b6c"
+    },
+    {
+      "path": "rank-11.json",
+      "sha256": "e7fef29bd19db06feaa36bf2a6053ba35c3745f5ec064f79312de1328c089b31"
+    },
+    {
+      "path": "initial-weights-11.json",
+      "sha256": "07cfbde704aa531f5cf0974c49db0c7e92f4f503243374587d4812071b875985"
+    },
+    {
+      "path": "steps-rank-14.jsonl",
+      "sha256": "481381fbfeaf8cfd4e24ad6d3003c93817c1f19b0ed32d855d4faf3c551b977c"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.265198.log",
+      "sha256": "370731b86f8c4f2eb2cc337abf6740cad6686195ce14a34d4525db888c70036e"
+    },
+    {
+      "path": "exit-rank-12.json",
+      "sha256": "5c8418090e259e9119292fa5a262d55f6c25a483cc7c880df60041eeabc8614c"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.265202.log",
+      "sha256": "2e6036ed3eb1c913149ca01565ae7d787ff25ae1d17d76435681627a708c198c"
+    },
+    {
+      "path": "steps-rank-11.jsonl",
+      "sha256": "ca83f10ee69afe654c1d76a968fb5654c26adbc5303053ea9c2ba76d15626118"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.265197.log",
+      "sha256": "78e155606ca1807fbd58b1deaca4eefc41bbb694d1652089d81411a3b3f0855f"
+    },
+    {
+      "path": "exit-rank-08.json",
+      "sha256": "793687b5d0685b305aa9ca1b787e7e530c4380c2fb8b9f757e8671f402a3222c"
+    },
+    {
+      "path": "exit-rank-09.json",
+      "sha256": "f15066f0fd9dd8a6637f43b7269b0304e548d2e3a9c176067b8470ecfab57e74"
+    },
+    {
+      "path": "args-rank-15.json",
+      "sha256": "3740cc5d6e279999399f309c574bda10461aecca550a7685b52f2edc770c7857"
+    },
+    {
+      "path": "ACTUAL_LAUNCH.json",
+      "sha256": "451e6d99d4146a4735fb4e3a60dd47982e6bb61ebf7c12425731d546953288a9"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.265199.log",
+      "sha256": "87fc06f3f02634c4ea0ab2a250eea33e332cdef52f5d4403cb34376e710d5931"
+    },
+    {
+      "path": "steps-rank-09.jsonl",
+      "sha256": "b0be1fdf9bb7b0948b246610ad5f3765ad976b5074e6f369762a7ec8781abdb3"
+    },
+    {
+      "path": "stdout-rank-15.log",
+      "sha256": "cf4d0855c2cc6df0a4fb99f4c9f45aaf6b1b94e74d2c615dba40acb25fd32a07"
+    },
+    {
+      "path": "args-rank-10.json",
+      "sha256": "a3aa05a0b7a8d5a2c519a404bf6bb2b3ab15bf4e610919254ff1cde69752910c"
+    },
+    {
+      "path": "rank-15.json",
+      "sha256": "050f28b02077436594f7dfa600866d0c666113e653997524056744552c90ad9a"
+    },
+    {
+      "path": "exit-rank-11.json",
+      "sha256": "8864c1bdbc3aa13bfa985bc0229abbd6d4ec0ae2e4fcd0f4008d1599fc618b04"
+    },
+    {
+      "path": "args-rank-11.json",
+      "sha256": "81c4a4cbc3509fad7d55e23d15f75da39f42508933a9cc680f3edb0780fc0961"
+    },
+    {
+      "path": "args-rank-14.json",
+      "sha256": "9fd8b68ef242a0d6d95f75514dcd0051cf21f0d9e60339200af201702fbdb57d"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.265204.log",
+      "sha256": "16eeee70c1c4daad42f3382fca08d5a0cb18b41b0e09dc935a3ed6a953e3024e"
+    },
+    {
+      "path": "framework-rank-15.json",
+      "sha256": "4981885cf8268840a167f13b85c09970703ac6d15aa12c42858f7b832a25302d"
+    },
+    {
+      "path": "initial-weights-15.json",
+      "sha256": "07cfbde704aa531f5cf0974c49db0c7e92f4f503243374587d4812071b875985"
+    },
+    {
+      "path": "stdout-rank-13.log",
+      "sha256": "b6b2516d99654cae308d5b1551f93ce9ade94a5d3b9ca1dc6e906b579381b239"
+    },
+    {
+      "path": "stdout-rank-08.log",
+      "sha256": "2809beb77f4bda52cf5a8dd990b8e63226008af9915d01b1b3ff411af0d9fcfe"
+    },
+    {
+      "path": "steps-rank-10.jsonl",
+      "sha256": "5dc2a170eedcdda0ab2261dd32a4aad4a22bd164cac78d7e6104681df81e1b1f"
+    },
+    {
+      "path": "rank-14.json",
+      "sha256": "b93d99c8b954c0ad167a94c1b5084d950dd26195d142bf487e5ca85592825521"
+    },
+    {
+      "path": "rank-12.json",
+      "sha256": "4e25447a0e566033021c3083feea68602084f6e3705a8c0370412046f33bc7be"
+    },
+    {
+      "path": "framework-rank-09.json",
+      "sha256": "f0cdd6b195246301a2c6e005084b28bc9c5b27a5fa6e93ebf8b48027d4dcef06"
+    },
+    {
+      "path": "LOCAL_EXIT.json",
+      "sha256": "0ee539bced7cbce1690b26307779dc7325704a8b5781d12e028518a4f7d3d603"
+    },
+    {
+      "path": "stdout-rank-10.log",
+      "sha256": "0e680fd795d2c878a3441eb051a52fdddbaad1946c2c848a3fa96f90299f8a5c"
+    },
+    {
+      "path": "args-rank-12.json",
+      "sha256": "c36d0a22202b62ff4e4093caf3c4139e434c03d01ec33a5196298a0d9cb5a54d"
+    },
+    {
+      "path": "stdout-rank-14.log",
+      "sha256": "de7a91fb865034bdc608871add8be1a67ea673ce6bdb3d1f05d86e51f1b1f2f9"
+    },
+    {
+      "path": "stdout-rank-11.log",
+      "sha256": "c76921f0b6c6f047134b32eed42b1a53f720e5f9dabf1951176a16c2b3495ba0"
+    },
+    {
+      "path": "rank-09.json",
+      "sha256": "364ea50aeed016b7035d43126359e0a042e8ffba93a1f309e2e361472129ee1f"
+    },
+    {
+      "path": "stdout-rank-12.log",
+      "sha256": "6ab9df3463a5768d0f4564e639fb1fc58a7bcee817f90040e31484613236712a"
+    },
+    {
+      "path": "initial-weights-12.json",
+      "sha256": "ed587f88ef8d6c66f7e15880835059239825f92fd0f2f66267a1e329cb5e5382"
+    },
+    {
+      "path": "args-rank-13.json",
+      "sha256": "6d218a4c37ad2b9f720916b010f68a07d570a8350273b4895009b3b398baa9e3"
+    },
+    {
+      "path": "framework-rank-10.json",
+      "sha256": "7d6b3ea2e1625054a5d4f6b6d2c0f870ba11593228e97cbe96c66e37d6d2ac0f"
+    },
+    {
+      "path": "exit-rank-14.json",
+      "sha256": "4b27dbf0befcc2506722a4ed9a115191068481fb9b91bbdf98be85a67231a6ff"
+    },
+    {
+      "path": "launcher-1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "steps-rank-15.jsonl",
+      "sha256": "60d42ab2a74230995fa47194d29c88be9acf7e788362cec610a3a31bd0d7db85"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "816aa66c367afb5a8e051a93e45622a66f5f7935065dc2b4b9f5ea77db949029"
+    },
+    {
+      "path": "initial-weights-13.json",
+      "sha256": "e75f049ed721075ffd303c82bded2a51897378ce05ecb30058fafc879fa82451"
+    },
+    {
+      "path": "rank-08.json",
+      "sha256": "65e5329354c10a1725dc624f1ba4ed66eb43c5f2f228f8f00fc517d425fa95de"
+    },
+    {
+      "path": "framework-rank-13.json",
+      "sha256": "76bc6c58187deddefa0fb9cecc60f5521a6a39b8e704179b1c6c02fd42789b29"
+    },
+    {
+      "path": "initial-weights-09.json",
+      "sha256": "e75f049ed721075ffd303c82bded2a51897378ce05ecb30058fafc879fa82451"
+    },
+    {
+      "path": "exit-rank-13.json",
+      "sha256": "f1c57b13710538291504be78474f69df063cea5d1c48689f3d19ee715b99e33e"
+    },
+    {
+      "path": "initial-weights-08.json",
+      "sha256": "ed587f88ef8d6c66f7e15880835059239825f92fd0f2f66267a1e329cb5e5382"
+    },
+    {
+      "path": "steps-rank-12.jsonl",
+      "sha256": "7191cacdbdb09f2d07ff7947aedaa488fab318efd71c46f6f4256b18edd7012f"
+    },
+    {
+      "path": "framework-rank-08.json",
+      "sha256": "c881dc52f0a1c278ad9cd1c6f4e17f7f7959ee4762fe8c856725b43284c5e3b0"
+    },
+    {
+      "path": "rank-13.json",
+      "sha256": "f8e4425b1f5212b5a462eb1034f2a74a277cb09cab7ab9a4b6ff27987f141ef4"
+    },
+    {
+      "path": "framework-rank-12.json",
+      "sha256": "65786e9d7bfe34144bc5b546f7c70c14c8b1a10dd2d06045fb404336f7806570"
+    },
+    {
+      "path": "framework-rank-11.json",
+      "sha256": "b370cb268c4e9137a54ccf12db65885ab637c9050daf01f52b7e650875db2354"
+    },
+    {
+      "path": "exit-rank-15.json",
+      "sha256": "40da55d076ef11e4a3140500903dcc4c7fedde8fea5d71d32e5013392c6ba778"
+    },
+    {
+      "path": "steps-rank-08.jsonl",
+      "sha256": "2eb6f611b8c0201b03374fbd8f33dca9fb5800180b1a049826459043fb44a552"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.265200.log",
+      "sha256": "4c3822a1ab0fbd79db6360ab5680f67e4c9f841d3f98c571a5e9b50529fd06d6"
+    },
+    {
+      "path": "steps-rank-13.jsonl",
+      "sha256": "fccea0e4b51edf48a0f1d28316548d0e19490baa69323a3293b8e610e86f6cdb"
+    },
+    {
+      "path": "initial-weights-10.json",
+      "sha256": "dfd6a4d93ea8968036b6b7e77c2ff22ee4b391751936590d6d383eda441267bd"
+    },
+    {
+      "path": "args-rank-09.json",
+      "sha256": "b6b441d05fd77e30431d1ededb51a6f666ed256931e791ab4dfd51110049de87"
+    },
+    {
+      "path": "rank-10.json",
+      "sha256": "fd914d83afcad64a8fb8469506586134f313f5a8f64fa56c0c4c5b88dfcbb902"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.265201.log",
+      "sha256": "8474e319836e1b1fc3cb58d1764815d328b2dadcfc99ee1d7f173f8bc09d3a8e"
+    },
+    {
+      "path": "initial-weights-14.json",
+      "sha256": "dfd6a4d93ea8968036b6b7e77c2ff22ee4b391751936590d6d383eda441267bd"
+    },
+    {
+      "path": "framework-rank-14.json",
+      "sha256": "12dc3aa1e1a0b615752da92a9ab6c3f0b0bed2acee8941fe5b6b789bdaab1b71"
+    },
+    {
+      "path": "nccl.gpulingjun010013003230.265203.log",
+      "sha256": "f6739ed81f9d3ea273e001fedf56f2f944e9e5a6c10c70b97d42edaa29d90c22"
+    },
+    {
+      "path": "CHILD_PROCESS.json",
+      "sha256": "447f5708f2efa09bff0e6a6cadcc20c4d33131abb153e1acdd446abcf9a9f5e6"
+    },
+    {
+      "path": "stdout-rank-09.log",
+      "sha256": "32d78b4b093f299cb9068a1d2f9b14dc795659e1a0c272932d066bfbd5ebaedf"
+    }
+  ],
+  "prior_reuse_receipt": null,
+  "source_execution_path_proof": {
+    "file": "scripts/runtime_config.py",
+    "candidate_sha256": "b75c7f3f187e557a1603b2495023440baa6d3cec9cdab387cfde4765f9fa44d9",
+    "reuse": {
+      "unchanged_execution_paths": [
+        "exp1a/concurrent-L0P0/memory1",
+        "exp1a/concurrent-L0P1/memory1",
+        "exp1a/concurrent-L1P0/memory1",
+        "exp1a/concurrent-L1P1/memory1",
+        "exp1a/concurrent-L1P1_cap/memory1",
+        "exp1a/sequential-L0P0/memory1",
+        "exp1a/sequential-L0P1/memory1",
+        "exp1a/sequential-L1P0/memory1",
+        "exp1a/sequential-L1P1/memory1",
+        "exp1a/sequential-L1P1_cap/memory1",
+        "exp1b/L0P0/memory1",
+        "exp1b/L1P0/memory1",
+        "exp1b/L1P1/memory1",
+        "exp2/ncclz/memory1",
+        "exp2/old/memory1",
+        "exp2/raw/memory1",
+        "exp2/runtime/dual_nvml",
+        "exp2/uccl/memory1",
+        "exp2/zip/memory1",
+        "exp2_controlled/ncclz/memory1",
+        "exp2_controlled/old/memory1",
+        "exp2_controlled/runtime/memory1",
+        "exp2_dynamic/shape-budget-cache/memory1",
+        "exp3_micro/ar-1024m-fewer_slices/memory1",
+        "exp3_micro/ar-1024m-lower_memory/memory1",
+        "exp3_micro/ar-2048m-fewer_slices/memory1",
+        "exp3_micro/ar-2048m-lower_memory/memory1",
+        "exp3_micro/ar-512m-fewer_slices/memory1",
+        "exp3_micro/ar-512m-lower_memory/memory1",
+        "exp3_micro/rs-1024m-fewer_slices/memory1",
+        "exp3_micro/rs-1024m-lower_memory/memory1",
+        "exp3_micro/rs-2048m-fewer_slices/memory1",
+        "exp3_micro/rs-2048m-lower_memory/memory1",
+        "exp3_micro/rs-512m-fewer_slices/memory1",
+        "exp3_micro/rs-512m-lower_memory/memory1",
+        "exp3_training/lower_memory/memory1",
+        "exp4a_chain/2n-c3-runtime/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k4/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k8/memory1",
+        "exp4a_single/2n-ar-2048m-raw/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k4/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k8/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k4/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k8/memory1"
+      ]
+    },
+    "proof_type": "old micro-only operation codec-list initialization; no prior successful old micro case, both old training paths independent",
+    "original_record": {
+      "status": "ready_local_cpu_contract_pass_gpu_confirmation_pending",
+      "created_utc": "2026-12-03T22:42:40.538457+00:00",
+      "deployment_anchor": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/candidate/scripts/runtime_config.py",
+      "candidate_sha256": "b75c7f3f187e557a1603b2495023440baa6d3cec9cdab387cfde4765f9fa44d9",
+      "before_sha256": "18ba6b942a9432712eba785e5ea7e29a9506623e5e96ec6bcdd65caea3d0606f",
+      "files": [
+        {
+          "path": "scripts/runtime_config.py",
+          "candidate": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/candidate/scripts/runtime_config.py",
+          "candidate_sha256": "b75c7f3f187e557a1603b2495023440baa6d3cec9cdab387cfde4765f9fa44d9",
+          "before_sha256": "18ba6b942a9432712eba785e5ea7e29a9506623e5e96ec6bcdd65caea3d0606f"
+        }
+      ],
+      "patch": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/LEGACY_MICRO_CODEC_LISTS.patch",
+      "patch_sha256": "54975526869f3aca0322a00026b12932dcb1915e7f44b489b3857f27efdeda3c",
+      "scope": "only six task-process environment keys for old micro codec initialization; no installed environment/native/GPU/source mutation",
+      "evidence": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/FAILURE_EVIDENCE.json",
+      "source_evidence": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/SOURCE_EVIDENCE.json",
+      "cpu_contract": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/CPU_CONTRACT_VERIFIED.json",
+      "library_evidence": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/LIBRARY_IDENTITY_AND_DEPENDENCIES.json",
+      "reuse": "work/rebuttal-h20-20261204/review03/legacy-c3-fix/REUSE_SUCCESSFUL_CONFIGS.json",
+      "reuse_case_paths": [
+        "exp1a/concurrent-L0P0/memory1",
+        "exp1a/concurrent-L0P1/memory1",
+        "exp1a/concurrent-L1P0/memory1",
+        "exp1a/concurrent-L1P1/memory1",
+        "exp1a/concurrent-L1P1_cap/memory1",
+        "exp1a/sequential-L0P0/memory1",
+        "exp1a/sequential-L0P1/memory1",
+        "exp1a/sequential-L1P0/memory1",
+        "exp1a/sequential-L1P1/memory1",
+        "exp1a/sequential-L1P1_cap/memory1",
+        "exp1b/L0P0/memory1",
+        "exp1b/L1P0/memory1",
+        "exp1b/L1P1/memory1",
+        "exp2/ncclz/memory1",
+        "exp2/old/memory1",
+        "exp2/raw/memory1",
+        "exp2/runtime/dual_nvml",
+        "exp2/uccl/memory1",
+        "exp2/zip/memory1",
+        "exp2_controlled/ncclz/memory1",
+        "exp2_controlled/old/memory1",
+        "exp2_controlled/runtime/memory1",
+        "exp2_dynamic/shape-budget-cache/memory1",
+        "exp3_micro/ar-1024m-fewer_slices/memory1",
+        "exp3_micro/ar-1024m-lower_memory/memory1",
+        "exp3_micro/ar-2048m-fewer_slices/memory1",
+        "exp3_micro/ar-2048m-lower_memory/memory1",
+        "exp3_micro/ar-512m-fewer_slices/memory1",
+        "exp3_micro/ar-512m-lower_memory/memory1",
+        "exp3_micro/rs-1024m-fewer_slices/memory1",
+        "exp3_micro/rs-1024m-lower_memory/memory1",
+        "exp3_micro/rs-2048m-fewer_slices/memory1",
+        "exp3_micro/rs-2048m-lower_memory/memory1",
+        "exp3_micro/rs-512m-fewer_slices/memory1",
+        "exp3_micro/rs-512m-lower_memory/memory1",
+        "exp3_training/lower_memory/memory1",
+        "exp4a_chain/2n-c3-runtime/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k4/memory1",
+        "exp4a_single/2n-ar-2048m-dietgpu-k8/memory1",
+        "exp4a_single/2n-ar-2048m-raw/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k4/memory1",
+        "exp4a_single/2n-ar-2048m-sdp4bit-k8/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k4/memory1",
+        "exp4a_single/2n-ar-2048m-zfp-k8/memory1"
+      ],
+      "gpu_confirmation": "only original failed C3 2GiB FP32 5 warmup + 20 measured; same sampled numerical threshold; all real rank exits0",
+      "native_rebuild_required": false,
+      "gpu_recovery_confirmed": false
+    },
+    "original_record_sha256": "4bc16069bc4c006f44575d9cefe93902f61bb3050bf07f9c71ea00fd531a9c07",
+    "gpu_recovery_confirmed": false
+  }
+}

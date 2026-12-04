@@ -1,0 +1,29 @@
+PROGRESS training_entry
+WARNING: one_logger package is required to enable e2e metrics tracking. please go to https://confluence.nvidia.com/display/MLWFO/Package+Repositories for details to install it
+WARNING:megatron.training.kernel_warmup:This PyTorch build lacks empty_host_cache; pinned cache may remain
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    startup-program-entry-spread ...................: (65.61, 563.95)
+    startup-library-setup ..........................: (8.44, 14.29)
+    startup-program-setup ..........................: (1148.21, 1237.80)
+    startup-in-process-setup .......................: (0.01, 0.04)
+    startup-in-job-setup ...........................: (66.72, 71.99)
+    startup-initialize-megatron ....................: (2758.71, 3401.95)
+    startup-set-jit-fusion-options .................: (4895.40, 5846.34)
+    all-reduce-start-timestamps-tensor .............: (3.81, 955.01)
+    startup-megatron-init-local ....................: (8678.83, 9324.17)
+    startup-megatron-init-global ...................: (10494.71, 10495.12)
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    model-and-optimizer-setup ......................: (386.40, 386.92)
+    train/valid/test-data-iterators-setup ..........: (12.44, 64.55)
+PROGRESS {"rank": 15, "step": 0, "seq": 8192, "seconds": 39.95842447131872, "phase": "warmup", "loss": {"lm loss": 6.587318420410156}, "torch_peak_allocated": 34576867840, "torch_peak_reserved": 35938893824, "device_used_snapshot": 39156121600, "torch_allocated_snapshot": 18536124928, "torch_reserved_snapshot": 35938893824, "non_torch_used_snapshot": 3217227776, "ag_calls": 0, "train_step": {"skipped_iter": 0, "should_checkpoint": false, "should_exit": false, "exit_code": 0, "grad_norm": NaN, "num_zeros_in_grad": null, "max_attention_logit": 0, "samples_seen_in_iteration": 128}, "compute_reference_calls": {"elided_all_reduce": 4769, "elided_all_gather": 0, "elided_reduce_scatter": 38, "retained_collectives": 11, "gpu_control_drains": 11, "nccl_barrier_drains": 24, "preserved_alias_all_gather": 0, "filled_all_gather": 0, "payload_events": 2374, "payload_event_waits": 2374, "coalescing_contexts": 38}, "communication_contexts": [], "runtime_stats": {}}
+ [2026-12-04 05:51:03.640365] iteration        1/       6 | consumed samples:          128 | elapsed time per iteration (ms): 39987.2 | throughput per GPU (TFLOP/s/GPU): 86.3 | learning rate: 9.397114E-06 | global batch size:   128 | lm loss: 6.587318E+00 | loss scale: 1.0 | grad norm: nan | number of skipped iterations:   0 | number of nan iterations:   0 |
+INFO:megatron.core.timers:(min, max) time across ranks (ms):
+    forward-backward ...............................: (35908.22, 36123.40)
+    embedding-grads-all-reduce .....................: (0.02, 0.03)
+    all-grads-sync .................................: (26.28, 28.32)
+    optimizer-copy-to-main-grad ....................: (0.36, 2.53)
+    optimizer-inner-step ...........................: (9.74, 13.61)
+    optimizer-copy-main-to-model-params ............: (1.08, 4.90)
+    optimizer ......................................: (1976.35, 1980.31)
+ERROR:megatron.core.rerun_state_machine:Unexpected result nan on rank 15 at iteration #3 invocation #1 (message='found NaN in local forward loss calculation')
+ERROR:megatron.core.rerun_state_machine:Rank 15, node gpulingjun010013003230.et117, device 7, iteration #3: First rerun: unexpected result is reproducible within the tolerance (nan = nan). Need to rerun on a different GPU to verify correctness.!

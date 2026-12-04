@@ -1,0 +1,1475 @@
+{
+  "conditions": {
+    "group": "exp2_controlled",
+    "name": "old",
+    "method": "old",
+    "nodes": 2,
+    "op": "rs",
+    "size": 2147483648,
+    "codec": "sdp4bit",
+    "depth": 1,
+    "auto": false,
+    "modes": [
+      "memory1"
+    ],
+    "pool_mode": null,
+    "policy": null,
+    "algorithm": null,
+    "model": "8b",
+    "sequence": 8192,
+    "tp": 4,
+    "warmup": 3,
+    "iterations": 3,
+    "repeat": null,
+    "controlled": true,
+    "shapes": [],
+    "environment": {},
+    "variant": null,
+    "execution": "concurrent",
+    "initialization": "random",
+    "mock_data": "1",
+    "mode": "memory1",
+    "profile": "quick",
+    "matrix": "sdp-main-r23-three-3w3m-v1"
+  },
+  "status": "ok",
+  "returncode": 0,
+  "node_exits": [
+    {
+      "node": "224",
+      "returncode": 0,
+      "launch_wall_s": 286.58587931422517,
+      "timeout": false,
+      "oom": false,
+      "unsupported": false,
+      "diagnostic_tail": "41] -1/-1/-1->0->-1 [42] -1/-1/-1->0->-1 [43] -1/-1/-1->0->-1 [44] -1/-1/-1->0->-1 [45] -1/-1/-1->0->-1 [46] -1/-1/-1->0->-1 [47] -1/-1/-1->0->-1 [48] -1/-1/-1->0->-1 [4\ngpulingjun010013003224:135993:135993 [6] NCCL INFO P2P Chunksize set to 524288\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003224:135993:137996 [0] NCCL INFO [Proxy Service] Device 6 CPU core 165\ngpulingjun010013003224:135993:137996 [6] NCCL INFO proxy listening socket at 10.13.3.224<38763>\ngpulingjun010013003224:135993:137997 [0] NCCL INFO [Proxy Service UDS] Device 6 CPU core 166\ngpulingjun010013003224:135993:135993 [6] NCCL INFO 64 coll channels, 64 collnet channels, 0 nvls channels, 64 p2p channels, 64 p2p channels per peer\ngpulingjun010013003224:135993:135993 [6] NCCL INFO CC Off, workFifoBytes 1048576\ngpulingjun010013003224:135993:135993 [6] NCCL INFO ncclCommInitRankConfig comm 0x5558f1bcd1f0 rank 0 nranks 1 cudaDev 6 nvmlDev 6 busId 1a3000 commId 0x12d6869543e2cd4b - Init COMPLETE\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 1 total 1.10 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.00, topo 0.60, graphs 0.00, connections 0.49, rest 0.00)\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Comm config Blocking set to 1\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Initialized NET plugin IB\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Assigned NET plugin IB to comm\ngpulingjun010013003224:135993:135993 [6] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm\ngpulingjun010013003224:135993:135993 [6] NCCL INFO GIN/Plugin: Assigned plugin RMA_IB_PROXY type 2 to comm\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Using network IB\ngpulingjun010013003224:135993:135993 [6] NCCL INFO [Rank 1] ncclCommInitRankConfig comm 0x5558f325c440 rank 1 nranks 4 cudaDev 6 nvmlDev 6 busId 1a3000 commId 0xf027a1abff77b72f - Init START\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Bootstrap timings total 0.005629 (create 0.000023, send 0.000085, recv 0.004596, ring 0.000708, delay 0.000000)\ngpulingjun010013003224:135993:135993 [6] NCCL INFO MNNVL busId 0x1a3000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0\ngpulingjun010013003224:135993:135993 [6] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 6 is 48-95,144-191. (GPU affinity = 48-95,144-191 ; CPU affinity = 0-191).\ngpulingjun010013003224:135993:135993 [6] NCCL INFO NVLS multicast support is available on dev 6\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Rank 1: 4 Net devices\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Rank 1: 0 CollNet devices\ngpulingjun010013003224:135993:135993 [6] NCCL INFO comm 0x5558f325c440 rank 1 nRanks 4 nNodes 2 localRanks 2 localRank 1 MNNVL 0\ngpulingjun010013003224:135993:135993 [6] NCCL INFO NVLS tuning: nChannels 16 chunkSize 131072 treeMaxChunkSize 131072\ngpulingjun010013003224:135993:135993 [6] NCCL INFO NVLS Head  0:  1  3\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Trees [0] 0/3/-1->1->-1 [1] 0/-1/-1->1->3\ngpulingjun010013003224:135993:135993 [6] NCCL INFO P2P Chunksize set to 131072\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Tuning P2P operations with maxP2pPeers = 4\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003224:135993:138027 [0] NCCL INFO [Proxy Service] Device 6 CPU core 167\ngpulingjun010013003224:135993:138028 [0] NCCL INFO [Proxy Service UDS] Device 6 CPU core 168\ngpulingjun010013003224:135993:138027 [6] NCCL INFO proxy listening socket at 10.13.3.224<50567>\ngpulingjun010013003224:135993:135993 [6] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512\ngpulingjun010013003224:135993:135993 [6] NCCL INFO 2 coll channels, 2 collnet channels, 16 nvls channels, 2 p2p channels, 2 p2p channels per peer\ngpulingjun010013003224:135993:135993 [6] NCCL INFO ncclCommInitRankConfig comm 0x5558f325c440 rank 1 nranks 4 cudaDev 6 nvmlDev 6 busId 1a3000 commId 0xf027a1abff77b72f - Init COMPLETE\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 4 total 1.25 (kernels 0.00, alloc 0.01, bootstrap 0.01, allgathers 0.03, topo 0.81, graphs 0.00, connections 0.35, rest 0.05)\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003224:135993:138039 [0] NCCL INFO [Proxy Progress] Device 6 CPU core 168\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 00/0 : 2[2] -> 1[6] [receive] via NET/IB/3/GDRDMA\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 01/0 : 2[2] -> 1[6] [receive] via NET/IB/3/GDRDMA\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 00/0 : 1[6] -> 0[2] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 01/0 : 1[6] -> 0[2] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Connected all rings, use ring PXN 1 GDR 1\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Comm config Blocking set to 1\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Initialized NET plugin IB\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Assigned NET plugin IB to comm\ngpulingjun010013003224:135993:135993 [6] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm\ngpulingjun010013003224:135993:135993 [6] NCCL INFO GIN/Plugin: Assigned plugin RMA_IB_PROXY type 2 to comm\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Using network IB\ngpulingjun010013003224:135993:135993 [6] NCCL INFO [Rank 6] ncclCommInitRankConfig comm 0x5558f6f93f60 rank 6 nranks 16 cudaDev 6 nvmlDev 6 busId 1a3000 commId 0xf3eb8eb4f8aff38b - Init START\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Bootstrap timings total 0.002801 (create 0.000023, send 0.000063, recv 0.000228, ring 0.002410, delay 0.000000)\ngpulingjun010013003224:135993:135993 [6] NCCL INFO MNNVL busId 0x1a3000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0\ngpulingjun010013003224:135993:135993 [6] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 6 is 48-95,144-191. (GPU affinity = 48-95,144-191 ; CPU affinity = 0-191).\ngpulingjun010013003224:135993:135993 [6] NCCL INFO NVLS multicast support is available on dev 6\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Rank 6: 4 Net devices\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Rank 6: 0 CollNet devices\ngpulingjun010013003224:135993:135993 [6] NCCL INFO comm 0x5558f6f93f60 rank 6 nRanks 16 nNodes 2 localRanks 8 localRank 6 MNNVL 0\ngpulingjun010013003224:135993:135993 [6] NCCL INFO NVLS tuning: nChannels 16 chunkSize 131072 treeMaxChunkSize 131072\ngpulingjun010013003224:135993:135993 [6] NCCL INFO NVLS Head  0:  1  9\ngpulingjun010013003224:135993:135993 [6] NCCL INFO NVLS Head  1:  3 11\ngpulingjun010013003224:135993:135993 [6] NCCL INFO NVLS Head  2:  4 12\ngpulingjun010013003224:135993:135993 [6] NCCL INFO NVLS Head  3:  6 14\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Trees [0] 5/-1/-1->6->4 [1] 5/-1/-1->6->4 [2] 5/-1/-1->6->4 [3] 5/14/-1->6->-1 [4] 5/-1/-1->6->4 [5] 5/-1/-1->6->4 [6] 5/-1/-1->6->4 [7] 5/-1/-1->6->14\ngpulingjun010013003224:135993:135993 [6] NCCL INFO P2P Chunksize set to 131072\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Tuning P2P operations with maxP2pPeers = 16\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003224:135993:138051 [0] NCCL INFO [Proxy Service] Device 6 CPU core 59\ngpulingjun010013003224:135993:138054 [0] NCCL INFO [Proxy Service UDS] Device 6 CPU core 60\ngpulingjun010013003224:135993:138051 [6] NCCL INFO proxy listening socket at 10.13.3.224<42865>\ngpulingjun010013003224:135993:135993 [6] NCCL INFO threadThresholds 8/8/64 | 128/8/64 | 512 | 512\ngpulingjun010013003224:135993:135993 [6] NCCL INFO 8 coll channels, 8 collnet channels, 16 nvls channels, 8 p2p channels, 2 p2p channels per peer\ngpulingjun010013003224:135993:135993 [6] NCCL INFO ncclCommInitRankConfig comm 0x5558f6f93f60 rank 6 nranks 16 cudaDev 6 nvmlDev 6 busId 1a3000 commId 0xf3eb8eb4f8aff38b - Init COMPLETE\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Init timings - ncclCommInitRankConfig: rank 6 nranks 16 total 1.24 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.01, topo 0.78, graphs 0.04, connections 0.40, rest 0.01)\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003224:135993:138071 [0] NCCL INFO [Proxy Progress] Device 6 CPU core 60\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 03/0 : 14[6] -> 6[6] [receive] via NET/IB/3/GDRDMA\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 07/0 : 14[6] -> 6[6] [receive] via NET/IB/3/GDRDMA\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 03/0 : 6[6] -> 14[6] [send] via NET/IB/3/GDRDMA\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 07/0 : 6[6] -> 14[6] [send] via NET/IB/3/GDRDMA\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 00/0 : 6[6] -> 4[4] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 01/0 : 6[6] -> 4[4] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 02/0 : 6[6] -> 4[4] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 04/0 : 6[6] -> 4[4] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 05/0 : 6[6] -> 4[4] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 06/0 : 6[6] -> 4[4] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 00/0 : 6[6] -> 5[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 01/0 : 6[6] -> 5[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 02/0 : 6[6] -> 5[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 03/0 : 6[6] -> 5[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 04/0 : 6[6] -> 5[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 05/0 : 6[6] -> 5[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 06/0 : 6[6] -> 5[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 07/0 : 6[6] -> 5[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Connected all trees\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Comm config Blocking set to 1\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Initialized NET plugin IB\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Assigned NET plugin IB to comm\ngpulingjun010013003224:135993:135993 [6] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm\ngpulingjun010013003224:135993:135993 [6] NCCL INFO GIN/Plugin: Assigned plugin RMA_IB_PROXY type 2 to comm\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Using network IB\ngpulingjun010013003224:135993:135993 [6] NCCL INFO [Rank 2] ncclCommInitRankConfig comm 0x5558fbdc0ee0 rank 2 nranks 4 cudaDev 6 nvmlDev 6 busId 1a3000 commId 0x5ed6c67a9c199856 - Init START\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Bootstrap timings total 0.000426 (create 0.000020, send 0.000058, recv 0.000225, ring 0.000059, delay 0.000000)\ngpulingjun010013003224:135993:135993 [6] NCCL INFO MNNVL busId 0x1a3000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0\ngpulingjun010013003224:135993:135993 [6] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 6 is 48-95,144-191. (GPU affinity = 48-95,144-191 ; CPU affinity = 0-191).\ngpulingjun010013003224:135993:135993 [6] NCCL INFO NVLS multicast support is available on dev 6\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Rank 2: 4 Net devices\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Rank 2: 0 CollNet devices\ngpulingjun010013003224:135993:135993 [6] NCCL INFO comm 0x5558fbdc0ee0 rank 2 nRanks 4 nNodes 1 localRanks 4 localRank 2 MNNVL 0\ngpulingjun010013003224:135993:135993 [6] NCCL INFO NVLS tuning: nChannels 16 chunkSize 131072 treeMaxChunkSize 131072\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Trees [0] 1/-1/-1->2->0 [1] 1/-1/-1->2->0 [2] 1/-1/-1->2->0 [3] 1/-1/-1->2->0 [4] 1/-1/-1->2->0 [5] 1/-1/-1->2->0 [6] 1/-1/-1->2->0 [7] 1/-1/-1->2->0 [8] 1/-1/-1->2->0 [9] 1/-1/-1->2->0 [10] 1/-1/-1->2->0 [11] 1/-1/-1->2->0 [12] 1/-1/-1->2->0 [13] 1/-1/-1->2->0 [14] 1/-1/-1->2->0 [15] 1/-1/-1->2->0 [16] 1/-1/-1->2->0 [17] 1/-1/-1->2->0 [18] 1/-1/-1->2->0 [19] 1/-1/-1->2->0 [20] 1/-1/-1->2->0 [21] 1/-1/-1->2->0 [22] 1/-1/-1->2->0 [23] 1/-1/-1->2->0\ngpulingjun010013003224:135993:135993 [6] NCCL INFO P2P Chunksize set to 524288\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003224:135993:138096 [0] NCCL INFO [Proxy Service] Device 6 CPU core 157\ngpulingjun010013003224:135993:138097 [0] NCCL INFO [Proxy Service UDS] Device 6 CPU core 158\ngpulingjun010013003224:135993:138096 [6] NCCL INFO proxy listening socket at 10.13.3.224<35693>\ngpulingjun010013003224:135993:135993 [6] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512\ngpulingjun010013003224:135993:135993 [6] NCCL INFO 24 coll channels, 24 collnet channels, 16 nvls channels, 32 p2p channels, 32 p2p channels per peer\ngpulingjun010013003224:135993:135993 [6] NCCL INFO ncclCommInitRankConfig comm 0x5558fbdc0ee0 rank 2 nranks 4 cudaDev 6 nvmlDev 6 busId 1a3000 commId 0x5ed6c67a9c199856 - Init COMPLETE\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Init timings - ncclCommInitRankConfig: rank 2 nranks 4 total 1.61 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.01, topo 0.73, graphs 0.02, connections 0.62, rest 0.23)\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 00/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 01/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 02/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 03/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 04/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 05/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 06/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 07/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 08/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 09/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 10/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 11/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 12/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 13/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 14/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 15/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 16/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 17/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 18/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 19/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 20/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 21/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 22/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Channel 23/0 : 2[6] -> 1[5] via P2P/CUMEM\ngpulingjun010013003224:135993:135993 [6] NCCL INFO Connected all rings, use ring PXN 0 GDR 1\n",
+      "real_rank_exit_count": 8,
+      "real_rank_exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ended": 1796335484.0884402
+    },
+    {
+      "node": "230",
+      "returncode": 0,
+      "launch_wall_s": 286.5721419528127,
+      "timeout": false,
+      "oom": false,
+      "unsupported": false,
+      "diagnostic_tail": "ulingjun010013003230:262752:262752 [5] NCCL INFO Trees [0] -1/-1/-1->0->-1 [1] -1/-1/-1->0->-1 [2] -1/-1/-1->0->-1 [3] -1/-1/-1->0->-1 [4] -1/-1/-1->0->-1 [5] -1/-1/-1->0->-1 [6] -1/-1/-1->0->-1 [7] -1/-1/-1->0->-1 [8] -1/-1/-1->0->-1 [9] -1/-1/-1->0->-1 [10] -1/-1/-1->0->-1 [11] -1/-1/-1->0->-1 [12] -1/-1/-1->0->-1 [13] -1/-1/-1->0->-1 [14] -1/-1/-1->0->-1 [15] -1/-1/-1->0->-1 [16] -1/-1/-1->0->-1 [17] -1/-1/-1->0->-1 [18] -1/-1/-1->0->-1 [19] -1/-1/-1->0->-1 [20] -1/-1/-1->0->-1 [21] -1/-1/-1->0->-1 [22] -1/-1/-1->0->-1 [23] -1/-1/-1->0->-1 [24] -1/-1/-1->0->-1 [25] -1/-1/-1->0->-1 [26] -1/-1/-1->0->-1 [27] -1/-1/-1->0->-1 [28] -1/-1/-1->0->-1 [29] -1/-1/-1->0->-1 [30] -1/-1/-1->0->-1 [31] -1/-1/-1->0->-1 [32] -1/-1/-1->0->-1 [33] -1/-1/-1->0->-1 [34] -1/-1/-1->0->-1 [35] -1/-1/-1->0->-1 [36] -1/-1/-1->0->-1 [37] -1/-1/-1->0->-1 [38] -1/-1/-1->0->-1 [39] -1/-1/-1->0->-1 [40] -1/-1/-1->0->-1 [41] -1/-1/-1->0->-1 [42] -1/-1/-1->0->-1 [43] -1/-1/-1->0->-1 [44] -1/-1/-1->0->-1 [45] -1/-1/-1->0->-1 [46] -1/-1/-1->0->-1 [47] -1/-1/-1->0->-1 [48] -1/-1/-1->0->-1 [4\ngpulingjun010013003230:262752:262752 [5] NCCL INFO P2P Chunksize set to 524288\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003230:262752:264885 [0] NCCL INFO [Proxy Service] Device 5 CPU core 148\ngpulingjun010013003230:262752:264885 [5] NCCL INFO proxy listening socket at 10.13.3.230<51703>\ngpulingjun010013003230:262752:264886 [0] NCCL INFO [Proxy Service UDS] Device 5 CPU core 149\ngpulingjun010013003230:262752:262752 [5] NCCL INFO 64 coll channels, 64 collnet channels, 0 nvls channels, 64 p2p channels, 64 p2p channels per peer\ngpulingjun010013003230:262752:262752 [5] NCCL INFO CC Off, workFifoBytes 1048576\ngpulingjun010013003230:262752:262752 [5] NCCL INFO ncclCommInitRankConfig comm 0x55803a90f2a0 rank 0 nranks 1 cudaDev 5 nvmlDev 5 busId 17f000 commId 0x3f376903e785d9b4 - Init COMPLETE\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 1 total 1.11 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.15, topo 0.58, graphs 0.00, connections 0.37, rest 0.00)\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Comm config Blocking set to 1\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Initialized NET plugin IB\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Assigned NET plugin IB to comm\ngpulingjun010013003230:262752:262752 [5] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm\ngpulingjun010013003230:262752:262752 [5] NCCL INFO GIN/Plugin: Assigned plugin RMA_IB_PROXY type 2 to comm\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Using network IB\ngpulingjun010013003230:262752:262752 [5] NCCL INFO [Rank 3] ncclCommInitRankConfig comm 0x55803c066460 rank 3 nranks 4 cudaDev 5 nvmlDev 5 busId 17f000 commId 0xe15c075422204c20 - Init START\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Bootstrap timings total 0.001322 (create 0.000035, send 0.000252, recv 0.000575, ring 0.000245, delay 0.000000)\ngpulingjun010013003230:262752:262752 [5] NCCL INFO MNNVL busId 0x17f000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0\ngpulingjun010013003230:262752:262752 [5] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 5 is 48-95,144-191. (GPU affinity = 48-95,144-191 ; CPU affinity = 0-191).\ngpulingjun010013003230:262752:262752 [5] NCCL INFO NVLS multicast support is available on dev 5\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Rank 3: 4 Net devices\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Rank 3: 0 CollNet devices\ngpulingjun010013003230:262752:262752 [5] NCCL INFO comm 0x55803c066460 rank 3 nRanks 4 nNodes 2 localRanks 2 localRank 1 MNNVL 0\ngpulingjun010013003230:262752:262752 [5] NCCL INFO NVLS tuning: nChannels 16 chunkSize 131072 treeMaxChunkSize 131072\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2\ngpulingjun010013003230:262752:262752 [5] NCCL INFO P2P Chunksize set to 131072\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Tuning P2P operations with maxP2pPeers = 4\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003230:262752:264888 [0] NCCL INFO [Proxy Service] Device 5 CPU core 150\ngpulingjun010013003230:262752:264888 [5] NCCL INFO proxy listening socket at 10.13.3.230<51509>\ngpulingjun010013003230:262752:264890 [0] NCCL INFO [Proxy Service UDS] Device 5 CPU core 151\ngpulingjun010013003230:262752:262752 [5] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512\ngpulingjun010013003230:262752:262752 [5] NCCL INFO 2 coll channels, 2 collnet channels, 16 nvls channels, 2 p2p channels, 2 p2p channels per peer\ngpulingjun010013003230:262752:262752 [5] NCCL INFO ncclCommInitRankConfig comm 0x55803c066460 rank 3 nranks 4 cudaDev 5 nvmlDev 5 busId 17f000 commId 0xe15c075422204c20 - Init COMPLETE\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Init timings - ncclCommInitRankConfig: rank 3 nranks 4 total 0.91 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.02, topo 0.60, graphs 0.00, connections 0.29, rest 0.00)\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 00/0 : 3[5] -> 0[1] [send] via NET/IB/0(2)/GDRDMA\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 01/0 : 3[5] -> 0[1] [send] via NET/IB/0(2)/GDRDMA\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Connected all rings, use ring PXN 1 GDR 1\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Comm config Blocking set to 1\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Initialized NET plugin IB\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Assigned NET plugin IB to comm\ngpulingjun010013003230:262752:262752 [5] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm\ngpulingjun010013003230:262752:262752 [5] NCCL INFO GIN/Plugin: Assigned plugin RMA_IB_PROXY type 2 to comm\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Using network IB\ngpulingjun010013003230:262752:262752 [5] NCCL INFO [Rank 13] ncclCommInitRankConfig comm 0x55803fd9f6b0 rank 13 nranks 16 cudaDev 5 nvmlDev 5 busId 17f000 commId 0xf3eb8eb4f8aff38b - Init START\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Bootstrap timings total 0.002563 (create 0.000034, send 0.000209, recv 0.001213, ring 0.001020, delay 0.000000)\ngpulingjun010013003230:262752:262752 [5] NCCL INFO MNNVL busId 0x17f000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0\ngpulingjun010013003230:262752:262752 [5] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 5 is 48-95,144-191. (GPU affinity = 48-95,144-191 ; CPU affinity = 0-191).\ngpulingjun010013003230:262752:262752 [5] NCCL INFO NVLS multicast support is available on dev 5\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Rank 13: 4 Net devices\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Rank 13: 0 CollNet devices\ngpulingjun010013003230:262752:262752 [5] NCCL INFO comm 0x55803fd9f6b0 rank 13 nRanks 16 nNodes 2 localRanks 8 localRank 5 MNNVL 0\ngpulingjun010013003230:262752:262752 [5] NCCL INFO NVLS tuning: nChannels 16 chunkSize 131072 treeMaxChunkSize 131072\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Trees [0] 15/-1/-1->13->14 [1] 15/-1/-1->13->14 [2] 15/-1/-1->13->14 [3] 15/-1/-1->13->14 [4] 15/-1/-1->13->14 [5] 15/-1/-1->13->14 [6] 15/-1/-1->13->14 [7] 15/-1/-1->13->14\ngpulingjun010013003230:262752:262752 [5] NCCL INFO P2P Chunksize set to 131072\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Tuning P2P operations with maxP2pPeers = 16\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003230:262752:264909 [0] NCCL INFO [Proxy Service] Device 5 CPU core 79\ngpulingjun010013003230:262752:264911 [0] NCCL INFO [Proxy Service UDS] Device 5 CPU core 80\ngpulingjun010013003230:262752:264909 [5] NCCL INFO proxy listening socket at 10.13.3.230<51295>\ngpulingjun010013003230:262752:262752 [5] NCCL INFO threadThresholds 8/8/64 | 128/8/64 | 512 | 512\ngpulingjun010013003230:262752:262752 [5] NCCL INFO 8 coll channels, 8 collnet channels, 16 nvls channels, 8 p2p channels, 2 p2p channels per peer\ngpulingjun010013003230:262752:262752 [5] NCCL INFO ncclCommInitRankConfig comm 0x55803fd9f6b0 rank 13 nranks 16 cudaDev 5 nvmlDev 5 busId 17f000 commId 0xf3eb8eb4f8aff38b - Init COMPLETE\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Init timings - ncclCommInitRankConfig: rank 13 nranks 16 total 1.29 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.02, topo 0.77, graphs 0.04, connections 0.43, rest 0.03)\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 00/0 : 13[5] -> 14[6] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 01/0 : 13[5] -> 14[6] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 02/0 : 13[5] -> 14[6] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 03/0 : 13[5] -> 14[6] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 04/0 : 13[5] -> 14[6] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 05/0 : 13[5] -> 14[6] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 06/0 : 13[5] -> 14[6] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 07/0 : 13[5] -> 14[6] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 00/0 : 13[5] -> 15[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 01/0 : 13[5] -> 15[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 02/0 : 13[5] -> 15[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 03/0 : 13[5] -> 15[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 04/0 : 13[5] -> 15[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 05/0 : 13[5] -> 15[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 06/0 : 13[5] -> 15[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 07/0 : 13[5] -> 15[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Connected all trees\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Comm config Blocking set to 1\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Initialized NET plugin IB\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Assigned NET plugin IB to comm\ngpulingjun010013003230:262752:262752 [5] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm\ngpulingjun010013003230:262752:262752 [5] NCCL INFO GIN/Plugin: Assigned plugin RMA_IB_PROXY type 2 to comm\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Using network IB\ngpulingjun010013003230:262752:262752 [5] NCCL INFO [Rank 1] ncclCommInitRankConfig comm 0x558044bbe3a0 rank 1 nranks 4 cudaDev 5 nvmlDev 5 busId 17f000 commId 0xa60edadbfaccd309 - Init START\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Bootstrap timings total 0.002296 (create 0.000026, send 0.000070, recv 0.002089, ring 0.000041, delay 0.000000)\ngpulingjun010013003230:262752:262752 [5] NCCL INFO MNNVL busId 0x17f000 fabric UUID 0.0 cliqueId 0x0 state 3 healthMask 0x0\ngpulingjun010013003230:262752:262752 [5] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 5 is 48-95,144-191. (GPU affinity = 48-95,144-191 ; CPU affinity = 0-191).\ngpulingjun010013003230:262752:262752 [5] NCCL INFO NVLS multicast support is available on dev 5\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Rank 1: 4 Net devices\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Rank 1: 0 CollNet devices\ngpulingjun010013003230:262752:262752 [5] NCCL INFO comm 0x558044bbe3a0 rank 1 nRanks 4 nNodes 1 localRanks 4 localRank 1 MNNVL 0\ngpulingjun010013003230:262752:262752 [5] NCCL INFO NVLS tuning: nChannels 16 chunkSize 131072 treeMaxChunkSize 131072\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Trees [0] 3/-1/-1->1->2 [1] 3/-1/-1->1->2 [2] 3/-1/-1->1->2 [3] 3/-1/-1->1->2 [4] 3/-1/-1->1->2 [5] 3/-1/-1->1->2 [6] 3/-1/-1->1->2 [7] 3/-1/-1->1->2 [8] 3/-1/-1->1->2 [9] 3/-1/-1->1->2 [10] 3/-1/-1->1->2 [11] 3/-1/-1->1->2 [12] 3/-1/-1->1->2 [13] 3/-1/-1->1->2 [14] 3/-1/-1->1->2 [15] 3/-1/-1->1->2 [16] 3/-1/-1->1->2 [17] 3/-1/-1->1->2 [18] 3/-1/-1->1->2 [19] 3/-1/-1->1->2 [20] 3/-1/-1->1->2 [21] 3/-1/-1->1->2 [22] 3/-1/-1->1->2 [23] 3/-1/-1->1->2\ngpulingjun010013003230:262752:262752 [5] NCCL INFO P2P Chunksize set to 524288\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1\ngpulingjun010013003230:262752:264944 [0] NCCL INFO [Proxy Service] Device 5 CPU core 92\ngpulingjun010013003230:262752:264945 [0] NCCL INFO [Proxy Service UDS] Device 5 CPU core 93\ngpulingjun010013003230:262752:264944 [5] NCCL INFO proxy listening socket at 10.13.3.230<46601>\ngpulingjun010013003230:262752:262752 [5] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512\ngpulingjun010013003230:262752:262752 [5] NCCL INFO 24 coll channels, 24 collnet channels, 16 nvls channels, 32 p2p channels, 32 p2p channels per peer\ngpulingjun010013003230:262752:262752 [5] NCCL INFO ncclCommInitRankConfig comm 0x558044bbe3a0 rank 1 nranks 4 cudaDev 5 nvmlDev 5 busId 17f000 commId 0xa60edadbfaccd309 - Init COMPLETE\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 4 total 1.30 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.01, topo 0.64, graphs 0.02, connections 0.54, rest 0.09)\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Symmetric VA size=96GB\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 00/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 01/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 02/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 03/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 04/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 05/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 06/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 07/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 08/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 09/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 10/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 11/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 12/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 13/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 14/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 15/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 16/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 17/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 18/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 19/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 20/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 21/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 22/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Channel 23/0 : 1[5] -> 3[7] via P2P/CUMEM\ngpulingjun010013003230:262752:262752 [5] NCCL INFO Connected all rings, use ring PXN 0 GDR 1\n",
+      "real_rank_exit_count": 8,
+      "real_rank_exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ended": 1796335484.0665014
+    }
+  ],
+  "measurement_nodes": [
+    "224",
+    "230"
+  ],
+  "launch_wall_s": 286.58587931422517,
+  "mean_step_s": 43.36247707965473,
+  "std_step_s": 0.4949047973526173,
+  "timed_wall_ms": 130087.4312389642,
+  "world": 16,
+  "nvml_peak_1ms_gib": 43.56976318359375,
+  "tokens_per_s": 24181.644375938617,
+  "scope_signatures": [
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ],
+    [
+      [
+        "SDP4Bit DP RS",
+        37752832,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        48242944,
+        "torch.float32",
+        210
+      ],
+      [
+        "SDP4Bit DP RS",
+        155582464,
+        "torch.float32",
+        6
+      ],
+      [
+        "SDP4Bit DP RS",
+        166076672,
+        "torch.float32",
+        6
+      ],
+      [
+        "native DP AG",
+        9438208,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        12060736,
+        "torch.bfloat16",
+        210
+      ],
+      [
+        "native DP AG",
+        38895616,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native DP AG",
+        41519168,
+        "torch.bfloat16",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.float32",
+        17
+      ],
+      [
+        "native framework AllReduce",
+        1,
+        "torch.int32",
+        19
+      ],
+      [
+        "native framework AllReduce",
+        2,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        8192,
+        "torch.float32",
+        576
+      ],
+      [
+        "native framework AllReduce",
+        9216,
+        "torch.float32",
+        6
+      ],
+      [
+        "native framework AllReduce",
+        33554432,
+        "torch.bfloat16",
+        28032
+      ]
+    ]
+  ],
+  "step0_wall_s": 48.54714305419475,
+  "step3_to8_mean_s": 43.36247707965473,
+  "cold_reference": "Step3..5",
+  "cold_reference_mean_s": 43.36247707965473,
+  "cold_wall_excess_s": 5.184665974540017
+}
